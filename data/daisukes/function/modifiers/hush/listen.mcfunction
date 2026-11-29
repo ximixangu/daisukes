@@ -8,10 +8,17 @@ scoreboard players operation #noise daisukes.hush -= #players daisukes.hush
 execute if score #noise daisukes.hush matches ..-1 run scoreboard players set #noise daisukes.hush 0
 execute store result bossbar daisukes:hush value run scoreboard players get #noise daisukes.hush
 
-execute if score #noise daisukes.hush matches ..499 run bossbar set daisukes:hush color green
-execute if score #noise daisukes.hush matches 500..799 run bossbar set daisukes:hush color yellow
-execute if score #noise daisukes.hush matches 800.. run bossbar set daisukes:hush color red
+# Colors, batec i crit segons el tant per mil de la barra (#max, activate). Si s'ha actualitzat el datapack amb Hush
+# actiu, activate no l'ha calculat: 1000, com abans
+execute unless score #max daisukes.hush matches 1.. run scoreboard players set #1000 daisukes.hush 1000
+execute unless score #max daisukes.hush matches 1.. run scoreboard players set #max daisukes.hush 1000
+scoreboard players operation #pct daisukes.hush = #noise daisukes.hush
+scoreboard players operation #pct daisukes.hush *= #1000 daisukes.hush
+scoreboard players operation #pct daisukes.hush /= #max daisukes.hush
+execute if score #pct daisukes.hush matches ..499 run bossbar set daisukes:hush color green
+execute if score #pct daisukes.hush matches 500..799 run bossbar set daisukes:hush color yellow
+execute if score #pct daisukes.hush matches 800.. run bossbar set daisukes:hush color red
 execute if score #ring daisukes.hush matches 0 run bossbar set daisukes:hush players @a
-execute if score #ring daisukes.hush matches 0 if score #noise daisukes.hush matches 800.. as @a at @s run playsound minecraft:entity.warden.heartbeat master @s ~ ~ ~ 0.8 1
+execute if score #ring daisukes.hush matches 0 if score #pct daisukes.hush matches 800.. as @a at @s run playsound minecraft:entity.warden.heartbeat master @s ~ ~ ~ 0.8 1
 
-execute if score #noise daisukes.hush matches 1000.. run function daisukes:modifiers/hush/start
+execute if score #pct daisukes.hush matches 1000.. run function daisukes:modifiers/hush/start

@@ -1,10 +1,8 @@
-# Com a cada jugador, als seus peus. Mateix sistema que bone_voyage, thunderstruck i cursed_potato:
-# cada tick suma un valor aleatori (aqui 1..35, de mitjana 18) i, a 2000 (uns 5,5 s), li rellisca el que te a la ma.
-# Abans, quan li tocava a un jugador, ho deixaven anar TOTS (amb dos jugadors, el doble de sovint)
-execute store result score @s daisukes.item_drop_add run random value 1..35
-scoreboard players operation @s daisukes.item_drop += @s daisukes.item_drop_add
-execute unless score @s daisukes.item_drop matches 2000.. run return 0
-
-scoreboard players set @s daisukes.item_drop 0
-execute if items entity @s weapon.mainhand * run function daisukes:modifiers/item_drop/drop
-playsound minecraft:block.sniffer_egg.plop player @a ~ ~ ~ 0.2 1.2
+# Com a cada jugador, als seus peus. Amb alguna cosa a la ma, compta quanta estona fa que hi te el mateix (hold); amb la
+# ma buida, a zero. now: la ranura triada i l'objecte (sense quantitat ni components: gastar-ne o fer-lo servir no compta)
+execute unless items entity @s weapon.mainhand * run return run scoreboard players set @s daisukes.item_drop 0
+execute unless score @s daisukes.item_drop_u = @s daisukes.item_drop_u store result score @s daisukes.item_drop_u run data get entity @s UUID[0]
+execute store result storage daisukes:item_drop m.u int 1 run scoreboard players get @s daisukes.item_drop_u
+execute store result storage daisukes:item_drop now.slot int 1 run data get entity @s SelectedItemSlot
+data modify storage daisukes:item_drop now.id set from entity @s SelectedItem.id
+function daisukes:modifiers/item_drop/hold with storage daisukes:item_drop m

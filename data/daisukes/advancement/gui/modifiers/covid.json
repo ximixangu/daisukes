@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nMobs are contagious: nausea within 10 blocks of one, wither within 5. Infected mobs glow green.",
+        "text": "\nMobs are contagious: stay within 10 blocks of one and you get nausea, then wither that grows stronger every few seconds. The closer you are, the faster it gets worse; keep away to recover. Infected mobs glow green.",
         "color": "gray"
       }
     ],

@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "hurt": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "taken": {
+            "min": 0.01
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "daisukes:modifiers/item_drop/on_player_hurt"
+  }
+}

@@ -1,3 +1,3 @@
 data modify storage daisukes:registry modifiers append value "covid"
 data modify storage daisukes:texts map.covid set value {"text": "Covid-26", "color": "green", "bold": true}
-data modify storage daisukes:texts desc.covid set value "Mobs are contagious: nausea within 10 blocks of one, wither within 5. Infected mobs glow green."
+data modify storage daisukes:texts desc.covid set value "Mobs are contagious: stay within 10 blocks of one and you get nausea, then wither that grows stronger every few seconds. The closer you are, the faster it gets worse; keep away to recover. Infected mobs glow green."

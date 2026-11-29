@@ -2,10 +2,10 @@
   "parent": "daisukes:gui/root",
   "display": {
     "icon": {
-      "id": "minecraft:carved_pumpkin"
+      "id": "minecraft:jack_o_lantern"
     },
     "title": {
-      "text": "Pumpkin Head",
+      "text": "Spooky",
       "color": "#F08C1E",
       "bold": true
     },
@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nA carved pumpkin with Curse of Binding gets stuck on everyone's head: it won't come off, and you can barely see through it. Your helmet comes back when this ends.",
+        "text": "\nEvery mob turns invisible, and a carved pumpkin with Curse of Binding gets stuck on everyone's head: it won't come off, and you can barely see through it. Any mob that gets too close appears out of nowhere with a scream, and stays visible from then on. Your helmet comes back when this ends.",
         "color": "gray"
       }
     ],

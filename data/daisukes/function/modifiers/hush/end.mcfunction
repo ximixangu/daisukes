@@ -5,7 +5,7 @@ scoreboard players set #deaf daisukes.hush 10
 execute as @e[type=block_display,tag=daisukes.hush_mouth] at @s run tp @s ~ ~-1 ~
 tag @a remove daisukes.hush_caught
 bossbar set daisukes:hush name {"text": "The Deep is listening", "color": "#3FE0D0"}
-bossbar set daisukes:hush max 1000
+execute store result bossbar daisukes:hush max run scoreboard players get #max daisukes.hush
 bossbar set daisukes:hush value 0
 bossbar set daisukes:hush color green
 execute as @a at @s run playsound minecraft:block.sculk_sensor.clicking_stop master @s ~ ~ ~ 1 1

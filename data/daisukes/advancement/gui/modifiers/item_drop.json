@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nEvery few seconds the item in your hand slips and flies forward. You can pick it up again after 1.5 s.",
+        "text": "\nHold the same item for 5 s and it slips and flies forward; switching items resets the count. Every time you get hurt, 5 to 10 random items fly out of your inventory.",
         "color": "gray"
       }
     ],
