@@ -1,0 +1,32 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:slime_block"
+    },
+    "title": {
+      "text": "Slimey",
+      "color": "#7FCC5C",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Boing!",
+        "color": "white"
+      },
+      {
+        "text": "\nEvery block acts like a slime block: fall 2 blocks or more and you bounce right back up, and neither sneaking nor jumping stops it. Falls never hurt.",
+        "color": "gray"
+      }
+    ],
+    "frame": "task",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "never": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
