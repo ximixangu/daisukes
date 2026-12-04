@@ -40,6 +40,7 @@
     "daisukes:modifiers/ekko/leftovers",
     "daisukes:modifiers/katamari/leftovers",
     "daisukes:modifiers/jump_king/leftovers",
-    "daisukes:modifiers/slimey/leftovers"
+    "daisukes:modifiers/slimey/leftovers",
+    "daisukes:modifiers/trivia/leftovers"
   ]
 }

@@ -16,6 +16,7 @@ scoreboard objectives add daisukes.left minecraft.custom:minecraft.leave_game
 scoreboard objectives add daisukes.victory dummy
 # Derrota quan mor qualsevol jugador (defeat/)
 scoreboard objectives add daisukes.deaths deathCount
+gamerule send_command_feedback false
 
 # Constants
 scoreboard players set #2 daisukes.math 2
