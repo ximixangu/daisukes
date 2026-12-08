@@ -1,4 +1,4 @@
-# Coure: aguanta tres cops i s'oxida mentre li queda temps (6 s). Si esclata, descarrega electrica
+# Copper: takes three hits and oxidizes while time is left (6 s). If it explodes, an electric discharge
 summon minecraft:interaction ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_body", "daisukes.orb_new", "daisukes.orb_copper", "daisukes.orb_slow"], width: 0.9f, height: 0.8f, response: true}
 summon minecraft:item_display ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_body", "daisukes.orb_skin", "daisukes.orb_new"], item: {id: "minecraft:copper_block"}, item_display: "none", Glowing: true, brightness: {sky: 15, block: 15}, teleport_duration: 1, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [-0.32505f, 0f, 0.32505f, 0.88807f], translation: [0f, 0f, 0f], scale: [0f, 0f, 0f]}}
 scoreboard players set @e[type=minecraft:interaction,tag=daisukes.orb_new] daisukes.orb_life 120

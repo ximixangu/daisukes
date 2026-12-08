@@ -1,5 +1,5 @@
-# Com a mina que esclata, on es: una TNT invisible amb la metxa a 0 (esclata aquest mateix tick), de potencia #power
-# i a nom del jugador que l'ha plantada, si es connectat (les morts compten com seves)
+# As an exploding mine, where it is: an invisible TNT with fuse 0 (explodes this very tick), with power #power and in
+# the name of the player who planted it, if online (kills count as theirs)
 scoreboard players operation #me daisukes.tk = @s daisukes.tk_id
 execute summon minecraft:tnt run function daisukes:modifiers/tank/mine/tnt
 kill @s

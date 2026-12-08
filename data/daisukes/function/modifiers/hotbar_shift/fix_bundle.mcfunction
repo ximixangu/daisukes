@@ -1,5 +1,5 @@
-# Dins del sarró x: el fals fora i el disfressat com era, també als sarrons que porti dins (a qualsevol fondària).
-# fix_list fa servir x, list i done: abans de baixar un nivell es desen a la pila, i després es recuperen
+# Inside bundle x: the fake one goes and the disguised one goes back to how it was, also in bundles it holds (any
+# depth). fix_list uses x, list and done: before going a level down they're pushed to the stack, then restored
 data modify storage daisukes:shift stack prepend value {}
 data modify storage daisukes:shift stack[0].x set from storage daisukes:shift x
 data modify storage daisukes:shift stack[0].list set from storage daisukes:shift list

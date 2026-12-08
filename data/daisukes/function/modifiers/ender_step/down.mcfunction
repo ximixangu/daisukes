@@ -1,18 +1,18 @@
-# En un bloc lliure, a l'altura #h (respecte dels peus d'on surt). Baixa fins a terra
-# Massa avall: faria mal de caiguda
+# In a free block, at height #h (relative to the starting feet). Goes down to the ground.
+# Too low: it would cause fall damage
 execute if score #h daisukes.ender_step < #min daisukes.ender_step run return 0
 
-# Aigua, portals, escales i lianes: s'hi queda (no fan mal ni el deixen caure de cop)
+# Water, portals, ladders and vines: stays there (no damage and no sudden fall)
 execute if block ~ ~ ~ #daisukes:ender_step/stop run return run function daisukes:modifiers/ender_step/arrive
 
-# Bastida a sota: s'hi queda a sobre (com caminant per una plataforma, no a dins)
+# Scaffolding below: stays on top (like walking on a platform, not inside)
 execute if block ~ ~-1 ~ minecraft:scaffolding run return run function daisukes:modifiers/ender_step/arrive
 
-# Buit a sota: un bloc mes avall (#h ja passa a ser l'altura d'aquest bloc de sota)
+# Empty below: one block lower (#h becomes the height of that block)
 scoreboard players remove #h daisukes.ender_step 1
 execute positioned ~ ~-1 ~ if predicate daisukes:ender_step/open run return run function daisukes:modifiers/ender_step/down
 
-# Terra. Si nomes ho comprova (ja hi es caminant), qualsevol; si hi salta, que l'aguanti
-# (ni lava, ni foc, ni cactus, ni tanques...)
+# Ground. If it's only a check (they walk there anyway), anything; if they jump, it must hold them
+# (no lava, fire, cactus, fences...)
 execute if score #probe daisukes.ender_step matches 1 run return run function daisukes:modifiers/ender_step/arrive
 execute unless block ~ ~-1 ~ #daisukes:teleport/no_floor run function daisukes:modifiers/ender_step/arrive

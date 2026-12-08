@@ -1,14 +1,14 @@
-# Rellotge: el temps del mon (el darrer salt de cada mob es compara amb aquest)
+# Clock: world time (each mob's last jump is compared with it)
 execute store result score #now daisukes.em run time query gametime
 
-# Cops de jugador des del tick passat (on_player_hit): salten ara
+# Player hits since the last tick (on_player_hit): they jump now
 execute if score #hits daisukes.em matches 1 run function daisukes:modifiers/ender_mobs/hits
 
-# Sense mal de qualsevol tipus ni salts a l'atzar no cal vigilar cap mob
+# Without damage of any kind or random jumps there's no need to watch mobs
 execute if score #watch daisukes.em matches 0 run return 0
 
-# Cada mob vigilat es mira un tick de cada 8, segons la fase que li va tocar (track). Mes espaiat es perdrien cops:
-# HurtTime nomes dura 10 ticks
+# Each watched mob is checked one tick in 8, by the phase it got (track). Spaced further apart, hits would be missed:
+# HurtTime only lasts 10 ticks
 scoreboard players operation #ph daisukes.em = #now daisukes.em
 scoreboard players operation #ph daisukes.em %= #8 daisukes.em
 execute if score #ph daisukes.em matches 0 as @e[tag=daisukes.em_0] at @s run function daisukes:modifiers/ender_mobs/check
@@ -20,7 +20,7 @@ execute if score #ph daisukes.em matches 5 as @e[tag=daisukes.em_5] at @s run fu
 execute if score #ph daisukes.em matches 6 as @e[tag=daisukes.em_6] at @s run function daisukes:modifiers/ender_mobs/check
 execute if score #ph daisukes.em matches 7 as @e[tag=daisukes.em_7] at @s run function daisukes:modifiers/ender_mobs/check
 
-# Mobs nous a prop dels jugadors, cada 8 ticks; i, cada 2 s, fora els que s'han allunyat
+# New mobs near players, every 8 ticks; and every 2 s, drop the ones that moved away
 execute if score #ph daisukes.em matches 4 run function daisukes:modifiers/ender_mobs/near with storage daisukes:ender_mobs config
 scoreboard players operation #t daisukes.em = #now daisukes.em
 scoreboard players operation #t daisukes.em %= #40 daisukes.em

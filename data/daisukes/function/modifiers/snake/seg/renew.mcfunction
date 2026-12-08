@@ -1,5 +1,5 @@
-# Com al tros que el jugador ja tenia a la casella on toca el mes nou: passa a ser-ho i, fins que en torni a sortir del
-# tot, no fa mal
+# As the segment the player already had on the square where the newest goes: it becomes the newest and, until they fully
+# leave it again, doesn't hurt
 scoreboard players operation @s daisukes.sn_seq = #seq daisukes.sn
 tag @s remove daisukes.sn_armed
 tag @s add daisukes.sn_fresh

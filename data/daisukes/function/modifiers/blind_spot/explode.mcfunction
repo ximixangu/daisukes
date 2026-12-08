@@ -1,4 +1,4 @@
-# Esclat: foc, fum i espetec. Mal segons la distancia (3,5 cors al centre, fins a 3,5 blocs) i una empenta
+# Blast: fire, smoke and a bang. Damage by distance (3.5 hearts at the center, up to 3.5 blocks) and a push
 kill @e[type=minecraft:block_display,tag=daisukes.bspot_pop,distance=..0.6]
 particle minecraft:explosion ~ ~0.5 ~ 0.4 0.3 0.4 0 2 force @a[distance=..64]
 particle minecraft:flame ~ ~0.3 ~ 0.15 0.15 0.15 0.2 30 force @a[distance=..64]
@@ -13,7 +13,7 @@ execute as @e[type=!minecraft:player,type=!#daisukes:non_mob,distance=..1.5] run
 execute as @e[type=!minecraft:player,type=!#daisukes:non_mob,distance=1.5..2.5] run damage @s 4 minecraft:fireworks at ~ ~ ~
 execute as @e[type=!minecraft:player,type=!#daisukes:non_mob,distance=2.5..3.5] run damage @s 2 minecraft:fireworks at ~ ~ ~
 
-# Cadena: les carregues a 3,5 blocs s'encenen amb una metxa curta
+# Chain: charges within 3.5 blocks light with a short fuse
 scoreboard players operation #depth daisukes.bspot = @s daisukes.bspot
 scoreboard players add #depth daisukes.bspot 1
 execute as @e[type=minecraft:marker,tag=daisukes.bspot,tag=!daisukes.bspot_lit,distance=..3.5] at @s run function daisukes:modifiers/blind_spot/chain

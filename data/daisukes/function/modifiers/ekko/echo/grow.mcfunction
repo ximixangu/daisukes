@@ -1,4 +1,4 @@
-# Com a eco acabat de neixer: al segon tick ja es invisible, i es fa del tamany normal
+# As a newborn echo: invisible by the second tick, it grows to normal size
 scoreboard players remove @s daisukes.ek_t 1
 execute if score @s daisukes.ek_t matches 1.. run return 0
 attribute @s minecraft:scale base set 1

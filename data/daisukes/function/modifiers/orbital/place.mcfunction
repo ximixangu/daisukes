@@ -1,4 +1,4 @@
-# Al centre de l'orba: la hitbox (0,8 d'alt) hi queda centrada i les pells la segueixen
+# At the orb's center: the hitbox (0.8 tall) stays centered and the skins follow it
 tp @s ~ ~-0.4 ~
 tag @s add daisukes.orb_seen
 scoreboard players operation #id daisukes.orb = @s daisukes.orb_id

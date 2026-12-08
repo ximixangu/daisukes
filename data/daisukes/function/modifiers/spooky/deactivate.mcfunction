@@ -1,4 +1,4 @@
-# Tot torna a ser com abans (clear), i fora l'espera dels ensurts i la configuracio
+# Everything back to how it was (clear), and the scare cooldown and settings go
 function daisukes:modifiers/spooky/clear
 scoreboard objectives remove daisukes.sp
 scoreboard objectives remove daisukes.sp_cd

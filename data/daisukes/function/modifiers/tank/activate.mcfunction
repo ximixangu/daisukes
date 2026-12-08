@@ -1,24 +1,24 @@
-# Tanks. Les tecles es llegeixen amb el predicat input del jugador. A/D: la camera gira (rotate) i el jugador
-# no es mou mentre gira (velocitat x 0): Minecraft mou els jugadors al client i l'unic que se'ls pot frenar des del
-# servidor es la velocitat, que de pas estreny el FOV. Shift: una mina (block_display) als peus. Salt: esclaten
+# Tanks. Keys are read with the player's input predicate. A/D: the camera turns (rotate) and the player doesn't move
+# while turning (speed x 0): Minecraft moves players on the client and the only thing the server can slow is speed,
+# which also narrows the FOV. Shift: a mine (block_display) at the feet. Jump: they explode
 scoreboard objectives add daisukes.tk dummy
 scoreboard objectives add daisukes.tk_id dummy
 scoreboard objectives add daisukes.tk_n dummy
 scoreboard objectives add daisukes.tk_jump minecraft.custom:minecraft.jump
 
 # =====================================================================
-#  CONFIGURACIO (es llegeix en activar-se: despres de canviar-la, /reload i torna'l a activar)
+#  SETTINGS (read on activation: after changing them, /reload and activate it again)
 # =====================================================================
-# Gir amb A/D, en decimes de grau per tick (45 = 4,5 graus: una volta sencera en 4 s). Els dos primers ticks gira
-# a un terc i a dos tercos, perque un toc curt sigui un gir petit
+# A/D turning, in tenths of a degree per tick (45 = 4.5 degrees: a full turn in 4 s). The first two ticks turn a third
+# and two thirds, so a short tap is a small turn
 scoreboard players set #turn daisukes.tk 45
-# Moviment que es permet mentre gira, en % (0 = pivota quiet. Mes alt, el FOV s'estreny menys pero llisca de costat)
+# Movement allowed while turning, in % (0 = pivots in place. Higher narrows the FOV less but slides sideways)
 scoreboard players set #turn_move daisukes.tk 0
-# Mines per jugador alhora
+# Mines per player at once
 scoreboard players set #max_mines daisukes.tk 5
-# Potencia de l'explosio, en decimes (30 = 3, com un creeper; la TNT fa 4)
+# Explosion power, in tenths (30 = 3, like a creeper; TNT is 4)
 scoreboard players set #power daisukes.tk 30
-# Ticks des del salt fins que esclata la primera mina, i d'una a la seguent (0 = totes alhora)
+# Ticks from the jump until the first mine explodes, and from one to the next (0 = all at once)
 scoreboard players set #fuse daisukes.tk 10
 scoreboard players set #chain daisukes.tk 3
 # =====================================================================
@@ -36,8 +36,8 @@ execute if score #fuse daisukes.tk matches 101.. run scoreboard players set #fus
 execute if score #chain daisukes.tk matches ..-1 run scoreboard players set #chain daisukes.tk 0
 execute if score #chain daisukes.tk matches 41.. run scoreboard players set #chain daisukes.tk 40
 
-# Graus de cada tick de gir (config.left i config.right: {a, b, c}, a l'esquerra negatius) i el modificador de
-# velocitat mentre gira (config.move = #turn_move / 100 - 1)
+# Degrees of each turning tick (config.left and config.right: {a, b, c}, negative to the left) and the speed modifier
+# while turning (config.move = #turn_move / 100 - 1)
 scoreboard players set #2 daisukes.tk 2
 scoreboard players set #3 daisukes.tk 3
 scoreboard players set #4 daisukes.tk 4
@@ -56,7 +56,7 @@ scoreboard players operation #m daisukes.tk = #turn_move daisukes.tk
 scoreboard players remove #m daisukes.tk 100
 execute store result storage daisukes:tank config.move float 0.01 run scoreboard players get #m daisukes.tk
 
-# Ids, girs i salts d'una activacio anterior (si el mon es va tancar amb el modificador actiu) fora
+# Ids, turns and jumps from an earlier activation (if the world closed with the modifier active) go
 scoreboard players reset * daisukes.tk_id
 scoreboard players reset * daisukes.tk_n
 scoreboard players reset * daisukes.tk_jump

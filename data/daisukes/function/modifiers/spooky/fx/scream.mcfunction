@@ -1,5 +1,5 @@
-# On es el mob que apareix (el mes proper al jugador, si n'apareixen uns quants): un cop sec i, alhora, un crit triat
-# a l'atzar entre tres, mai el mateix que a l'ensurt anterior. Ho sent tothom qui sigui a prop, des d'on es el mob
+# Where the appearing mob is (the nearest to the player, if several appear): a dry thud and, at the same time, a scream
+# picked at random among three, never the same as the previous scare. Everyone nearby hears it, from where the mob is
 execute store result score #v daisukes.sp run random value 1..3
 execute if score #v daisukes.sp = #last daisukes.sp run scoreboard players add #v daisukes.sp 1
 execute if score #v daisukes.sp matches 4 run scoreboard players set #v daisukes.sp 1

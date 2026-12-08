@@ -1,4 +1,4 @@
-# Com al creaking nou: el seu amo, i un 50 % mes de velocitat i de mal que un de normal
+# As the new creaking: its owner, and 50 % more speed and damage than a normal one
 scoreboard players operation @s daisukes.heart = #me daisukes.heart
 attribute @s minecraft:movement_speed modifier add daisukes:heartbound 0.8 add_multiplied_base
 attribute @s minecraft:attack_damage modifier add daisukes:heartbound 0.8 add_multiplied_base

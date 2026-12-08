@@ -1,5 +1,5 @@
-# Macro: {id: "modificador"}
-# Treu el modificador de la pool i dels candidats, i treu dels candidats tots els seus incompatibles.
+# Macro {id: "modifier"}: removes the modifier from the pool and the candidates, and everything incompatible with it
+# from the candidates
 $data remove storage daisukes:temp pool[{id: "$(id)"}]
 $data remove storage daisukes:temp candidates[{id: "$(id)"}]
 

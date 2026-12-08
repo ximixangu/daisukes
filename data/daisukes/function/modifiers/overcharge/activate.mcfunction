@@ -1,9 +1,9 @@
-# Overcharge. Els mobs a menys de 32 blocs d'un jugador (com a molt #max_mobs) formen la xarxa: etiqueta oc_mob i
-# identificador a oc_id. Cada un fa fins a 3 rajos cap als mes propers (oc_l1-3: id del mob de l'altra punta;
-# oc_a1-3: ticks des que es va formar; el primer segon carrega i no fa mal). Els rajos van de centre a centre.
-# Els mobs que no es poden muntar porten un marker a sobre (oc_rider) que avisa quan es moren; els muntables, una
-# ombra que els segueix (oc_shadow). Cada mort deixa un marker oc_pulse que fa el pols.
-#  oc: valors globals (#...) i, als polsos, els ticks des de la mort
+# Overcharge. Mobs within 32 blocks of a player (at most #max_mobs) make up the network: tag oc_mob and id in oc_id.
+# Each one makes up to 3 beams to the nearest ones (oc_l1-3: id of the mob at the other end; oc_a1-3: ticks since it
+# formed; the first second it charges and does no damage). Beams go from center to center.
+# Mobs that can't be ridden carry a marker on top (oc_rider) that tells when they die; rideable ones, a shadow following
+# them (oc_shadow). Each death leaves an oc_pulse marker that makes the pulse.
+#  oc: global values (#...) and, on pulses, ticks since the death
 scoreboard objectives add daisukes.oc dummy
 scoreboard objectives add daisukes.oc_id dummy
 scoreboard objectives add daisukes.oc_l1 dummy
@@ -19,32 +19,32 @@ scoreboard players set #10 daisukes.oc 10
 scoreboard players set #40 daisukes.oc 40
 
 # =====================================================================
-#  CONFIGURACIO (val des de la proxima vegada que surti el modificador)
+#  SETTINGS (apply from the next time the modifier comes up)
 # =====================================================================
-# Distancia maxima entre dos mobs perque es connectin (blocs, 1-30)
+# Max distance between two mobs to connect (blocks, 1-30)
 scoreboard players set #range daisukes.oc 24
-# Rajos que fa cada mob, cap als mes propers (0-3; amb 0 no hi ha xarxa, nomes polsos)
+# Beams each mob makes, to the nearest ones (0-3; with 0 there's no network, only pulses)
 scoreboard players set #links daisukes.oc 4
-# Mal en tocar un raig (4 = 2 cors) i ticks que tarda un raig nou a fer mal (20 = 1 s)
+# Damage when touching a beam (4 = 2 hearts) and ticks a new beam takes to do damage (20 = 1 s)
 scoreboard players set #beam_damage daisukes.oc 6
 scoreboard players set #beam_charge daisukes.oc 20
-# Pols en morir un mob: ticks des de la mort fins a la descarga (14 = 0,7 s; com a minim 6), radi en decimes de
-# bloc (35 = 3,5 blocs) i mal (6 = 3 cors)
+# Pulse when a mob dies: ticks from the death to the discharge (14 = 0.7 s; at least 6), radius in tenths of a block
+# (35 = 3.5 blocks) and damage (6 = 3 hearts)
 scoreboard players set #pulse_delay daisukes.oc 15
 scoreboard players set #pulse_radius daisukes.oc 50
 scoreboard players set #pulse_damage daisukes.oc 6
-# Detalls (1 si, 0 no): els creepers connectats es carreguen; un parallamps a 3 blocs s'emporta el pols;
-# l'aigua condueix (qui hi es dins rep el pols encara que no toqui a terra)
+# Details (1 yes, 0 no): connected creepers get charged; a lightning rod within 3 blocks takes the pulse; water conducts
+# (whoever is in it gets the pulse even without touching the ground)
 scoreboard players set #creepers daisukes.oc 1
 scoreboard players set #rods daisukes.oc 1
 scoreboard players set #water daisukes.oc 1
-# Rendiment: com a molt aquests mobs a la xarxa alhora (1-100; els mes propers als jugadors, a menys de 32 blocs).
-# Els que no hi caben no fan rajos ni pols
+# Performance: at most this many mobs in the network at once (1-100; the closest to players, within 32 blocks).
+# The ones that don't fit make no beams or pulses
 scoreboard players set #max_mobs daisukes.oc 40
 # =====================================================================
 
-# Limits, i el que en surt: passos de mig bloc que pot tenir un raig per formar-se (#range) i per mantenir-se
-# (2 blocs mes, perque no parpellegi), i els valors que fan servir les macros
+# Limits, and what follows from them: half-block steps a beam may have to form (#range) and to hold (2 blocks more, so
+# it doesn't flicker), and the values the macros use
 execute if score #range daisukes.oc matches ..0 run scoreboard players set #range daisukes.oc 1
 execute if score #range daisukes.oc matches 31.. run scoreboard players set #range daisukes.oc 30
 execute if score #links daisukes.oc matches ..-1 run scoreboard players set #links daisukes.oc 0
@@ -66,9 +66,9 @@ execute store result storage daisukes:overcharge config.ring1.r double 0.034 run
 execute store result storage daisukes:overcharge config.ring2.r double 0.067 run scoreboard players get #pulse_radius daisukes.oc
 execute store result storage daisukes:overcharge config.ring3.r double 0.1 run scoreboard players get #pulse_radius daisukes.oc
 
-# Restes d'una activacio anterior
+# Leftovers from an earlier activation
 function daisukes:modifiers/overcharge/clear
 
-# Entrada: espurnes i un tro llunya al voltant de cada jugador
+# Intro: sparks and distant thunder around every player
 execute at @e[type=minecraft:player,gamemode=!spectator] run particle minecraft:electric_spark ~ ~1 ~ 1.5 0.8 1.5 0.1 40 force
 execute as @a at @s run playsound minecraft:entity.lightning_bolt.thunder hostile @s ~ ~ ~ 0.5 1.6

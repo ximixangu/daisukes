@@ -1,5 +1,5 @@
-# Com a jugador (#me) que ha canviat de columna. Des de l'ultima casella: #dx #dy #dz, en valor absolut #ax #ay #az i
-# el signe #sx #sy #sz (1 o -1). #k: columnes que ha avancat en l'eix que mes (1 caminant, mes si va molt de pressa)
+# As a player (#me) who changed column. From the last square: #dx #dy #dz, absolute #ax #ay #az and sign #sx #sy #sz
+# (1 or -1). #k: columns moved along the main axis (1 walking, more if very fast)
 scoreboard players operation #dx daisukes.sn = #x daisukes.sn
 scoreboard players operation #dx daisukes.sn -= @s daisukes.sn_x
 scoreboard players operation #dy daisukes.sn = #y daisukes.sn
@@ -21,16 +21,16 @@ scoreboard players operation #az daisukes.sn *= #sz daisukes.sn
 scoreboard players operation #k daisukes.sn = #ax daisukes.sn
 scoreboard players operation #k daisukes.sn > #az daisukes.sn
 
-# Massa lluny d'un tick al seguent: s'ha teletransportat. Comenca aqui sense cap tros; la cua es queda on era i
-# s'anira escurcant a mesura que en surtin de nous
+# Too far from one tick to the next: they teleported. Start here with no segment; the tail stays where it was and
+# shortens as new ones come out
 execute if score #k daisukes.sn > #fill daisukes.sn run return run function daisukes:modifiers/snake/here
 
-# Un tros a la casella d'on surt i, si d'un tick al seguent ha travessat mes d'una columna, un a cada columna del mig
+# A segment on the square they leave and, if they crossed more than one column in a tick, one on each column between
 scoreboard players operation #k2 daisukes.sn = #k daisukes.sn
 scoreboard players operation #k2 daisukes.sn *= #2 daisukes.sn
 scoreboard players set #i daisukes.sn 0
 function daisukes:modifiers/snake/step
 function daisukes:modifiers/snake/here
 
-# Si la cua ja fa la seva llargada, els trossos mes vells desapareixen
+# If the tail is already at its length, the oldest segments disappear
 function daisukes:modifiers/snake/trim

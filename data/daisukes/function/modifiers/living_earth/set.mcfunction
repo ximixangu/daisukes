@@ -1,4 +1,4 @@
-# Torna el bloc de veritat (encara que hi hagi algu a dins: s'ofega) i la capa negra es queda a sobre
+# The real block comes back (even with someone inside: they suffocate) and the black layer stays on top
 scoreboard players operation #v daisukes.earth = @s daisukes.earth_v
 function daisukes:modifiers/living_earth/vault_xyz
 execute unless entity @s[tag=daisukes.earth_ghost] run function daisukes:modifiers/living_earth/restore with storage daisukes:earth v

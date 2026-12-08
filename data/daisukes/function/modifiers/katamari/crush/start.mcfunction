@@ -1,6 +1,6 @@
-# Com a jugador gran i dret, als peus, un tick si i un no: el que aixafa caminant. Caixes en centesimes de bloc a partir
-# de la mida: mitja amplada del cos 0.3 x mida i alcada 1.8 x mida. Les plantes son dins del cos (no fan nosa); les
-# fulles i els mobs, al voltant (35 centesimes mes enlla), perque si no no s'hi podria acostar
+# As a big standing player, at their feet, every other tick: what they crush walking. Boxes in hundredths of a block
+# from the size: half body width 0.3 x size and height 1.8 x size. Plants are inside the body (they don't block);
+# leaves and mobs around it (35 hundredths further), otherwise they couldn't get close
 scoreboard players operation #w daisukes.km = @s daisukes.km_s
 scoreboard players operation #w daisukes.km *= #3 daisukes.km
 scoreboard players operation #w daisukes.km /= #10 daisukes.km
@@ -13,7 +13,7 @@ scoreboard players add #w daisukes.km 35
 scoreboard players add #h daisukes.km 35
 execute store result storage daisukes:katamari box.w2 double 0.01 run scoreboard players get #w daisukes.km
 execute store result storage daisukes:katamari box.h2 double 0.01 run scoreboard players get #h daisukes.km
-# Caixa dels mobs (dx/dy compten un bloc de mes): d = 2 x w2 - 1 i dy = alcada del cos - 1
+# Mob box (dx/dy count one block more): d = 2 x w2 - 1 and dy = body height - 1
 scoreboard players operation #w daisukes.km *= #2 daisukes.km
 scoreboard players remove #w daisukes.km 100
 scoreboard players remove #h daisukes.km 135

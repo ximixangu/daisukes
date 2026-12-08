@@ -1,4 +1,4 @@
-# Cada esclat d'una cadena sona una nota mes aguda
+# Each blast of a chain plays a higher note
 execute if score @s daisukes.bspot matches 1 run playsound minecraft:block.note_block.chime block @a ~ ~ ~ 1 0.707107
 execute if score @s daisukes.bspot matches 2 run playsound minecraft:block.note_block.chime block @a ~ ~ ~ 1 0.793701
 execute if score @s daisukes.bspot matches 3 run playsound minecraft:block.note_block.chime block @a ~ ~ ~ 1 0.890899

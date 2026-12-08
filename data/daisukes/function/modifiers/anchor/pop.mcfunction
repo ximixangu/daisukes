@@ -1,7 +1,7 @@
-# Com a una anella, amb el gir de l'ancora: s'eixampla i puja una mica en 4 ticks i desapareix (pop_tick)
+# As a ring, with the anchor's rotation: widens and rises a bit in 4 ticks and disappears (pop_tick)
 tag @s add daisukes.anchor_pop
 scoreboard players set @s daisukes.anchor_t 5
-# Quina baula es (1a, 2a...): la nota puja
+# Which link it is (1st, 2nd...): the note rises
 scoreboard players operation #k daisukes.anchor = #all daisukes.anchor
 scoreboard players operation #k daisukes.anchor -= @s daisukes.anchor_i
 scoreboard players add #k daisukes.anchor 1

@@ -1,5 +1,5 @@
 scoreboard players operation #step daisukes.shift = #c daisukes.shift
-# Clic que puja de to a cada casella
+# A click rising in pitch at each slot
 scoreboard players operation #pp daisukes.shift = #step daisukes.shift
 scoreboard players add #pp daisukes.shift 8
 execute store result storage daisukes:shift args.p float 0.1 run scoreboard players get #pp daisukes.shift

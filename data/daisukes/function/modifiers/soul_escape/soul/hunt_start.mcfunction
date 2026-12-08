@@ -1,4 +1,4 @@
-# Comenca (o torna) a voltar el seu jugador: es llancara d'aqui a 1,25-3 s. Gira cap a un costat a l'atzar
+# Starts (or goes back to) circling its player: it'll dive in 1.25-3 s. Turns to a random side
 tag @s remove daisukes.soul_launch
 tag @s remove daisukes.soul_strike
 tag @s remove daisukes.soul_ccw

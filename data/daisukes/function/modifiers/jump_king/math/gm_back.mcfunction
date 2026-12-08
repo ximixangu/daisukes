@@ -1,5 +1,4 @@
-# Com al jugador en espectador: torna al mode #gm. Al creatiu, passant per supervivencia (l'espectador el deixaria
-# volant)
+# As a player in spectator: back to mode #gm. To creative through survival (spectator would leave them flying)
 execute if score #gm daisukes.jk matches 1 run return run gamemode adventure
 gamemode survival
 execute if score #gm daisukes.jk matches 2 run gamemode creative

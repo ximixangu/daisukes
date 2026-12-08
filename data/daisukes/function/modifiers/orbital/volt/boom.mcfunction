@@ -1,4 +1,4 @@
-# T'esclata a la cara: mort ("went off with a bang")
+# It blows up in your face: death ("went off with a bang")
 particle minecraft:flash{color: [1.0, 1.0, 1.0, 1.0]} ~ ~ ~
 particle minecraft:explosion ~ ~ ~ 0.4 0.4 0.4 0 3
 particle minecraft:instant_effect{color: [0.71, 0.3, 1.0], power: 3.0} ~ ~ ~ 0.3 0.3 0.3 0.5 50

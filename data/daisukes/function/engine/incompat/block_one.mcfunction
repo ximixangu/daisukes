@@ -1,2 +1,2 @@
-# Macro: {id: "modificador"} -> ja no pot sortir en aquesta tirada (pero es queda a la pool per a les seguents)
+# Macro {id: "modifier"}: can't come up in this roll anymore (but stays in the pool for the next ones)
 $data remove storage daisukes:temp candidates[{id: "$(id)"}]

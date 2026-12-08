@@ -1,4 +1,4 @@
-# Com a corona que s'esvaeix (no hi ha ningu a prop, o fa massa estona que no troba hereu): el Rei abdica
+# As a fading crown (nobody near, or too long without finding an heir): the King abdicates
 scoreboard players operation #cid daisukes.king_id = @s daisukes.king_id
 execute if entity @s[tag=daisukes.king_reign] on vehicle run function daisukes:modifiers/king/ruler/uncrown
 execute as @e[tag=daisukes.king_heir] if score @s daisukes.king_id = #cid daisukes.king_id run function daisukes:modifiers/king/ruler/unheir

@@ -1,4 +1,4 @@
-# Com al jugador, als seus peus, durant l'entrada (#intro: de 99 a 1)
+# As the player, at their feet, during the intro (#intro: 99 down to 1)
 execute if score #intro daisukes.cw matches 77..99 run function daisukes:modifiers/clockwork/intro/clock
 execute if score #intro daisukes.cw matches 72 run playsound minecraft:block.note_block.bell player @a ~ ~ ~ 1 1.122462
 execute if score #intro daisukes.cw matches 66 run playsound minecraft:block.note_block.bell player @a ~ ~ ~ 1 1.0

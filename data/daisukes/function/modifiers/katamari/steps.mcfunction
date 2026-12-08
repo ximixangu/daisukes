@@ -1,4 +1,4 @@
-# Com a jugador gran que no va ajupit: una trepitjada cada zancada (1.2 blocs x mida; caminant o corrent, no saltant)
+# As a big player not sneaking: a footstep every stride (1.2 blocks x size; walking or sprinting, not jumping)
 scoreboard players operation @s daisukes.km_cm += @s daisukes.km_walk
 scoreboard players operation @s daisukes.km_cm += @s daisukes.km_run
 function daisukes:modifiers/katamari/quiet

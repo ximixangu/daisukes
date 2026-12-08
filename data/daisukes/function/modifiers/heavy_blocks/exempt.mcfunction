@@ -1,4 +1,4 @@
-# Blocs que pengen de parets o del sostre, o que ja cauen sols: es queden on els poses
+# Blocks that hang from walls or the ceiling, or that already fall by themselves: they stay where placed
 execute if block ~ ~ ~ #minecraft:shulker_boxes run return 1
 execute if block ~ ~ ~ #minecraft:climbable run return 1
 execute if block ~ ~ ~ #minecraft:wall_signs run return 1

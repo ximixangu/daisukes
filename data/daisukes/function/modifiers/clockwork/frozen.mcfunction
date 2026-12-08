@@ -1,4 +1,5 @@
-# Com al jugador clavat, als seus peus: brilla sempre (cada 2 s, 3 s mes) i cada #frozen_t ticks grinyola (#frozen de mal)
+# As a locked-up player, at their feet: always glowing (every 2 s, 3 s more) and every #frozen_t ticks a creak
+# (#frozen damage)
 scoreboard players operation #q daisukes.cw = #now daisukes.cw
 scoreboard players operation #q daisukes.cw += @s daisukes.cw
 scoreboard players operation #q2 daisukes.cw = #q daisukes.cw

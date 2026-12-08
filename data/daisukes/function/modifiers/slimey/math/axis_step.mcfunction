@@ -1,10 +1,11 @@
-# Mira si la velocitat arriba a #m x 0,2 blocs/s, amb #m al mig de #lo i #hi (arrodonit amunt), i tanca la meitat que no
+# Checks whether the velocity reaches #m x 0.2 blocks/s, with #m between #lo and #hi (rounded up), and drops the half
+# that doesn't
 execute if score #lo daisukes.slimey >= #hi daisukes.slimey run return 0
 scoreboard players operation #m daisukes.slimey = #lo daisukes.slimey
 scoreboard players operation #m daisukes.slimey += #hi daisukes.slimey
 scoreboard players add #m daisukes.slimey 1
 scoreboard players operation #m daisukes.slimey /= #2 daisukes.slimey
-# El llindar en decimes (#k): signe, unitats i la decima
+# The threshold in tenths (#k): sign, units and the tenth
 scoreboard players operation #k daisukes.slimey = #m daisukes.slimey
 scoreboard players operation #k daisukes.slimey *= #2 daisukes.slimey
 data modify storage daisukes:slimey t.s set value ""

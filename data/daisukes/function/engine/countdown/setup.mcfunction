@@ -1,5 +1,5 @@
-# Bossbar del compte enrere. Es crea un sol cop (si ja existeix, l'add falla i no passa res).
-# S'amaga a engine/clear: si una partida continua (mon tornat a obrir, /reload), es queda com estava
+# Countdown boss bar. Created once (if it exists, add fails and nothing happens).
+# Hidden by engine/clear: if a game carries on (world reopened, /reload), it stays as it was
 bossbar add daisukes:countdown ""
 bossbar set daisukes:countdown max 100
 bossbar set daisukes:countdown style progress

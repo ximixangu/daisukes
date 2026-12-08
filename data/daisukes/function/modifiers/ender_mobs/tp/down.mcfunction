@@ -1,4 +1,4 @@
-# Un nivell mes avall, si encara en queden
+# One level down, if any are left
 scoreboard players remove #h daisukes.em 1
 execute if score #h daisukes.em matches ..0 run return fail
 execute if score #mode daisukes.em matches 0 positioned ~ ~-1 ~ run return run function daisukes:modifiers/ender_mobs/tp/scan

@@ -1,4 +1,5 @@
-# Com al jugador que acaba de posar un bloc: on es, segons l'avenc daisukes:living_earth/where. Si no se sap (v), res a daisukes:earth w
+# As a player who just placed a block: where it is, from the advancement daisukes:living_earth/where. If unknown (v),
+# nothing in daisukes:earth w
 data remove storage daisukes:earth w
 execute unless entity @s[advancements={daisukes:living_earth/where={v=true}}] run return 0
 scoreboard players set #qx daisukes.earth 0
@@ -29,7 +30,7 @@ execute if entity @s[advancements={daisukes:living_earth/where={y32=true}}] run 
 execute if entity @s[advancements={daisukes:living_earth/where={y64=true}}] run scoreboard players add #qy daisukes.earth 64
 execute if entity @s[advancements={daisukes:living_earth/where={y128=true}}] run scoreboard players add #qy daisukes.earth 128
 execute if entity @s[advancements={daisukes:living_earth/where={y256=true}}] run scoreboard players add #qy daisukes.earth 256
-# x i z (tram q): de q/32 a (q+1)/32 blocs, i el mig del tram endavant i enrere
+# x and z (step q): from q/32 to (q+1)/32 blocks, and the middle of the step forward and back
 scoreboard players operation #t daisukes.earth = #qx daisukes.earth
 scoreboard players operation #t daisukes.earth += #qx daisukes.earth
 scoreboard players add #t daisukes.earth 1
@@ -46,7 +47,7 @@ execute store result storage daisukes:earth w.mz double -0.015625 run scoreboard
 execute store result storage daisukes:earth w.z0 double 0.03125 run scoreboard players get #qz daisukes.earth
 scoreboard players add #qz daisukes.earth 1
 execute store result storage daisukes:earth w.z1 double 0.03125 run scoreboard players get #qz daisukes.earth
-# y: el centre del bloc
+# y: the block center
 scoreboard players operation #t daisukes.earth = #qy daisukes.earth
 scoreboard players operation #t daisukes.earth += #qy daisukes.earth
 scoreboard players remove #t daisukes.earth 127

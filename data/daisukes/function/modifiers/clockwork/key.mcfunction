@@ -1,20 +1,21 @@
-# Com al jugador, als seus peus: la seva clau (si no en te, o en te mes d'una, una de nova; a l'entrada, quan arriben els rellotges)
+# As the player, at their feet: their key (if they have none, or more than one, a new one; in the intro, when the
+# clocks arrive)
 scoreboard players operation #tg daisukes.cw = @s daisukes.cw
 execute as @e[type=minecraft:item_display,tag=daisukes.cw_key] if score @s daisukes.cw = #tg daisukes.cw run tag @s add daisukes.cw_mine
 execute store result score #n daisukes.cw if entity @e[type=minecraft:item_display,tag=daisukes.cw_mine]
 execute unless score #n daisukes.cw matches 1 if score #intro daisukes.cw matches ..8 run function daisukes:modifiers/clockwork/new_key
-# Desfent-se: un pas enrere cada pocs ticks (mes a poc a poc com menys corda), amb un tic
+# Unwinding: one step back every few ticks (slower the less winding is left), with a tick
 scoreboard players set #idur daisukes.cw 2
 execute if score @s daisukes.cw_h matches ..0 if score @s daisukes.cw_t matches ..3 unless entity @s[tag=daisukes.cw_wound] run function daisukes:modifiers/clockwork/unwind
 tag @s remove daisukes.cw_wound
-# La segueix: dret, a l'esquena (una mica enrere: mirant avall no es veu); nedant, arrossegant-se o planant, per sobre
-# l'esquena i apuntant avall
+# It follows: standing, on the back (a bit behind: it can't be seen looking down); swimming, crawling or gliding,
+# above the back and pointing down
 execute positioned ~ ~1.1 ~ unless entity @s[dx=0,dy=0,dz=0] positioned as @s run function daisukes:modifiers/clockwork/follow_low
 execute positioned ~ ~1.1 ~ if entity @s[dx=0,dy=0,dz=0] positioned as @s anchored eyes positioned ^ ^ ^ rotated ~ 0 positioned ^ ^-0.35 ^-0.38 as @e[type=minecraft:item_display,tag=daisukes.cw_mine] run tp @s ~ ~ ~ ~ 0
-# Si ha girat, la clau mostra el pas nou
+# If it turned, the key shows the new step
 scoreboard players operation #pk daisukes.cw = @s daisukes.cw_k
 execute as @e[type=minecraft:item_display,tag=daisukes.cw_mine] unless score @s daisukes.cw_k = #pk daisukes.cw run function daisukes:modifiers/clockwork/step
-# Lliure: espurnes; poca corda: fum
+# Free: sparks; little winding: smoke
 scoreboard players operation #q daisukes.cw = #now daisukes.cw
 scoreboard players operation #q daisukes.cw += @s daisukes.cw
 scoreboard players operation #q daisukes.cw %= #10 daisukes.cw

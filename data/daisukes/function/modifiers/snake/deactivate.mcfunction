@@ -1,4 +1,4 @@
-# Les cues s'encongeixen fins a desapareixer (leftovers les treu del tot en menys d'1 s)
+# Tails shrink until they disappear (leftovers removes them completely within 1 s)
 execute as @e[type=minecraft:block_display,tag=daisukes.sn_seg] run function daisukes:modifiers/snake/seg/retire
 tag @a remove daisukes.sn_on
 tag @a remove daisukes.sn_me

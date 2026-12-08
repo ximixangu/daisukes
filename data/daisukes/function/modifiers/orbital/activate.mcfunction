@@ -1,7 +1,7 @@
-# Orbital: orbes que t'envolten i s'han de picar abans que esclatin
-#  orb: valors globals | orb_id: jugador / orba (i les seves pells) | orb_owner: de qui es l'orba
-#  orb_age, orb_life: edat i fusible (ticks) | orb_color: contorn | orb_hp: cops que aguanta | orb_size: mida de la pell
-#  orb_timer: ticks fins a la seguent orba d'aquest jugador
+# Orbital: orbs circle you and must be hit before they explode
+#  orb: global values | orb_id: player / orb (and its skins) | orb_owner: whose orb it is
+#  orb_age, orb_life: age and fuse (ticks) | orb_color: outline | orb_hp: hits it takes | orb_size: skin size
+#  orb_timer: ticks to this player's next orb
 scoreboard objectives add daisukes.orb dummy
 scoreboard objectives add daisukes.orb_id dummy
 scoreboard objectives add daisukes.orb_owner dummy
@@ -15,9 +15,9 @@ scoreboard players set #6 daisukes.orb 6
 scoreboard players set #20 daisukes.orb 20
 scoreboard players set #1000 daisukes.orb 1000
 
-# Temps des que ha sortit (fa pujar la dificultat) i quants tipus d'orba poden sortir ja
+# Time since it started (raises the difficulty) and how many orb kinds can come up already
 scoreboard players set #time daisukes.orb 0
 scoreboard players set #kinds daisukes.orb 6
 
-# Entrada: les cinc orbes surten de cada jugador en estrella i es trenquen alhora
+# Intro: the five orbs come out of every player in a star and break at once
 execute as @e[type=minecraft:player,gamemode=!spectator] at @s anchored eyes positioned ^ ^ ^ run function daisukes:modifiers/orbital/intro

@@ -1,4 +1,4 @@
-# Com a jugador: la casella amb cantonada de baix a #x #y #z (la de dalt, +#d) es prova (pick/try)
+# As a player: the cell with its bottom corner at #x #y #z (top one, +#d) is tried (pick/try)
 execute store result storage daisukes:world_edit try.x int 1 run scoreboard players get #x daisukes.we
 execute store result storage daisukes:world_edit try.y int 1 run scoreboard players get #y daisukes.we
 execute store result storage daisukes:world_edit try.z int 1 run scoreboard players get #z daisukes.we

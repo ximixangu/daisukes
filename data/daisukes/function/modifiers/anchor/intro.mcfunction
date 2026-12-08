@@ -1,4 +1,4 @@
-# Com a cada jugador: sis cadenes en cercle (2,6 blocs), cada una surt 2 ticks despres de l'anterior
+# As each player: six chains in a circle (2.6 blocks), each rising 2 ticks after the previous one
 execute rotated ~0 0 positioned ^ ^ ^2.6 run function daisukes:modifiers/anchor/intro_chain
 scoreboard players set @e[type=minecraft:block_display,tag=daisukes.anchor_new] daisukes.anchor_t 2
 tag @e[type=minecraft:block_display,tag=daisukes.anchor_new] remove daisukes.anchor_new

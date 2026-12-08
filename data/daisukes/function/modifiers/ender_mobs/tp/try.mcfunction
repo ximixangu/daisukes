@@ -1,4 +1,4 @@
-# Un intent: una columna a l'atzar, entre #near i #far blocs en qualsevol direccio
+# One try: a random column between #near and #far blocks away in any direction
 execute store result storage daisukes:ender_mobs at.yaw int 1 run random value 0..359
 execute store result score #r daisukes.em run random value 0..9999
 scoreboard players operation #r daisukes.em %= #span daisukes.em

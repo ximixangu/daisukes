@@ -1,15 +1,15 @@
-# Animacio de victoria (victory/start; per provar-la sense acabar la partida: /function daisukes:debug/victory)
-#  - "VICTORY!" lletra a lletra amb una escala que puja; despres el titol sencer amb la fanfara (victory/title)
-#  - Durant #victory_seconds, petards i confeti al voltant de cada jugador cada mig segon (victory/beat)
-#  - Als 10 s, quan el drac ja ha acabat la seva animacio de mort, sona el disc "chirp"
+# Victory animation (victory/start; to test it without ending the game: /function daisukes:debug/victory)
+#  - "VICTORY!" letter by letter on a rising scale, then the full title with the fanfare (victory/title)
+#  - For #victory_seconds, fireworks and confetti around every player every half second (victory/beat)
+#  - At 10 s, once the dragon's death animation is over, the "chirp" disc plays
 scoreboard players set #title_step daisukes.victory 0
 scoreboard players set #beat daisukes.victory 0
 
-# Un cop de petards cada mig segon: 2 per cada segon de #victory_seconds
+# A round of fireworks every half second: 2 per second of #victory_seconds
 scoreboard players operation #fireworks_beats daisukes.victory = #victory_seconds daisukes.config
 scoreboard players operation #fireworks_beats daisukes.victory += #victory_seconds daisukes.config
 
-# El bucle continua fins que s'acaba la canco (comenca al cop 18 i dura 185 s = 370 cops), o els petards si duren mes
+# The loop runs until the song ends (starts at beat 18 and lasts 185 s = 370 beats), or the fireworks if longer
 scoreboard players set #beat_end daisukes.victory 392
 scoreboard players operation #beat_end daisukes.victory > #fireworks_beats daisukes.victory
 

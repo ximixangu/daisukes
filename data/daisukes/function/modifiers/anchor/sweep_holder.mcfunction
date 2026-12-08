@@ -1,4 +1,4 @@
-# Com a un marc, una estaca o un allay
+# As a frame, an armor stand or an allay
 execute if items entity @s contents *[minecraft:custom_data~{daisukes_anchor:{}}] run item modify entity @s contents daisukes:anchor/unmark
 execute if items entity @s weapon.mainhand *[minecraft:custom_data~{daisukes_anchor:{}}] run item modify entity @s weapon.mainhand daisukes:anchor/unmark
 execute if items entity @s weapon.offhand *[minecraft:custom_data~{daisukes_anchor:{}}] run item modify entity @s weapon.offhand daisukes:anchor/unmark

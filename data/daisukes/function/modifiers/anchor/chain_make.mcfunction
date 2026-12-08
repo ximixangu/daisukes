@@ -1,5 +1,5 @@
-# 15 baules de cadena a l'ull de l'ancora. Cadascuna ja porta a la transformacio la seva distancia (z):
-# n'hi ha prou de girar-les totes cap a l'encadenat (chain_draw). Comencen amagades (mida 0)
+# 15 chain links at the anchor's eye. Each already has its distance (z) in the transformation: turning them all toward
+# the chained player is enough (chain_draw). They start hidden (size 0)
 summon minecraft:block_display ~ ~ ~ {Tags: ["daisukes.anchor", "daisukes.anchor_chain", "daisukes.anchor_new"], block_state: {Name: "minecraft:iron_chain"}, transformation: {left_rotation: [0.7071068f, 0f, 0f, 0.7071068f], right_rotation: [0f, 0f, 0f, 1f], translation: [-0.4f, 0.4f, 0f], scale: [0f, 0f, 0f]}, teleport_duration: 2, interpolation_duration: 0}
 scoreboard players set @e[type=minecraft:block_display,tag=daisukes.anchor_chain,tag=daisukes.anchor_new] daisukes.anchor_i 0
 tag @e[type=minecraft:block_display,tag=daisukes.anchor_chain,tag=daisukes.anchor_new] add daisukes.anchor_c

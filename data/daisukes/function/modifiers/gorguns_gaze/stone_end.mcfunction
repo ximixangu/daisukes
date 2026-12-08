@@ -1,4 +1,4 @@
-# S'esquerda la pedra i el jugador es pot tornar a moure
+# The stone cracks and the player can move again
 scoreboard players set @s daisukes.petrified 0
 attribute @s minecraft:movement_speed modifier remove daisukes:petrified
 attribute @s minecraft:jump_strength modifier remove daisukes:petrified

@@ -1,4 +1,4 @@
-# En desactivar-se: fora les barres daisukes:king_#ids ... _1 (tambe les de corones en chunks sense carregar)
+# On deactivation: bars daisukes:king_#ids ... _1 go (also those of crowns in unloaded chunks)
 execute store result storage daisukes:king arg.id int 1 run scoreboard players get #ids daisukes.king
 function daisukes:modifiers/king/bar/remove with storage daisukes:king arg
 scoreboard players remove #ids daisukes.king 1

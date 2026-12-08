@@ -1,6 +1,6 @@
 tp @s ~ ~ ~
 execute if score #time daisukes.shift > #roll daisukes.shift run return 0
-# Posició: x = ((i-4)*100 -/+ desplaçament + 450) mod 900 - 450, en centèsimes de casella (0 = al mig)
+# Position: x = ((i-4)*100 -/+ offset + 450) mod 900 - 450, in hundredths of a slot (0 = middle)
 scoreboard players operation #x daisukes.shift = @s daisukes.shift
 scoreboard players remove #x daisukes.shift 4
 scoreboard players operation #x daisukes.shift *= #100 daisukes.shift
@@ -9,7 +9,7 @@ execute if score #d daisukes.shift matches 2 run scoreboard players operation #x
 scoreboard players add #x daisukes.shift 450
 scoreboard players operation #x daisukes.shift %= #900 daisukes.shift
 scoreboard players remove #x daisukes.shift 450
-# Mida: plena al mig i petita a les puntes (així el salt d'una punta a l'altra no es veu)
+# Size: full in the middle and small at the ends (so the jump from one end to the other isn't seen)
 scoreboard players operation #z daisukes.shift = #x daisukes.shift
 execute if score #z daisukes.shift matches ..-1 run scoreboard players operation #z daisukes.shift *= #-1 daisukes.shift
 scoreboard players set #sz daisukes.shift 450

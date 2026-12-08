@@ -1,5 +1,5 @@
-# Com al creaking que tremola: cada tick, una mica de costat i el cap amunt o avall (tot suma zero). Nomes a terra: si no,
-# para (un tp en l'aire el deixaria surant)
+# As a shaking creaking: every tick, a bit sideways and the head up or down (it all adds up to zero). Only on the
+# ground: otherwise it stops (a tp in mid-air would leave it floating)
 scoreboard players remove @s daisukes.heart_s 1
 execute unless predicate {condition: "minecraft:entity_properties", entity: "this", predicate: {flags: {is_on_ground: true}}} run return run scoreboard players set @s daisukes.heart_s 0
 execute if score @s daisukes.heart_s matches 7 run tp @s ^0.08 ^ ^ ~ ~6

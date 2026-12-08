@@ -1,5 +1,5 @@
-# Una fase del resum per fites (settings/summary_milestones): #t gran i #l petit (sense els de mes a l'inici),
-# a daisukes:menu steps.s<#n> com a text: "3-2" si alterna, "3" si no
+# One phase of the milestones summary (settings/summary_milestones): #t high and #l low (before the extra start
+# modifiers) become text in daisukes:menu steps.s<#n>: "3-2" if it alternates, "3" if not
 scoreboard players operation #t daisukes.math += #o daisukes.math
 scoreboard players operation #l daisukes.math += #o daisukes.math
 execute if score #max_count daisukes.config matches 1.. run scoreboard players operation #t daisukes.math < #max_count daisukes.config

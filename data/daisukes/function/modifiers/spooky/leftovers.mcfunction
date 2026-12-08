@@ -1,4 +1,4 @@
-# Cada segon (core/leftovers), si Spooky no es actiu: les carbasses que tornen (jugadors que estaven desconnectats,
-# objectes que eren en chunks sense carregar) i els mobs que eren en chunks sense carregar, que es tornen a veure
+# Every second (core/leftovers) while Spooky is not active: returning pumpkins (players who were offline, items in
+# unloaded chunks) and mobs that were in unloaded chunks, which become visible again
 execute if data storage daisukes:state {active: ["spooky"]} run return 0
 function daisukes:modifiers/spooky/clear

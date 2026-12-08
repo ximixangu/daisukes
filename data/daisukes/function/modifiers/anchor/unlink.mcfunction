@@ -1,4 +1,4 @@
-# Com a una baula de la cadena (al seu lloc i amb el seu gir): salta cap a un costat, l'altra cap a l'altre
+# As a chain link (in place and with its rotation): flies to one side, the other one to the other side
 execute if score @s daisukes.anchor_i matches 0 positioned ^ ^ ^0.40 rotated ~-90 0 run function daisukes:modifiers/anchor/shard
 execute if score @s daisukes.anchor_i matches 1 positioned ^ ^ ^1.20 rotated ~90 0 run function daisukes:modifiers/anchor/shard
 execute if score @s daisukes.anchor_i matches 2 positioned ^ ^ ^2.00 rotated ~-90 0 run function daisukes:modifiers/anchor/shard

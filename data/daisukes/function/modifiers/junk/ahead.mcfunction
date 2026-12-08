@@ -1,9 +1,9 @@
-# Com a jugador, als seus peus, quan camina (#junk_f i #junk_l de drop). A 3-6 blocs cap on va (5-8 si corre),
-# amb un bloc de marge a cada eix: queda al seu cami i la recull en passar-hi
+# As a player, at their feet, while walking (#junk_f and #junk_l from drop). 3-6 blocks where they're heading (5-8 when
+# sprinting), with one block of slack per axis: it lands in their path and they pick it up walking by
 execute store result score #junk_d daisukes.math run random value 3..6
 execute if predicate daisukes:junk/sprinting run scoreboard players add #junk_d daisukes.math 2
 
-# En diagonal (endavant o enrere i a un costat alhora), 7/10 a cada eix: que quedi a la mateixa distancia
+# Diagonal (forward or back and sideways at once), 7/10 per axis: so it ends up at the same distance
 execute unless score #junk_f daisukes.math matches 0 unless score #junk_l daisukes.math matches 0 run scoreboard players operation #junk_d daisukes.math *= #7 daisukes.junk
 execute unless score #junk_f daisukes.math matches 0 unless score #junk_l daisukes.math matches 0 run scoreboard players operation #junk_d daisukes.math /= #10 daisukes.junk
 

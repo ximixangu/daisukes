@@ -1,6 +1,6 @@
-# Com al jugador en ple salt: si anava de pressa en un eix (fa 2 ticks o menys) i s'hi ha aturat de cop quan encara hi
-# havia d'anar, ha picat contra una paret i rebota. jk_cx i jk_cz: 2 en anar de pressa cap a +x (+z), -2 cap a -x (-z).
-# El primer tick enlaire (#first) no cal que hi anes de pressa abans: saltaves de cara a la paret
+# As a player mid-jump: if they moved fast along an axis (2 ticks ago or less) and stopped suddenly while still due to
+# move, they hit a wall and bounce. jk_cx and jk_cz: 2 when moving fast toward +x (+z), -2 toward -x (-z).
+# On the first tick in the air (#first) no speed is needed before: they jumped facing the wall
 execute if score #first daisukes.jk matches 1 if predicate daisukes:jump_king/stop_x if score #ox daisukes.jk matches 500.. run scoreboard players set @s daisukes.jk_cx 1
 execute if score #first daisukes.jk matches 1 if predicate daisukes:jump_king/stop_x if score #ox daisukes.jk matches ..-500 run scoreboard players set @s daisukes.jk_cx -1
 execute if score #first daisukes.jk matches 1 if predicate daisukes:jump_king/stop_z if score #oz daisukes.jk matches 500.. run scoreboard players set @s daisukes.jk_cz 1
@@ -21,7 +21,7 @@ execute if score @s daisukes.jk_cz matches 1.. run scoreboard players remove @s 
 execute if score @s daisukes.jk_cz matches ..-1 run scoreboard players add @s daisukes.jk_cz 1
 execute if predicate daisukes:jump_king/move_pz run scoreboard players set @s daisukes.jk_cz 2
 execute if predicate daisukes:jump_king/move_nz run scoreboard players set @s daisukes.jk_cz -2
-# Rebota: cap enrere en aquell eix, amb el #bounce % de la velocitat amb que ha picat
+# Bounce: backward on that axis, with #bounce % of the impact speed
 execute if score #bx daisukes.jk matches 1 run scoreboard players operation @s daisukes.jk_vx = #ox daisukes.jk
 execute if score #bx daisukes.jk matches 1 run scoreboard players operation @s daisukes.jk_vx *= #bounce daisukes.jk
 execute if score #bx daisukes.jk matches 1 run scoreboard players operation @s daisukes.jk_vx /= #-100 daisukes.jk

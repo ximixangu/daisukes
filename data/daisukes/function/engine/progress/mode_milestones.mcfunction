@@ -1,12 +1,13 @@
-# Mode per fites (Daisuke's), des d'engine/progress/update_count. Fases (nomes pugen):
-#   1 al principi
-#   2 dificultat 2-1: passats #alternate_seconds o en entrar al Nether
-#   3 vara de blaze (Into Fire) i tracte amb un piglin (com Oh Shiny), en qualsevol ordre
-#   4 dificultat 3-2: #late_seconds despres de la fase 3
-#   5 fortalesa, stronghold (Eye Spy)
-#   6 End, batalla contra el drac
-# Els nombres de core/load son amb 1 modificador a l'inici (1 · 2-1 · 2 · 3-2 · 3 · 4): si al menu se'n trien
-# mes (#start_count), totes les fases en tenen els mateixos de mes
+# Milestones mode (Daisuke's), from engine/progress/update_count. Phases (they only go up):
+#   1 at the start
+#   2 difficulty 2-1: after #alternate_seconds or on entering the Nether
+#   3 blaze rod (Into Fire) and piglin trade (as in Oh Shiny), in any order; or at 4x #alternate_seconds
+#   4 difficulty 3-2: #late_seconds after phase 3; or at 7x #alternate_seconds
+#   5 stronghold (Eye Spy)
+#   6 End, dragon fight
+# The time triggers need #alternate_seconds above 0 (0 = Nether and goals only).
+# The counts in core/load are for 1 modifier at the start (1 · 2-1 · 2 · 3-2 · 3 · 4): more at the start
+# (#start_count) adds the same to every phase
 scoreboard players operation #phase_ticks daisukes.math = #alternate_seconds daisukes.config
 scoreboard players operation #phase_ticks daisukes.math *= #20 daisukes.math
 execute if score #alternate_seconds daisukes.config matches 1.. if score #elapsed daisukes.engine >= #phase_ticks daisukes.math run scoreboard players set #new_phase daisukes.math 2
@@ -16,8 +17,7 @@ scoreboard players operation #phase_ticks daisukes.math = #alternate_seconds dai
 scoreboard players operation #phase_ticks daisukes.math *= #2 daisukes.math
 scoreboard players operation #phase_ticks daisukes.math *= #2 daisukes.math
 scoreboard players operation #phase_ticks daisukes.math *= #20 daisukes.math
-execute if score #elapsed daisukes.engine >= #phase_ticks daisukes.math run scoreboard players set #new_phase daisukes.math 3
-
+execute if score #alternate_seconds daisukes.config matches 1.. if score #elapsed daisukes.engine >= #phase_ticks daisukes.math run scoreboard players set #new_phase daisukes.math 3
 execute if score #nether_goals daisukes.engine matches 1 run scoreboard players set #new_phase daisukes.math 3
 
 scoreboard players operation #phase_ticks daisukes.math = #late_seconds daisukes.config
@@ -28,14 +28,13 @@ execute if score #nether_goals daisukes.engine matches 1 if score #elapsed daisu
 scoreboard players operation #phase_ticks daisukes.math = #alternate_seconds daisukes.config
 scoreboard players operation #phase_ticks daisukes.math *= #7 daisukes.math
 scoreboard players operation #phase_ticks daisukes.math *= #20 daisukes.math
-execute if score #elapsed daisukes.engine >= #phase_ticks daisukes.math run scoreboard players set #new_phase daisukes.math 4
-
+execute if score #alternate_seconds daisukes.config matches 1.. if score #elapsed daisukes.engine >= #phase_ticks daisukes.math run scoreboard players set #new_phase daisukes.math 4
 
 execute if score #stronghold_reached daisukes.engine matches 1 run scoreboard players set #new_phase daisukes.math 5
 
 execute if score #end_reached daisukes.engine matches 1 run scoreboard players set #new_phase daisukes.math 6
 
-# Nombres de la fase (gran i petit)
+# Counts of the phase (high and low)
 scoreboard players set #new_top daisukes.math 1
 scoreboard players set #new_low daisukes.math 1
 execute if score #new_phase daisukes.math matches 2 run scoreboard players operation #new_top daisukes.math = #alternate_high daisukes.config
@@ -49,7 +48,7 @@ execute if score #new_phase daisukes.math matches 5 run scoreboard players opera
 execute if score #new_phase daisukes.math matches 6 run scoreboard players operation #new_top daisukes.math = #end_count daisukes.config
 execute if score #new_phase daisukes.math matches 6 run scoreboard players operation #new_low daisukes.math = #end_count daisukes.config
 
-# Modificadors de mes a l'inici
+# Extra modifiers at the start
 scoreboard players operation #offset daisukes.math = #start_count daisukes.config
 scoreboard players remove #offset daisukes.math 1
 scoreboard players operation #new_top daisukes.math += #offset daisukes.math

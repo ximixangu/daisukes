@@ -1,5 +1,5 @@
-# Com a mob muntable de la xarxa, als peus: la seva ombra hi va (si no la troba, una de nova). Les llames del
-# comerciant desapareixen amb ell sense morir-se: quan els queden 2 ticks (DespawnDelay), l'ombra ho sap
+# As a rideable network mob, at its feet: its shadow goes there (if not found, a new one). The trader's llamas despawn
+# with it without dying: when they have 2 ticks left (DespawnDelay), the shadow knows
 scoreboard players operation #t daisukes.oc = @s daisukes.oc_id
 scoreboard players set #dd daisukes.oc 100
 execute if entity @s[type=minecraft:trader_llama] store result score #dd daisukes.oc run data get entity @s DespawnDelay

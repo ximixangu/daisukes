@@ -9,10 +9,16 @@
       "color": "#9C6B3C",
       "bold": true
     },
-    "description": {
-      "text": "Roots burst out at your feet: keep walking or they tie you down. Pull until they snap, or get a friend with an axe",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "Roots burst out at your feet: keep walking or they tie you down. Pull until they snap, or get a friend with an axe",
+        "color": "white"
+      },
+      {
+        "text": "\nNow and then, roots burst out of the ground at everyone's feet at once. If you're already walking they miss you, but if you're standing still or sneaking they tie you down. While tied you can't jump or hit anything, and every step pulls on the roots: keep straining against the most stretched one until it snaps. A friend who isn't tied can chop them off with an axe.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

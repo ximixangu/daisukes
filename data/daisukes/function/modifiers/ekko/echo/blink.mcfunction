@@ -1,4 +1,4 @@
-# Com al jugador, l'ultim segon: el seu eco s'apaga i s'encen cada 4 ticks, avisant que hi torna
+# As the player, in the last second: their echo blinks every 4 ticks, warning that they're going back
 scoreboard players operation #b daisukes.ek = @s daisukes.ek_t
 scoreboard players operation #b daisukes.ek /= #4 daisukes.ek
 scoreboard players operation #b daisukes.ek %= #2 daisukes.ek

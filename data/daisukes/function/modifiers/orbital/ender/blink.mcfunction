@@ -1,4 +1,4 @@
-# Cada segon salta a un altre lloc al teu voltant (la pell no s'hi llisca: teleport_duration 0)
+# Every second it jumps to another spot around you (the skin doesn't glide there: teleport_duration 0)
 execute unless score @s daisukes.orb_age matches 1.. run return 0
 scoreboard players operation #m daisukes.orb = @s daisukes.orb_age
 scoreboard players operation #m daisukes.orb %= #20 daisukes.orb

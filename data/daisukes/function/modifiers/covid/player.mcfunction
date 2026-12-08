@@ -1,6 +1,6 @@
-# Com a jugador (no espectador), on es. L'exposicio (daisukes.covid) puja cada tick segons el mob mes proper: 1 a 10
-# blocs, 2 a 5 i 4 a 1,5. Sense cap mob a 10 blocs, baixa 2. Amb 40 (1 s a 5 blocs) nausea, i cada 200 (5 s) un nivell
-# mes de wither, fins al VI: mes amunt el wither ja no canvia
+# As a player (not spectator), where they are. Exposure (daisukes.covid) goes up every tick by the nearest mob: 1 within
+# 10 blocks, 2 within 5 and 4 within 1.5. With no mob within 10 blocks it goes down 2. At 40 (1 s at 5 blocks) nausea,
+# and every 200 (5 s) one more wither level, up to VI: above that the wither doesn't change
 scoreboard players set #rate daisukes.covid -2
 execute if entity @e[type=!minecraft:player,tag=!daisukes.jeb_sheep,type=!#daisukes:non_mob,distance=..10] run scoreboard players set #rate daisukes.covid 1
 execute if entity @e[type=!minecraft:player,tag=!daisukes.jeb_sheep,type=!#daisukes:non_mob,distance=..5] run scoreboard players set #rate daisukes.covid 2

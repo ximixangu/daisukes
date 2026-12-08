@@ -1,5 +1,4 @@
-# Com al jugador: #acc per eix cap a #a (endavant) i #b (esquerra), segons cap on mira: endavant (-sin, cos), esquerra
-# (cos, sin)
+# As the player: #acc per axis toward #a (forward) and #b (left), by the look: forward (-sin, cos), left (cos, sin)
 execute store result score #ang daisukes.jk run data get entity @s Rotation[0] 10
 function daisukes:modifiers/jump_king/math/trig
 scoreboard players operation #n daisukes.jk = #cos daisukes.jk

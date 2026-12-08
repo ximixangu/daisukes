@@ -1,3 +1,4 @@
-# Torna a un món on Sleight of Hand ja no és actiu però li'n quedaven restes (món tancat, desconnexió...): tot torna a la normalitat
+# Back in a world where Sleight of Hand is no longer active but leftovers remained (world closed, disconnected...):
+# everything back to normal
 function daisukes:modifiers/hotbar_shift/recover
 kill @e[type=item_display,tag=daisukes.shift_fx,distance=..32]

@@ -1,12 +1,12 @@
-# Snake. Cada jugador te una cua de trossos (block_display d'un bloc, amb llum propia i contorn) a les caselles per on
-# ha passat. Es mira la columna (x, z) dels peus: quan en canvia, la casella d'on surt (a l'altura on era) passa a ser
-# el tros mes nou i, si la cua ja fa la seva llargada, el mes vell desapareix. Saltar al mateix lloc, fer un pilar o
-# caure en vertical no fan avancar la cua. Un tros nou no fa mal fins que el seu amo ja no el toca (si no, cada pas ja
-# faria mal); despres, a tothom qui el toqui, amb el cos sencer (el seu amo inclos)
-#  daisukes.sn: valors globals i configuracio   daisukes.sn_id: id de cada jugador i amo de cada tros
-#  daisukes.sn_seq: ordre dels trossos (jugador: el comptador)   daisukes.sn_len: llargada de la cua de cada jugador
-#  daisukes.sn_x, _y, _z, _dim: ultima casella de cada jugador   daisukes.sn_cd: recarrega de les mossegades
-#  daisukes.sn_t: compte enrere dels trossos que desapareixen o fan pampallugues
+# Snake. Each player has a tail of segments (one-block block_displays, self-lit and outlined) on the squares they passed.
+# The feet column (x, z) is tracked: when it changes, the square they leave (at the height they were) becomes the newest
+# segment and, if the tail is already at its length, the oldest one disappears. Jumping in place, pillaring or falling
+# straight down don't advance the tail. A new segment doesn't hurt until its owner stops touching it (otherwise every
+# step would hurt); after that it hurts anyone who touches it with any part of the body (its owner included)
+#  daisukes.sn: global values and settings   daisukes.sn_id: id of each player and owner of each segment
+#  daisukes.sn_seq: segment order (player: the counter)   daisukes.sn_len: each player's tail length
+#  daisukes.sn_x, _y, _z, _dim: each player's last square   daisukes.sn_cd: bite cooldown
+#  daisukes.sn_t: countdown of segments disappearing or flashing
 scoreboard objectives add daisukes.sn dummy
 scoreboard objectives add daisukes.sn_id dummy
 scoreboard objectives add daisukes.sn_seq dummy
@@ -17,27 +17,27 @@ scoreboard objectives add daisukes.sn_z dummy
 scoreboard objectives add daisukes.sn_dim dummy
 scoreboard objectives add daisukes.sn_cd dummy
 scoreboard objectives add daisukes.sn_t dummy
-# Morts (la cua desapareix i torna a comencar on reapareix) i trossos de pastis (tambe fan creixer la cua)
+# Deaths (the tail disappears and starts over where they respawn) and cake slices (they grow the tail too)
 scoreboard objectives add daisukes.sn_dead deathCount
 scoreboard objectives add daisukes.sn_cake minecraft.custom:minecraft.eat_cake_slice
 
 # =====================================================================
-#  CONFIGURACIO (es llegeix en activar-se: despres de canviar-la, /reload i torna'l a activar)
+#  SETTINGS (read on activation: after changing them, /reload and activate it again)
 # =====================================================================
-# Llargada de la cua, en blocs: al principi, quant creix cada cop que menges i el maxim
+# Tail length, in blocks: at the start, how much it grows each time you eat and the max
 scoreboard players set #start daisukes.sn 10
 scoreboard players set #grow daisukes.sn 5
 scoreboard players set #max daisukes.sn 100
-# Mal de cada mossegada, en mitjos cors (4 = 2 cors). Tipus magic: l'armadura no el redueix (la proteccio si)
+# Damage of each bite, in half hearts (4 = 2 hearts). Magic type: armor doesn't reduce it (protection does)
 scoreboard players set #damage daisukes.sn 6
-# Ticks que han de passar perque una cua et torni a fer mal
+# Ticks before a tail can hurt you again
 scoreboard players set #cooldown daisukes.sn 1
-# Salt mes llarg, en blocs d'un tick al seguent, que encara omple la cua pel mig (corrent sobre gel, Ender Step...).
-# Un salt mes llarg es un teletransport (perla, Chorus Food...): no hi deixa trossos i la cua es queda on era
+# Longest jump, in blocks from one tick to the next, that still fills the tail in between (sprinting on ice, Ender
+# Step...). A longer jump is a teleport (pearl, Chorus Food...): no segments and the tail stays where it was
 scoreboard players set #fill daisukes.sn 10
-# Contorn brillant de color (es veu a traves de les parets): 1 si, 0 no
+# Glowing colored outline (visible through walls): 1 yes, 0 no
 scoreboard players set #glow daisukes.sn 0
-# Bloc de la cua i color del contorn (enter RGB: 3800852 = #39FF14, verd fosforit)
+# Tail block and outline color (RGB integer: 3800852 = #39FF14, neon green)
 data modify storage daisukes:snake config set value {block: "minecraft:lime_concrete", color: 3800852}
 # =====================================================================
 
@@ -58,7 +58,7 @@ execute store result storage daisukes:snake config.damage int 1 run scoreboard p
 execute store result storage daisukes:snake config.glow int 1 run scoreboard players get #glow daisukes.sn
 scoreboard players set #2 daisukes.sn 2
 
-# Res d'una activacio anterior (si el mon es va tancar amb el modificador actiu): ni cues, ni ids, ni caselles
+# Nothing from an earlier activation (if the world closed with the modifier active): no tails, ids or squares
 function daisukes:modifiers/snake/clear
 scoreboard players reset * daisukes.sn_id
 scoreboard players reset * daisukes.sn_seq

@@ -1,4 +1,5 @@
-# S'encen: la TNT surt de terra brillant, flaix, anell de foc i xiulet. Esclata en $(fuse) ticks (daisukes.bspot = lloc a la cadena)
+# Lights: the TNT rises from the ground glowing, flash, ring of fire and a whistle. Explodes in $(fuse) ticks
+# (daisukes.bspot = place in the chain)
 tag @s add daisukes.bspot_lit
 $scoreboard players set @s daisukes.bspot_fx $(fuse)
 scoreboard players set @s daisukes.bspot 0

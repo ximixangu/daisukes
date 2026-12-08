@@ -1,5 +1,5 @@
-# Com a jugador: treu el modificador daisukes:katamari de tots els atributs que pot tenir un jugador (no nomes els de
-# config.attributes, per si la llista ha canviat mentre era desconnectat). Torna a la mida normal
+# As a player: removes the daisukes:katamari modifier from every attribute a player can have (not only those in
+# config.attributes, in case the list changed while they were offline). Back to normal size
 attribute @s minecraft:armor modifier remove daisukes:katamari
 attribute @s minecraft:armor_toughness modifier remove daisukes:katamari
 attribute @s minecraft:attack_damage modifier remove daisukes:katamari

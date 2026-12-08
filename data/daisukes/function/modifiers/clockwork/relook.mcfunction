@@ -1,4 +1,4 @@
-# Com al jugador que canvia d'aspecte (#lk): la clau (brilla si es plena, fosca si en queda poca) i la barra
+# As a player changing look (#lk): the key (glows when full, dark when low) and the bar
 scoreboard players operation @s daisukes.cw_v = #lk daisukes.cw
 scoreboard players operation #tg daisukes.cw = @s daisukes.cw
 execute as @e[type=minecraft:item_display,tag=daisukes.cw_key] if score @s daisukes.cw = #tg daisukes.cw run function daisukes:modifiers/clockwork/key_item

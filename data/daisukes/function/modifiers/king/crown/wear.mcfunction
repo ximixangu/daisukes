@@ -1,5 +1,5 @@
-# Com a corona que arriba al cap de qui ha mort el Rei (king_dest): la porta fins que s'acabi l'interregne, 2 blocs
-# per sobre dels ulls (crown/worn)
+# As a crown reaching the head of the King's killer (king_dest): worn until the interregnum ends, 2 blocks above the
+# eyes (crown/worn)
 tag @s remove daisukes.king_fly
 tag @s remove daisukes.king_to_wearer
 tag @s add daisukes.king_worn

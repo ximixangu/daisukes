@@ -1,2 +1,2 @@
-# El fons d'una columna: a l'ultim cop de la cadena, s'hi obrira el voltant (un marcador)
+# The bottom of a column: on the last hit of the chain, the surroundings open there (a marker)
 execute if score #hits daisukes.weight = #chain daisukes.weight run summon minecraft:marker ~ ~ ~ {Tags: ["daisukes.weight", "daisukes.weight_bot"]}

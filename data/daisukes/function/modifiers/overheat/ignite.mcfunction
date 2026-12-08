@@ -1,5 +1,5 @@
-# Com a jugador que s'acaba de sobreescalfar, als seus peus: s'encen i cremara fins que toqui aigua.
-# No es foc de debo (no s'apaga amb la pluja ni crema res): flames al voltant i el mal de burn
+# As a player who just overheated, at their feet: lights up and burns until they touch water.
+# It's not real fire (rain doesn't put it out and it burns nothing): flames around and the burn damage
 scoreboard players operation @s daisukes.heat = #max daisukes.heat
 scoreboard players set @s daisukes.heat_b 1
 

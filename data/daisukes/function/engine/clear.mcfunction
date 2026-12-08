@@ -1,5 +1,5 @@
-# Que no quedi res de la tirada anterior: es desactiven els modificadors actius i s'amaga la bossbar.
-# Ho fan servir engine/stop i core/load (quan no continua cap partida en marxa)
+# Leaves nothing of the last roll: deactivates the active modifiers and hides the boss bar.
+# Used by engine/stop and core/load (when no game carries on)
 execute if data storage daisukes:state active[0] run function daisukes:engine/deactivate_execute
 data remove storage daisukes:state active
 data remove storage daisukes:temp display_texts

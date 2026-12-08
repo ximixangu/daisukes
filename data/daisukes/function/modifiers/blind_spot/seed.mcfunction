@@ -1,5 +1,5 @@
-# Com a jugador: una carrega a 6-16 blocs en qualsevol direccio. Torna 1 si l'ha posada, 0 si no hi cabia
-# i -1 si ja n'hi ha #cap a 16 blocs
+# As a player: one charge 6-16 blocks away in any direction. Returns 1 if placed, 0 if it didn't fit and -1 if there
+# are already #cap within 16 blocks
 execute store result score #n daisukes.bspot if entity @e[type=minecraft:marker,tag=daisukes.bspot,distance=..16]
 execute if score #n daisukes.bspot >= #cap daisukes.bspot run return -1
 execute store result score #yaw daisukes.bspot run random value 0..359

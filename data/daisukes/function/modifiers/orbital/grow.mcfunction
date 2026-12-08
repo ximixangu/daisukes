@@ -1,4 +1,4 @@
-# Creix a poc a poc fins que comenca a inflar-se (3 ticks abans d'esclatar)
+# Grows slowly until it starts to inflate (3 ticks before exploding)
 scoreboard players set #k daisukes.orb 1350
 scoreboard players operation #d daisukes.orb = #left daisukes.orb
 scoreboard players remove #d daisukes.orb 3

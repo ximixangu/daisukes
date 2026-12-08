@@ -1,5 +1,5 @@
-# Com a corona del Rei, cada mig segon: tots els monstres a menys de 24 blocs (menys el Rei, i menys altres Reis)
-# son de la seva cort
+# As the King's crown, every half second: every monster within 24 blocks (except the King, and other Kings) belongs to
+# its court
 tag @s add daisukes.king_now
 execute as @e[type=#daisukes:king/court,tag=!daisukes.king,distance=..24] at @s run function daisukes:modifiers/king/court/protect
 tag @s remove daisukes.king_now

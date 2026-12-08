@@ -1,4 +1,4 @@
-# Primer cop que el veiem: un numero, la seva barra i corda plena
+# First time we see them: a number, their bar and full winding
 scoreboard players add #ids daisukes.cw 1
 scoreboard players operation @s daisukes.cw = #ids daisukes.cw
 scoreboard players operation @s daisukes.cw_l = #now daisukes.cw

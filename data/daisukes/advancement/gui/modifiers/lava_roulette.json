@@ -5,7 +5,7 @@
       "id": "minecraft:magma_block"
     },
     "title": {
-      "text": "Floor is Lava",
+      "text": "Lava Roulette",
       "color": "#FF7A1A",
       "bold": true
     },
@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nA roulette keeps picking a block next to one of you. 2 s later every block of that type turns to lava for 6 s: stand on anything else.",
+        "text": "\nA roulette keeps picking a block next to one of you. 3 s later every block of that type turns to lava for 12 s: stand on anything else.",
         "color": "gray"
       }
     ],

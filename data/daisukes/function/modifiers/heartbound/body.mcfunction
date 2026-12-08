@@ -1,6 +1,6 @@
-# Com a cada creaking. La seva capsa de cops (una interaction una mica mes gran que ell) hi va; si algu l'ha picada,
-# tremola. El creaking es invulnerable: els cops no li arriben (ni la llum vermella, ni l'empenta, ni particules).
-# Sense amo (d'abans), res: el treu "second"
+# As each creaking. Its hitbox (an interaction slightly bigger than it) goes along; if someone hit it, it shakes.
+# The creaking is invulnerable: hits don't reach it (no red flash, knockback or particles).
+# Without owner (from before), nothing: "second" removes it
 execute unless score @s daisukes.heart matches 1.. run return 0
 scoreboard players operation #o daisukes.heart = @s daisukes.heart
 scoreboard players set #box daisukes.heart 0

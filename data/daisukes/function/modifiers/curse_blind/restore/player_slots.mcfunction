@@ -1,4 +1,4 @@
-# Com a jugador, on es (amb l'ajudant al costat): inventari, armadura, segona ma, cursor, graella i cofre de l'ender
+# As a player, where they are (with the helper next to them): inventory, armor, offhand, cursor, grid and ender chest
 execute if items entity @s container.0 *[minecraft:item_model="minecraft:structure_void"] unless items entity @s container.0 minecraft:structure_void run function daisukes:modifiers/curse_blind/restore/slot {slot: "container.0"}
 execute if items entity @s container.1 *[minecraft:item_model="minecraft:structure_void"] unless items entity @s container.1 minecraft:structure_void run function daisukes:modifiers/curse_blind/restore/slot {slot: "container.1"}
 execute if items entity @s container.2 *[minecraft:item_model="minecraft:structure_void"] unless items entity @s container.2 minecraft:structure_void run function daisukes:modifiers/curse_blind/restore/slot {slot: "container.2"}

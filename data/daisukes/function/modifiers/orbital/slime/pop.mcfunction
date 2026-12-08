@@ -1,4 +1,4 @@
-# Els petits fan "plop"; el gros esquitxa (i es parteix a slime/split)
+# The small ones go "plop"; the big one splashes (and splits in slime/split)
 execute if entity @s[tag=daisukes.orb_slimelet] run particle minecraft:item_slime ~ ~ ~ 0.1 0.1 0.1 0 10
 execute if entity @s[tag=daisukes.orb_slimelet] run return run playsound minecraft:entity.slime.squish_small master @a ~ ~ ~ 1 1.5
 particle minecraft:instant_effect{color: [0.49, 1.0, 0.31]} ~ ~ ~ 0.2 0.2 0.2 0.3 16

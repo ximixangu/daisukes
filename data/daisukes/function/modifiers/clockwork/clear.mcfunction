@@ -1,4 +1,4 @@
-# Com al jugador: fora atributs
+# As the player: attributes off
 attribute @s minecraft:movement_speed modifier remove daisukes:clockwork
 attribute @s minecraft:block_break_speed modifier remove daisukes:clockwork
 attribute @s minecraft:jump_strength modifier remove daisukes:clockwork

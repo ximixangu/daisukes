@@ -1,5 +1,5 @@
-# Una tecla: compta quan la prems (no mentre la mantens). L'etiqueta recorda si estava premuda.
-# Si al mateix tick en prems mes d'una, es error (aixi no serveix aixafar-les totes alhora)
+# One key: counts when pressed (not while held). The tag remembers whether it was pressed.
+# Pressing more than one in the same tick is a mistake (so mashing them all doesn't work)
 $execute unless predicate {condition: "minecraft:entity_properties", entity: "this", predicate: {type_specific: {type: "minecraft:player", input: {$(key): true}}}} run return run tag @s remove daisukes.rush_$(key)
 $execute if score @s daisukes.rush_a matches $(n) run scoreboard players set #h daisukes.rush 1
 $execute if entity @s[tag=daisukes.rush_$(key)] run return 0

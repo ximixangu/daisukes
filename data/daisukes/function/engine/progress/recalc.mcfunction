@@ -1,5 +1,5 @@
-# Interval i nombre de modificadors segons la configuracio i l'estat, sense avisos.
-# Ho fan servir core/load i engine/begin (la configuracio pot haver canviat abans de fer start)
+# Interval and number of modifiers from the settings and the state, without notices.
+# Used by core/load, engine/begin and menu/settings/changed
 scoreboard players set #silent daisukes.math 1
 scoreboard players set #current_count daisukes.engine -1
 scoreboard players set #current_phase daisukes.engine -1

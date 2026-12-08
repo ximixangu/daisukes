@@ -8,5 +8,5 @@ scoreboard objectives remove daisukes.hush_sprint
 scoreboard objectives remove daisukes.hush_jump
 scoreboard objectives remove daisukes.hush_hit
 
-# Per si una boca ha quedat en un chunk sense carregar (mon tancat amb el modificador actiu)
+# In case a mouth stayed in an unloaded chunk (world closed with the modifier active)
 schedule function daisukes:modifiers/hush/leftovers 30s

@@ -1,4 +1,4 @@
-# Com al jugador que torna (de morir, de creatiu, de desconnectar-se) o que entra: corda plena i temps lliure (#free)
+# As the player who comes back (from dying, creative, disconnecting) or joins: full winding and free time (#free)
 scoreboard players set @s daisukes.cw_s 24000
 scoreboard players operation @s daisukes.cw_h = #free daisukes.cw
 scoreboard players set @s daisukes.cw_o 0

@@ -1,5 +1,5 @@
-# Macro: {u}, el UUID[0] del jugador. Si la ma (now) no es la del tick anterior (una altra ranura o un altre objecte), el
-# compte torna a zero. Amb el mateix #hold ticks seguits, li rellisca
+# Macro {u}, the player's UUID[0]. If the hand (now) differs from the previous tick (another slot or item), the count
+# goes back to zero. After #hold ticks in a row with the same one, it slips
 $execute store success score #new daisukes.item_drop run data modify storage daisukes:item_drop p."$(u)" set from storage daisukes:item_drop now
 execute if score #new daisukes.item_drop matches 1 run scoreboard players set @s daisukes.item_drop 0
 scoreboard players add @s daisukes.item_drop 1

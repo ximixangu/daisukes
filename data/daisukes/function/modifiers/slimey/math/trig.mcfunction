@@ -1,5 +1,5 @@
-# #ang (decimes de grau, qualsevol) -> #sin i #cos (deumilesimes), al grau mes proper. Formula de Bhaskara:
-# sin x = 4x(180-x) / (40500 - x(180-x)), amb x entre 0 i 180 (s'equivoca menys de 2 milesimes)
+# #ang (tenths of a degree, any) -> #sin and #cos (ten-thousandths), to the nearest degree. Bhaskara's formula:
+# sin x = 4x(180-x) / (40500 - x(180-x)), with x between 0 and 180 (error under 2 thousandths)
 scoreboard players add #ang daisukes.slimey 5
 scoreboard players operation #ang daisukes.slimey /= #10 daisukes.slimey
 scoreboard players operation #x daisukes.slimey = #ang daisukes.slimey

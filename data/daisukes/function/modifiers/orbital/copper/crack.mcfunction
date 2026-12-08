@@ -1,4 +1,4 @@
-# Cop al coure: s'abonyega (es fa mes petit), espurnes i trossos, i recula una mica (en calen tres)
+# Hit on copper: it dents (gets smaller), sparks and shards, and moves back a bit (it takes three)
 scoreboard players operation #id daisukes.orb = @s daisukes.orb_id
 execute as @e[type=minecraft:item_display,tag=daisukes.orb_skin] if score @s daisukes.orb_id = #id daisukes.orb run scoreboard players remove @s daisukes.orb_size 120
 execute as @e[type=minecraft:item_display,tag=daisukes.orb_skin] if score @s daisukes.orb_id = #id daisukes.orb run function daisukes:modifiers/orbital/size {k: 1000, d: 2}

@@ -1,4 +1,4 @@
-# Com a mob que apareix, on es: deixa de ser invisible fins que s'acabi Spooky, en un esclat de fum negre
+# As an appearing mob, where it is: no longer invisible until Spooky ends, in a burst of black smoke
 effect clear @s minecraft:invisibility
 tag @s remove daisukes.sp_hid
 tag @s add daisukes.sp_seen

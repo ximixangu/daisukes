@@ -1,6 +1,6 @@
-# Com a jugador que encara no te mida (acaba de comencar el modificador o acaba d'entrar): mida normal. Si ja tenia
-# massa (ha matat un mob gros abans del primer tick), se li queda. El seu segon (second) cau en un tick del rellotge
-# diferent del dels altres (de 7 en 7), perque no comptin tots alhora
+# As a player with no size yet (the modifier just started or they just joined): normal size. If they already have mass
+# (killed a big mob before the first tick), it stays. Their second (second) falls on a different clock tick than the
+# others' (in steps of 7), so they don't all count at once
 scoreboard players operation @s daisukes.km_ph = #ph daisukes.km
 scoreboard players add #ph daisukes.km 7
 scoreboard players operation #ph daisukes.km %= #20 daisukes.km

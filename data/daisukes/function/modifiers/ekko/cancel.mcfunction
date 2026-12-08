@@ -1,4 +1,4 @@
-# Com al jugador: el seu eco s'esvaeix sense que hi torni
+# As the player: their echo fades without them going back
 scoreboard players set @s daisukes.ek_t 0
 execute store result storage daisukes:ekko key.id int 1 run scoreboard players get @s daisukes.ek_id
 function daisukes:modifiers/ekko/echo/forget with storage daisukes:ekko key

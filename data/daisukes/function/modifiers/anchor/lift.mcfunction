@@ -1,4 +1,4 @@
-# Com a l'encadenat: puja a poc a poc (float) des d'on es ara
+# As the chained player: rises slowly (float) from where they are now
 execute store result score #last daisukes.anchor run data get entity @s Pos[1] 1000
 execute store result score #ry daisukes.anchor run data get entity @e[type=minecraft:marker,tag=daisukes.anchor_root,limit=1] Pos[1] 1000
 scoreboard players set #s daisukes.anchor 0

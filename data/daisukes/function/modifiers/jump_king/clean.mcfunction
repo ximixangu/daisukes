@@ -1,4 +1,4 @@
-# Com al jugador: res de Jump King. El perdo de la caiguda, nomes si ja toca a terra
+# As the player: nothing of Jump King left. The fall forgiveness only if they're on the ground
 attribute @s minecraft:jump_strength modifier remove daisukes:jump_king
 attribute @s minecraft:movement_speed modifier remove daisukes:jump_king
 attribute @s minecraft:scale modifier remove daisukes:jump_king

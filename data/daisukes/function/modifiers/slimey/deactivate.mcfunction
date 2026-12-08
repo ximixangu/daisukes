@@ -1,4 +1,4 @@
-# Tot torna a ser com sempre. Qui encara es enlaire conserva el perdo de la caiguda fins que toqui a terra (leftovers)
+# Back to normal. Whoever is still in the air keeps the fall forgiveness until they land (leftovers)
 execute as @a run function daisukes:modifiers/slimey/clean
 scoreboard objectives remove daisukes.slimey
 scoreboard objectives remove daisukes.slimey_cm

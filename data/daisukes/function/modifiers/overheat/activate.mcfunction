@@ -1,9 +1,9 @@
-# Overheat: fora de l'aigua t'escalfes; si la barra s'omple, cremes fins que toquis aigua (o un cauldron amb aigua)
-#  heat: escalfor de cada jugador (0 fred, #max crema) i valors globals (#...)
-#  heat_b: ticks que porta cremant (0 = no crema) | heat_w: 0 sec, 1 a l'aigua, 2 a l'aigua amb campaneta pendent
-#  heat_v: aspecte de la barra (0 amagada, 1-5, veure bar/set) | heat_id: barra de cada jugador | heat_d: morts
+# Overheat: out of water you heat up; if the bar fills, you burn until you touch water (or a cauldron with water)
+#  heat: each player's heat (0 cold, #max burning) and global values (#...)
+#  heat_b: ticks burning (0 = not burning) | heat_w: 0 dry, 1 in water, 2 in water with the chime pending
+#  heat_v: bar look (0 hidden, 1-5, see bar/set) | heat_id: each player's bar | heat_d: deaths
 
-# Restes d'una activacio anterior, barres incloses (normalment no n'hi ha)
+# Leftovers from an earlier activation, bars included (usually none)
 execute if score #ids daisukes.heat matches 1.. run function daisukes:modifiers/overheat/bar/remove_all
 scoreboard objectives remove daisukes.heat
 scoreboard objectives remove daisukes.heat_b
@@ -20,13 +20,13 @@ scoreboard objectives add daisukes.heat_id dummy
 scoreboard objectives add daisukes.heat_d deathCount
 
 # =====================================================================
-#  CONFIGURACIO (en ticks, 20 = 1 s)
+#  SETTINGS (in ticks, 20 = 1 s)
 # =====================================================================
-# Temps fora de l'aigua fins que se sobreescalfa i comenca a cremar
+# Time out of water until overheating and starting to burn
 scoreboard players set #max daisukes.heat 320
-# Temps a l'aigua per refredar-se del tot (des de la barra plena)
+# Time in water to cool down completely (from a full bar)
 scoreboard players set #cool_time daisukes.heat 50
-# El mal de cremar es a burn (1 cor per segon)
+# The burn damage is in burn (1 heart per second)
 # =====================================================================
 
 scoreboard players set #2 daisukes.heat 2
@@ -34,7 +34,7 @@ scoreboard players set #4 daisukes.heat 4
 scoreboard players set #5 daisukes.heat 5
 scoreboard players set #20 daisukes.heat 20
 
-# Llindars: a partir de la meitat sua (#warm), del 80 % fumeja (#hot), i del 20 % entrar a l'aigua fa "tsss" (#hiss)
+# Thresholds: from half they sweat (#warm), from 80 % they smoke (#hot), and from 20 % entering water goes "tsss" (#hiss)
 scoreboard players operation #warm daisukes.heat = #max daisukes.heat
 scoreboard players operation #warm daisukes.heat /= #2 daisukes.heat
 scoreboard players operation #hot daisukes.heat = #max daisukes.heat
@@ -43,10 +43,10 @@ scoreboard players operation #hot daisukes.heat /= #5 daisukes.heat
 scoreboard players operation #hiss daisukes.heat = #max daisukes.heat
 scoreboard players operation #hiss daisukes.heat /= #5 daisukes.heat
 
-# Escalfor que es perd per tick a l'aigua
+# Heat lost per tick in water
 scoreboard players operation #cool daisukes.heat = #max daisukes.heat
 scoreboard players operation #cool daisukes.heat /= #cool_time daisukes.heat
 execute if score #cool daisukes.heat matches ..0 run scoreboard players set #cool daisukes.heat 1
 
-# Barres creades (cada jugador te la seva quan el tick el troba per primer cop)
+# Bars created (each player gets theirs when tick first finds them)
 scoreboard players set #ids daisukes.heat 0

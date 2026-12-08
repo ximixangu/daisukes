@@ -6,7 +6,7 @@
     },
     "title": {
       "text": "Bone Voyage",
-      "color": "white",
+      "color": "#f7eadc",
       "bold": true
     },
     "description": [
@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nEndless night. Skeletons with Punch XVI bows keep appearing around you, up to 6 at a time.",
+        "text": "\nEndless night. Skeletons with Punch XVI bows keep appearing around you, up to 4 at a time.",
         "color": "gray"
       }
     ],

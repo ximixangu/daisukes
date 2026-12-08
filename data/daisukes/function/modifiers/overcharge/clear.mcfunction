@@ -1,5 +1,4 @@
-# Fora markers (de sobre dels mobs, ombres, polsos i el punter) i marques dels mobs. Els creepers que s'havien
-# carregat tornen a ser normals
+# Markers (on mobs, shadows, pulses and the pointer) and mob tags go. Creepers that were charged become normal again
 kill @e[type=minecraft:marker,tag=daisukes.oc_rider]
 kill @e[type=minecraft:marker,tag=daisukes.oc_shadow]
 kill @e[type=minecraft:marker,tag=daisukes.oc_pulse]

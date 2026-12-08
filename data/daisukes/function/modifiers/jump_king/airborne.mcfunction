@@ -1,4 +1,4 @@
-# Com al jugador del salt que el servidor veu enlaire per primer cop
+# As the jumping player, the first time the server sees them in the air
 scoreboard players set #first daisukes.jk 1
 tag @s add daisukes.jk_air
 scoreboard players operation @s daisukes.jk_lag = @s daisukes.jk_t

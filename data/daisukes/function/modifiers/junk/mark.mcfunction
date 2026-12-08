@@ -1,4 +1,4 @@
-# Com a item de brossa que no ha sortit d'aqui (llencat per un jugador, o caigut en morir): desapareix en 1,5 s.
-# En llencar-lo no es pot tornar a agafar fins al cap de 2 s, aixi que ja no torna a l'inventari
+# As a junk item that didn't come from here (thrown by a player, or dropped on death): disappears in 1.5 s.
+# When thrown it can't be picked up for 2 s, so it never gets back into the inventory
 tag @s add daisukes.junk
 data modify entity @s Age set value 5970s

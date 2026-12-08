@@ -1,1 +1,1 @@
-# Tot passa a on_player_hurt (avancament balloon/player_hurt)
+# Everything happens in on_player_hurt (advancement balloon/player_hurt)

@@ -1,4 +1,4 @@
-# Com al jugador que carrega: #c, quanta carrega porta, en milesimes (1 tick: 0; #max ticks: 1000)
+# As a charging player: #c, how charged they are, in thousandths (1 tick: 0; #max ticks: 1000)
 scoreboard players operation #c daisukes.jk = @s daisukes.jk_c
 scoreboard players remove #c daisukes.jk 1
 scoreboard players operation #c daisukes.jk *= #1000 daisukes.jk

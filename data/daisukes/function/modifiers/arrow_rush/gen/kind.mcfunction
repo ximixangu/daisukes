@@ -1,4 +1,4 @@
-# Tipus especial entre els que hi ha al nivell (es van sumant): 1 grossa, 2 es parteix, 3 doble, 4 mantenir
+# Special kind among those available at this level (they add up): 1 fat, 2 split, 3 double, 4 hold
 scoreboard players set #x daisukes.rush 1
 execute if score #lv daisukes.rush matches 3 run scoreboard players set #x daisukes.rush 3
 execute if score #lv daisukes.rush matches 4 run scoreboard players set #x daisukes.rush 4

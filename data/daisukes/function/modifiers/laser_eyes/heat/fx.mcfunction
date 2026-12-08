@@ -1,5 +1,5 @@
-# Al punt que s'escalfa, per a tothom (tambe per a qui mira, es l'avis): res el primer quart, despres fum, flames
-# quan falta la meitat, mes flames l'ultim quart i un espetec quan hi entra
+# At the heating point, for everyone (for the one looking too, it's the warning): nothing the first quarter, then
+# smoke, flames at half, more flames in the last quarter and a crackle when it catches
 scoreboard players operation #q daisukes.le = #heat daisukes.le
 scoreboard players operation #q daisukes.le *= #4 daisukes.le
 scoreboard players operation #q daisukes.le /= #ignite daisukes.le

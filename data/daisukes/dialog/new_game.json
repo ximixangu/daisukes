@@ -7,9 +7,9 @@
   },
   "body": {
     "type": "minecraft:plain_message",
-    "width": 300,
+    "width": 250,
     "contents": {
-      "text": "The challenge starts again from zero: time, milestones and difficulty. The world stays the same, and the settings too. Nobody can move until someone presses Start.",
+      "text": "Time and progress go back to zero. The world and the settings stay.",
       "color": "gray"
     }
   },
@@ -18,17 +18,15 @@
       "text": "↺ New game",
       "color": "red"
     },
-    "width": 150,
+    "width": 100,
     "action": {
       "type": "minecraft:run_command",
       "command": "/trigger daisukes.menu set 5"
     }
   },
   "no": {
-    "label": {
-      "text": "Cancel"
-    },
-    "width": 150,
+    "label": "Cancel",
+    "width": 100,
     "action": {
       "type": "minecraft:run_command",
       "command": "/trigger daisukes.menu set 1"

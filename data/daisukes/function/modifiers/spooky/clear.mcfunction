@@ -1,6 +1,5 @@
-# Tot el que estigui carregat torna a ser com abans: el cap (i l'inventari) de cada jugador, les carbasses de terra i
-# els mobs, que es tornen a veure. Els jugadors desconnectats i el que era en chunks sense carregar, quan tornin
-# (leftovers)
+# Everything loaded goes back to how it was: each player's head (and inventory), pumpkins on the ground and the mobs,
+# which become visible. Offline players and what was in unloaded chunks, when they come back (leftovers)
 execute as @a at @s run function daisukes:modifiers/spooky/restore
 execute as @e[type=minecraft:item] if items entity @s contents minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] run function daisukes:modifiers/spooky/unwrap/ground
 kill @e[type=minecraft:item_display,tag=daisukes.sp_tmp]

@@ -1,5 +1,5 @@
-# Com a jugador que salta, als seus peus: s'encenen totes les seves mines que encara no ho estiguin, de la mes
-# propera a la mes llunyana. La primera esclata al cap de #fuse ticks i cada una #chain ticks despres de l'anterior
+# As a jumping player, at their feet: all their mines not lit yet light, from the nearest to the furthest. The first
+# explodes after #fuse ticks and each one #chain ticks after the previous one
 scoreboard players set @s daisukes.tk_jump 0
 scoreboard players operation #me daisukes.tk = @s daisukes.tk_id
 execute unless entity @e[type=minecraft:block_display,tag=daisukes.tk_mine,tag=!daisukes.tk_lit,predicate=daisukes:tank/is_me,limit=1] run return 0

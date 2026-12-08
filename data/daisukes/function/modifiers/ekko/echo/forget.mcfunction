@@ -1,2 +1,2 @@
-# Macro {id}: treu de la llista el que s'havia apuntat d'aquest jugador (si n'hi ha)
+# Macro {id}: removes this player's entry from the list (if any)
 $data remove storage daisukes:ekko echoes[{id: $(id)}]

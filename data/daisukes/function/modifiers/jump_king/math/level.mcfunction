@@ -1,5 +1,5 @@
-# #n (deumilesimes) -> #q, nivell del gruixut (128 + arrodonir(#n / 1000)), i #r, nivell del fi amb el que hi falta
-# (128 + arrodonir(resta / 10)). Tots dos entre 1 i 255
+# #n (ten-thousandths) -> #q, coarse level (128 + round(#n / 1000)), and #r, fine level with the rest
+# (128 + round(rest / 10)). Both between 1 and 255
 scoreboard players operation #q daisukes.jk = #n daisukes.jk
 scoreboard players add #q daisukes.jk 500
 scoreboard players operation #q daisukes.jk /= #1000 daisukes.jk

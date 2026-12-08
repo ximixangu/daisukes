@@ -1,11 +1,11 @@
-# Com a cada jugador viu, als seus peus i mirant on mira
+# As each living player, at their feet and looking where they look
 execute unless score @s daisukes.le_id matches 1.. store result score @s daisukes.le_id run scoreboard players add #ids daisukes.le 1
 scoreboard players operation #me daisukes.le = @s daisukes.le_id
 
-# Al llit no dispara (si no, cremaria el sostre mentre dorm): sense lasers i sense escalfar res
+# In bed they don't shoot (otherwise they'd burn the ceiling while asleep): no lasers and no heating
 execute if block ~ ~ ~ #minecraft:beds run return run scoreboard players set @s daisukes.le_heat 0
 
-# El raig no el toca a ell ni el que munta (el cavall que te davant dels ulls)
+# The beam doesn't hit them or what they ride (the horse in front of their eyes)
 tag @s add daisukes.le_me
 execute on vehicle run tag @s add daisukes.le_me
 scoreboard players operation #tgt daisukes.le = @s daisukes.le_tgt

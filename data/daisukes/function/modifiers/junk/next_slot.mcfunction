@@ -1,4 +1,4 @@
-# junk.slot + 1 (despres de la 35, la 0)
+# junk.slot + 1 (after 35, 0)
 execute store result score #junk_slot daisukes.math run data get storage daisukes:temp junk.slot
 scoreboard players add #junk_slot daisukes.math 1
 execute if score #junk_slot daisukes.math matches 36.. run scoreboard players set #junk_slot daisukes.math 0

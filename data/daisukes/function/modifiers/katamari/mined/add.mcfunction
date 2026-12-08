@@ -1,6 +1,6 @@
-# Generat a partir de la llista oficial de blocs de la 26.1.2: 1143 blocs (tots menys aire, liquids, portals i blocs
-# tecnics o irrompibles). Un objectiu per bloc amb el criteri minecraft.mined, per comptar tots els blocs que pica cada
-# jugador
+# Generated from the official 26.1.2 block list: 1143 blocks (all except air, liquids, portals and technical or
+# unbreakable blocks). One objective per block with the minecraft.mined criterion, to count every block each player
+# mines
 scoreboard objectives add daisukes.km.acacia_button minecraft.mined:minecraft.acacia_button
 scoreboard objectives add daisukes.km.acacia_door minecraft.mined:minecraft.acacia_door
 scoreboard objectives add daisukes.km.acacia_fence minecraft.mined:minecraft.acacia_fence

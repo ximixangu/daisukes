@@ -1,4 +1,5 @@
-# Arregla un objecte desat a les dades d'una entitat o d'un bloc: el fals fora, el disfressat com era (i el que porti dins, si és un sarró)
+# Fixes an item saved in an entity's or block's data: the fake one goes, the disguised one back to how it was (and its
+# contents, if it's a bundle)
 data remove storage daisukes:shift x
 $data modify storage daisukes:shift x set from $(src) $(path)
 $execute if data storage daisukes:shift x.components."minecraft:custom_data".daisukes_shift.j run return run data remove $(src) $(path)

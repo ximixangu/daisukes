@@ -1,4 +1,5 @@
-# Com al jugador que acaba de posar un bloc: on es, segons l'avenc daisukes:modifiers/heavy_blocks/where. Si no se sap (v), res a daisukes:heavy w
+# As a player who just placed a block: where it is, from the advancement daisukes:modifiers/heavy_blocks/where. If
+# unknown (v), nothing in daisukes:heavy w
 data remove storage daisukes:heavy w
 execute unless entity @s[advancements={daisukes:modifiers/heavy_blocks/where={v=true}}] run return 0
 scoreboard players set #qx daisukes.heavy 0
@@ -29,7 +30,7 @@ execute if entity @s[advancements={daisukes:modifiers/heavy_blocks/where={y32=tr
 execute if entity @s[advancements={daisukes:modifiers/heavy_blocks/where={y64=true}}] run scoreboard players add #qy daisukes.heavy 64
 execute if entity @s[advancements={daisukes:modifiers/heavy_blocks/where={y128=true}}] run scoreboard players add #qy daisukes.heavy 128
 execute if entity @s[advancements={daisukes:modifiers/heavy_blocks/where={y256=true}}] run scoreboard players add #qy daisukes.heavy 256
-# x i z (tram q): de q/32 a (q+1)/32 blocs, i el mig del tram endavant i enrere
+# x and z (step q): from q/32 to (q+1)/32 blocks, and the middle of the step forward and back
 scoreboard players operation #t daisukes.heavy = #qx daisukes.heavy
 scoreboard players operation #t daisukes.heavy += #qx daisukes.heavy
 scoreboard players add #t daisukes.heavy 1
@@ -46,6 +47,6 @@ execute store result storage daisukes:heavy w.mz double -0.015625 run scoreboard
 execute store result storage daisukes:heavy w.z0 double 0.03125 run scoreboard players get #qz daisukes.heavy
 scoreboard players add #qz daisukes.heavy 1
 execute store result storage daisukes:heavy w.z1 double 0.03125 run scoreboard players get #qz daisukes.heavy
-# y: la cara de sota del bloc
+# y: the bottom face of the block
 scoreboard players remove #qy daisukes.heavy 64
 execute store result storage daisukes:heavy w.y double 1 run scoreboard players get #qy daisukes.heavy

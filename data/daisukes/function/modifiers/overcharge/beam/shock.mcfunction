@@ -1,4 +1,4 @@
-# Macro: {beam_damage}. Com al jugador, al punt del raig. Tipus magic: l'armadura no el redueix (la proteccio si)
+# Macro {beam_damage}. As the player, at the beam point. Magic type: armor doesn't reduce it (protection does)
 $execute store success score #hit daisukes.oc run damage @s $(beam_damage) minecraft:magic
 execute if score #hit daisukes.oc matches 1 run particle minecraft:electric_spark ~ ~ ~ 0.2 0.2 0.2 0.15 20 force
 execute if score #hit daisukes.oc matches 1 at @s run particle minecraft:electric_spark ~ ~1 ~ 0.3 0.5 0.3 0.1 15 force

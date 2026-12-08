@@ -5,37 +5,14 @@
     "color": "red",
     "bold": true
   },
-  "external_title": {
-    "text": "Daisuke's"
-  },
-  "body": [
-    {
-      "type": "minecraft:plain_message",
-      "width": 300,
-      "contents": {
-        "text": "Random modifiers keep changing the rules of the game. Defeat the Ender Dragon to win.",
-        "color": "white"
-      }
-    },
-    {
-      "type": "minecraft:plain_message",
-      "width": 300,
-      "contents": {
-        "text": "Choose how the challenge works in Settings and Modifiers. When everyone is ready, press Start: until then nobody can move.",
-        "color": "gray"
-      }
-    }
-  ],
+  "external_title": "Daisuke's",
   "actions": [
     {
       "label": {
         "text": "▶ Start",
-        "color": "green",
-        "bold": true
+        "color": "green"
       },
-      "tooltip": {
-        "text": "Start the challenge (or resume it if it was stopped). Everyone can move once it starts."
-      },
+      "tooltip": "Start the challenge, or resume it if it was stopped",
       "width": 200,
       "action": {
         "type": "minecraft:run_command",
@@ -43,12 +20,8 @@
       }
     },
     {
-      "label": {
-        "text": "⚙ Settings"
-      },
-      "tooltip": {
-        "text": "How many modifiers are active at once, how often they change and what happens when someone dies. Also presets, like the default one."
-      },
+      "label": "⚙ Settings",
+      "tooltip": "How many modifiers, how often they change, deaths",
       "width": 200,
       "action": {
         "type": "minecraft:run_command",
@@ -56,12 +29,8 @@
       }
     },
     {
-      "label": {
-        "text": "☰ Modifiers"
-      },
-      "tooltip": {
-        "text": "Choose which modifiers can come up"
-      },
+      "label": "☰ Modifiers",
+      "tooltip": "Which modifiers can come up",
       "width": 200,
       "action": {
         "type": "minecraft:run_command",
@@ -69,12 +38,8 @@
       }
     },
     {
-      "label": {
-        "text": "↺ New game"
-      },
-      "tooltip": {
-        "text": "Start the challenge again from zero, in this same world"
-      },
+      "label": "↺ New game",
+      "tooltip": "Restart from zero in this world",
       "width": 200,
       "action": {
         "type": "minecraft:run_command",
@@ -84,9 +49,7 @@
   ],
   "columns": 1,
   "exit_action": {
-    "label": {
-      "text": "Close"
-    },
+    "label": "Close",
     "width": 200,
     "action": {
       "type": "minecraft:run_command",

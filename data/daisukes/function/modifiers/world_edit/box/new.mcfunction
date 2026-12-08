@@ -1,4 +1,4 @@
-# Com a candidata triada, al seu origen: passa a caixa de la parella #next, amb el compte enrere sencer, i sona
+# As the chosen candidate, at its origin: becomes a box of pair #next, with the full countdown, and plays a sound
 tag @s remove daisukes.we_cand
 tag @s add daisukes.we_box
 scoreboard players operation @s daisukes.we_id = #next daisukes.we

@@ -1,4 +1,4 @@
-# Com al jugador que rep corda, als seus peus: un clic de carraca, mes agut com mes plena, i espurnes daurades que pugen
+# As the player being wound, at their feet: a ratchet click, higher the fuller it is, and golden sparks rising
 scoreboard players operation #p daisukes.cw = @s daisukes.cw_s
 scoreboard players operation #p daisukes.cw /= #24 daisukes.cw
 scoreboard players add #p daisukes.cw 700

@@ -1,6 +1,6 @@
-# Recompensa de l'avancament ender_mobs/player_hit: com al jugador que acaba de fer mal a un mob, en el mateix
-# instant del cop. Marca el mob tocat (hit/mine) perque salti el tick seguent (hits): ara, enmig del cop, encara li
-# han d'arribar l'empenta i l'escombrada. A 64 blocs com a molt (fletxes de lluny)
+# Reward of the ender_mobs/player_hit advancement: as the player who just hurt a mob, at the very moment of the hit.
+# Marks the mob (hit/mine) so it jumps next tick (hits): right now, mid-hit, knockback and sweep still have to reach
+# it. Within 64 blocks at most (far arrows)
 advancement revoke @s only daisukes:ender_mobs/player_hit
 execute unless data storage daisukes:state {active: ["ender_mobs"]} run return 0
 tag @s add daisukes.em_me

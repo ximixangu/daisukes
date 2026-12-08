@@ -1,5 +1,5 @@
-# Els ecos que esperaven s'esvaeixen sense que ningu hi torni. La vida maxima tallada (si algu acabava de tornar)
-# i la proteccio de caiguda les treu leftovers: aquesta, quan toqui a terra
+# Waiting echoes fade with nobody going back. The cut max health (if someone just returned) and the fall protection
+# are removed by leftovers: the latter once they land
 execute as @e[type=minecraft:mannequin,tag=daisukes.ek] at @s run function daisukes:modifiers/ekko/echo/vanish
 tag @a[tag=daisukes.ek_held] remove daisukes.ek_held
 team remove daisukes.ekko

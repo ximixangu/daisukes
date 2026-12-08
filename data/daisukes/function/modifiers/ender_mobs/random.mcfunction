@@ -1,6 +1,6 @@
-# Com a mob vigilat al que toca un salt a l'atzar. No en fan: els no hostils (amb #random_all 0), els que van
-# muntats (un aldea en una vagoneta...), els lligats amb una corda, les mascotes, i els aldeans i comerciants amb
-# un jugador a 5 blocs (pot estar comerciant) o adormits. Els que porten algu a sobre, tampoc (blink)
+# As a watched mob due for a random jump. These don't jump: non-hostile ones (with #random_all 0), riders (a villager
+# in a minecart...), mobs on a lead, pets, and villagers and traders with a player within 5 blocks (maybe trading) or
+# asleep. Mobs carrying someone don't either (blink)
 execute if score #random_all daisukes.em matches 0 unless entity @s[type=#daisukes:ender_mobs/hostile] run return fail
 execute if predicate daisukes:ender_mobs/riding run return fail
 execute if function daisukes:modifiers/ender_mobs/held run return fail

@@ -1,4 +1,4 @@
-# Com a l'animal: porta una TNT invisible a sobre que esclata al cap de 4,5 s. Brilla, xiula i fumeja
+# As the animal: it carries an invisible TNT on top that explodes after 5.75 s. Glows, hisses and smokes
 tag @s add daisukes.kamikaze
 effect give @s minecraft:glowing 10 0 true
 execute at @s run playsound minecraft:item.goat_horn.sound.2 hostile @a ~ ~ ~ 2 0.7 1

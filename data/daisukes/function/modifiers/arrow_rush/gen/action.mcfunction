@@ -1,4 +1,4 @@
-# JUMP i SNEAK: temps per pulsacio + 2. CLICK (des del nivell 2): + 4
+# JUMP and SNEAK: time per press + 2. CLICK (from level 2): + 4
 execute store result score #i daisukes.rush run random value 5..7
 execute if score #i daisukes.rush matches 7 if score #lv daisukes.rush matches 1 run scoreboard players set #i daisukes.rush 5
 scoreboard players operation #t daisukes.rush += #b daisukes.rush

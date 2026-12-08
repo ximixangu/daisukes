@@ -1,4 +1,4 @@
-# Mantenir: la cua creix mentre tens premuda la tecla (8 ticks); si la deixes anar, torna a zero
+# Hold: the tail grows while you hold the key (8 ticks); let go and it goes back to zero
 execute if score #h daisukes.rush matches 0 if score @s daisukes.rush_n matches 1.. run playsound minecraft:block.note_block.bass master @s ~ ~ ~ 0.6 0.6
 execute if score #h daisukes.rush matches 0 if score @s daisukes.rush_n matches 1.. run return run function daisukes:modifiers/arrow_rush/reset with storage daisukes:rush tmp
 execute if score #h daisukes.rush matches 0 run return 0
@@ -8,7 +8,7 @@ execute if score @s daisukes.rush_n matches 8.. run function daisukes:modifiers/
 execute if score @s daisukes.rush_n matches 8.. run playsound minecraft:item.crossbow.loading_end master @s ~ ~ ~ 0.8 1.2
 execute if score @s daisukes.rush_n matches 8.. run particle minecraft:flame ~ ~0.2 ~ 0.4 0.05 0.4 0.03 10
 execute if score @s daisukes.rush_n matches 8.. run return run function daisukes:modifiers/arrow_rush/done with storage daisukes:rush tmp
-# Cada 2 ticks, un tros mes de cua
+# Every 2 ticks, one more piece of tail
 scoreboard players operation #x daisukes.rush = @s daisukes.rush_n
 scoreboard players operation #x daisukes.rush %= #2 daisukes.rush
 execute unless score #x daisukes.rush matches 0 run return 0

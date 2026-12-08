@@ -1,2 +1,2 @@
-# Macro {id}: copia a cur el que s'havia apuntat d'aquest jugador
+# Macro {id}: copies this player's entry to cur
 $data modify storage daisukes:ekko cur set from storage daisukes:ekko echoes[{id: $(id)}]

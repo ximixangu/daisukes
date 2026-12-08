@@ -1,4 +1,4 @@
-# Com a corona sense Rei ni ningu que la porti: queda flotant on es, mes apagada, i la barra compta l'interregne
+# As a crown with no King and nobody wearing it: floats where it is, dimmer, and the bar counts the interregnum
 tag @s remove daisukes.king_fly
 tag @s remove daisukes.king_to_wearer
 tag @s remove daisukes.king_worn

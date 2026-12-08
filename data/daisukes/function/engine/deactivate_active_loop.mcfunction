@@ -1,3 +1,4 @@
+# One modifier of daisukes:temp queue per call (engine/deactivate_execute)
 data modify storage daisukes:temp macro_exec.active set from storage daisukes:temp queue[0]
 
 function daisukes:engine/deactivate with storage daisukes:temp macro_exec

@@ -1,4 +1,4 @@
-# Com al pols, mentre baixa: 0,6 blocs per tick, fins que topa amb terra o entra a l'aigua o la lava
+# As the pulse, while going down: 0.6 blocks per tick, until it hits ground or enters water or lava
 execute if block ~ ~ ~ #daisukes:overcharge/liquid run return run function daisukes:modifiers/overcharge/pulse/land
 execute unless block ~ ~-0.6 ~ #daisukes:overcharge/clear run return run function daisukes:modifiers/overcharge/pulse/land
 particle minecraft:electric_spark ~ ~ ~ 0.06 0.06 0.06 0.02 5 force

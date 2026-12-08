@@ -1,4 +1,4 @@
-# La casella #v de la caixa (x, y, z) i la del jugador #me (px), per a les macros
+# Vault slot #v (x, y, z) and that of player #me (px), for the macros
 scoreboard players operation #x daisukes.earth = #v daisukes.earth
 scoreboard players operation #x daisukes.earth %= #16 daisukes.earth
 execute store result storage daisukes:earth v.x int 1 run scoreboard players add #x daisukes.earth 29999008

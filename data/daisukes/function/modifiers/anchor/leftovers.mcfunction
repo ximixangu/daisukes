@@ -1,5 +1,5 @@
-# Cada segon (core/leftovers), nomes si Anchored no esta actiu: el que era en chunks sense carregar, jugadors que estaven
-# desconnectats (encara encadenats o amb alguna cosa que brilla) i objectes marcats que tornen d'un contenidor
+# Every second (core/leftovers), only while Anchored is not active: whatever was in unloaded chunks, players who were
+# offline (still chained or with something glowing) and marked items coming back from a container
 execute if data storage daisukes:state {active: ["anchor"]} run return 0
 kill @e[tag=daisukes.anchor,type=!minecraft:player]
 execute as @a[tag=daisukes.anchor_p] run function daisukes:modifiers/anchor/restore

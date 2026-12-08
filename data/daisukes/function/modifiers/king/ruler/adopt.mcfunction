@@ -1,5 +1,5 @@
-# Com al monstre que porta la corona sense ser el Rei d'aquesta cort (#cid): el Rei s'ha convertit (zombi ofegat,
-# piglin zombificat, esquelet glacat...) i el monstre nou s'ha quedat la corona. Continua sent Rei (sense curar-se)
+# As a monster wearing the crown without being this court's King (#cid): the King converted (drowned, zombified
+# piglin, stray...) and the new monster kept the crown. It stays King (without healing)
 scoreboard players operation @s daisukes.king_id = #cid daisukes.king_id
 tag @s add daisukes.king
 team join daisukes.king @s

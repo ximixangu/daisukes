@@ -1,4 +1,4 @@
-# Entrada (2 s): apareixen (rup!), surten en estrella, giren, s'inflen i es trenquen alhora
+# Intro (2 s): they appear (pop!), spread in a star, spin, inflate and break at once
 execute if score #time daisukes.orb matches 2 as @e[type=minecraft:item_display,tag=daisukes.orb_intro] run function daisukes:modifiers/orbital/size {k: 1300, d: 3}
 execute if score #time daisukes.orb matches 5 as @e[type=minecraft:item_display,tag=daisukes.orb_intro] run function daisukes:modifiers/orbital/size {k: 1000, d: 3}
 execute if score #time daisukes.orb matches 3..13 as @e[type=minecraft:item_display,tag=daisukes.orb_intro] at @s run tp @s ^ ^ ^0.16

@@ -1,4 +1,4 @@
-# Com al jugador, on acaba d'arribar (el seu eco): el temps torna enrere, i la vida a la d'aleshores
+# As the player, where they just arrived (their echo): time rewinds, and health goes back to what it was
 particle minecraft:dust{color:[0.33,0.33,1.0],scale:1.0} ~ ~0.9 ~ 0.3 0.5 0.3 0 16
 playsound minecraft:item.trident.return player @a ~ ~ ~ 1 1.3
 

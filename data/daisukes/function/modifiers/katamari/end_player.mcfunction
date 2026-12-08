@@ -1,5 +1,5 @@
-# Com a cada jugador connectat quan s'acaba, on es: torna a la mida normal, desinflant-se. Si en aquell moment es a
-# l'aire, conserva la caiguda segura de la seva mida fins que toqui a terra (landed), per no fer-se mal de cop
+# As each online player when it ends, where they are: back to normal size, deflating. If they're in the air at that
+# moment, they keep their size's safe fall distance until they land (landed), so the drop doesn't hurt
 execute unless score @s daisukes.km_s matches 101.. run return run function daisukes:modifiers/katamari/attr/clear
 playsound minecraft:entity.puffer_fish.blow_out player @a ~ ~ ~ 0.8 0.8
 execute unless predicate daisukes:katamari/on_ground run function daisukes:modifiers/katamari/grace

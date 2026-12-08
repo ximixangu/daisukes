@@ -1,7 +1,7 @@
-# Jump King. Per fer saltar (o rebotar) el jugador se li posa un moment a la ranura de la cadira (saddle: no es veu)
-# un pal amb sis encanteris (enchantment/jump_king). En sortir del mode espectador, el joc aplica tot d'una el seu
-# efecte, que fixa la velocitat del jugador, exacta, tambe al client. Velocitats en deumilesimes de bloc/tick,
-# alcades en centesimes de bloc
+# Jump King. To launch (or bounce) the player, a stick with six enchantments (enchantment/jump_king) goes into the saddle
+# slot for a moment (it isn't visible). On leaving spectator mode the game applies its effect at once, which sets the
+# player's velocity exactly, on the client too. Velocities in ten-thousandths of a block/tick, heights in hundredths
+# of a block
 scoreboard objectives add daisukes.jk dummy
 scoreboard objectives add daisukes.jk_c dummy
 scoreboard objectives add daisukes.jk_t dummy
@@ -26,23 +26,23 @@ scoreboard objectives add daisukes.jk_oz dummy
 scoreboard objectives add daisukes.jk_dead deathCount
 scoreboard objectives add daisukes.jk_left minecraft.custom:minecraft.leave_game
 
-# ============================== CONFIGURACIO ==============================
-# Ticks que es pot carregar el salt (22 = 1,1 s). Amb #auto 1, en arribar-hi salta sol (com al Jump King)
+# ================================ SETTINGS ================================
+# Ticks the jump can charge (22 = 1.1 s). With #auto 1, it jumps by itself when full (as in Jump King)
 scoreboard players set #max daisukes.jk 22
 scoreboard players set #auto daisukes.jk 1
-# Velocitat amunt, en centesimes de bloc/tick: d'un toc (30: puja 0,7 blocs) a carrega plena (100: 6 blocs)
+# Upward speed, in hundredths of a block/tick: from a tap (30: rises 0.7 blocks) to full charge (100: 6 blocks)
 scoreboard players set #v_min daisukes.jk 30
 scoreboard players set #v_max daisukes.jk 120
-# Velocitat cap on prems WASD: d'un toc (20: menys d'1 bloc) a carrega plena (75: 5 blocs; mes si en l'aire prems W)
+# Speed toward the WASD direction: from a tap (20: under 1 block) to full charge (75: 5 blocks; more if W is held mid-air)
 scoreboard players set #h_min daisukes.jk 20
 scoreboard players set #h_max daisukes.jk 100
-# % de la velocitat amb que rebotes en picar contra una paret. 0: no rebotes
+# % of the speed you bounce back with when hitting a wall. 0: no bounce
 scoreboard players set #bounce daisukes.jk 0
-# Caure mes de #splat blocs (amb la gravetat de sempre; si es mes fluixa, mes) t'estampa contra el terra #splat_t
-# ticks: no et mous ni carregues. 0: mai
+# Falling more than #splat blocks (normal gravity; more if it's weaker) splats you on the ground for #splat_t ticks: no
+# moving or charging. 0: never
 scoreboard players set #splat daisukes.jk 10
 scoreboard players set #splat_t daisukes.jk 16
-# % que t'ajups amb la carrega plena; estampat, el doble. 0: gens
+# % you squat at full charge; splatted, double. 0: none
 scoreboard players set #squat daisukes.jk 15
 # ==========================================================================
 
@@ -90,6 +90,6 @@ scoreboard players set #40000 daisukes.jk 40000
 scoreboard players set #40500 daisukes.jk 40500
 scoreboard players set #80000 daisukes.jk 80000
 
-# Cadascu torna a provar si pot fer servir Jump King (potser ara el mon ja s'ha reobert)
+# Everyone checks again whether Jump King can work (maybe the world has been reopened by now)
 tag @a remove daisukes.jk_ok
 tag @a remove daisukes.jk_off

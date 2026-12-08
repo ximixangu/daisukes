@@ -1,6 +1,6 @@
-# Com a marker nou, als peus del jugador i amb el seu gir (es mata en acabar).
-# Abans el marker es creava a 0 0 0 del mon: si aquell chunk no estava carregat no es podia trobar i
-# n'hi quedaven d'oblidats. Ara es mesura relatiu als peus: (on va a parar) - (on era) = velocitat
+# As a new marker, at the player's feet and with their rotation (killed at the end).
+# The marker used to be created at 0 0 0 of the world: if that chunk wasn't loaded it couldn't be found and some were
+# left behind. Now it's measured relative to the feet: (where it ends up) - (where it was) = velocity
 execute store result score #x0 daisukes.math run data get entity @s Pos[0] 1000
 execute store result score #y0 daisukes.math run data get entity @s Pos[1] 1000
 execute store result score #z0 daisukes.math run data get entity @s Pos[2] 1000

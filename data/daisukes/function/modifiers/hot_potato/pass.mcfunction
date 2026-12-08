@@ -1,5 +1,5 @@
-# Com a portador que acaba de pegar. A qui? Al mes proper que ha rebut un cop aquest tick (HurtTime 10).
-# Nomes coses vives; ni armadures de suport ni bosses.
+# As a holder who just hit. Whom? The nearest one hurt this tick (HurtTime 10).
+# Living things only; no armor stands or bosses
 tag @e[distance=..6,tag=!daisukes.potato2_holder,type=!armor_stand,type=!ender_dragon,type=!wither,nbt={HurtTime: 10s},sort=nearest,limit=1] add daisukes.potato2_next
 execute unless entity @e[tag=daisukes.potato2_next] run return 0
 

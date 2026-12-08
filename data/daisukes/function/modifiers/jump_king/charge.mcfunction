@@ -1,4 +1,4 @@
-# Com al jugador que carrega. Si ja no pot (no toca a terra, munta, aigua...), es desfa sense saltar
+# As a charging player. If they no longer can (not on the ground, riding, water...), it's undone without jumping
 execute unless predicate daisukes:jump_king/can_charge run return run function daisukes:modifiers/jump_king/cancel
 execute unless predicate daisukes:jump_king/jump run return run function daisukes:modifiers/jump_king/release
 scoreboard players add @s daisukes.jk_c 1

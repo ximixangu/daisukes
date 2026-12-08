@@ -1,2 +1,6 @@
-# Resum del mode per fites, amb el text de cada fase (settings/summary_milestones)
-$data modify storage daisukes:menu summary.extra[0].text set value "Daisuke's milestones: $(s1) · $(s2) · $(s3) · $(s4) · $(s5) · $(s6)"
+# Progression text of the milestones mode, with the phases on hover (settings/summary_milestones).
+# With #alternate_seconds 0 there are no time triggers, only the Nether and the goals
+$data modify storage daisukes:menu progression set value {text: "Milestones: $(s1) · $(s2) · $(s3) · $(s4) · $(s5) · $(s6)", hover_event: {action: "show_text", value: ["$(s1) at the start\n$(s2) at $(t2) min or in the Nether\n$(s3) with a blaze rod and a piglin trade, or at $(t3) min\n$(s4) $(t4) min after that, or at $(t5) min\n$(s5) in the stronghold\n$(s6) in the End"]}, extra: [{text: " (?)", color: "dark_gray"}]}
+$execute unless score #alternate_seconds daisukes.config matches 1.. run data modify storage daisukes:menu progression.hover_event.value[0] set value "$(s1) at the start\n$(s2) in the Nether\n$(s3) with a blaze rod and a piglin trade\n$(s4) $(t4) min after that\n$(s5) in the stronghold\n$(s6) in the End"
+execute if data storage daisukes:menu steps.example run data modify storage daisukes:menu progression.hover_event.value append value "\n\n"
+execute if data storage daisukes:menu steps.example run data modify storage daisukes:menu progression.hover_event.value append from storage daisukes:menu steps.example

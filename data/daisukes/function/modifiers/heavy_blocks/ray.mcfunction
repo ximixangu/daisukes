@@ -1,5 +1,5 @@
-# Raig des dels ulls, de 0,1 en 0,1 blocs (fins a 6), a traves d'aire, aigua o herba. Para al primer bloc solid:
-# si es el que s'ha posat, cau; si no, no toca res mes (mai un altre bloc de mes enlla)
+# Ray from the eyes, in 0.1 block steps (up to 6), through air, water or grass. Stops at the first solid block: if it's
+# the placed one, it falls; otherwise nothing else is touched (never a block further away)
 scoreboard players add #step daisukes.heavy 1
 execute if score #step daisukes.heavy matches 61.. run return 0
 execute unless block ~ ~ ~ #minecraft:replaceable align xyz positioned ~0.5 ~ ~0.5 run return run function daisukes:modifiers/heavy_blocks/hit

@@ -1,5 +1,5 @@
-# Com al jugador que torna (de morir, de creatiu o espectador, de desconnectar-se): lliure, i el que hagi caminat
-# mentrestant (per exemple, en creatiu) no compta
+# As a player who comes back (from dying, creative or spectator, disconnecting): free, and what they walked meanwhile
+# (in creative, for example) doesn't count
 function daisukes:modifiers/roots/unbind
 scoreboard players set @s daisukes.roots_q 0
 scoreboard players set @s daisukes.roots_mw 0

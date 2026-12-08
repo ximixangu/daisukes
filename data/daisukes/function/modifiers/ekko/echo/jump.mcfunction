@@ -1,3 +1,3 @@
-# Macro {x, y, z, dim}: com al jugador, el porta on era (en relatiu des de 0 0 0: una coordenada absoluta sense
-# decimals, com 12, s'hi sumaria 0,5). Conserva cap on mira
+# Macro {x, y, z, dim}: as the player, takes them where they were (relative from 0 0 0: an absolute coordinate without
+# decimals, like 12, would get 0.5 added). Keeps where they look
 $execute in $(dim) positioned 0.0 0.0 0.0 run tp @s ~$(x) ~$(y) ~$(z)

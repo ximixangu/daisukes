@@ -1,6 +1,6 @@
-# Comptador de ticks seguits a la foscor de cada jugador
+# Counter of consecutive ticks in the dark for each player
 scoreboard objectives add daisukes.dark dummy
 
-# Es fa de nit i el temps s'atura mentre duri el modificador
+# Night falls and time stops while the modifier lasts
 function daisukes:util/in_worlds {cmd: "time set minecraft:midnight"}
 function daisukes:util/in_worlds {cmd: "gamerule advance_time false"}

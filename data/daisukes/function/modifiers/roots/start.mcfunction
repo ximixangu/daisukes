@@ -1,5 +1,5 @@
-# Com a cada jugador quan surten les arrels (tots alhora), a les 4 cantonades del seu bloc. No hi ha avis:
-# si ja es movia (caminant o corrent, encara que sigui a poc a poc), les esquiva. Si esta quiet o ajupit, l'agafen al moment
+# As each player when the roots come out (all at once), at the 4 corners of their block. No warning: if they were
+# already moving (walking or sprinting, even slowly), they dodge them. If still or sneaking, they're grabbed at once
 scoreboard players operation #me daisukes.roots = @s daisukes.roots
 execute if score @s daisukes.roots_q matches 10.. run return run function daisukes:modifiers/roots/dodge
 scoreboard players set @s daisukes.roots_p 1

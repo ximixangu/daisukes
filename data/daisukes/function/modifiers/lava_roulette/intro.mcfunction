@@ -1,5 +1,5 @@
-# Entrada (durant el primer descans): titol, tres anells de foc que s'obren al voltant de cada jugador
-# i fanfarra de trompeta (els blocs musicals sobre coure de la 26.1): Re, Sol, Si... Re!
+# Intro (during the first rest): title, three rings of fire opening around each player and a trumpet fanfare (26.1 note
+# blocks on copper): D, G, B... D!
 
 execute if score #t daisukes.lava matches 50 as @e[type=minecraft:player,gamemode=!spectator] at @s run function daisukes:modifiers/lava_roulette/ring {r: 1.5}
 execute if score #t daisukes.lava matches 47 as @e[type=minecraft:player,gamemode=!spectator] at @s run function daisukes:modifiers/lava_roulette/ring {r: 3}

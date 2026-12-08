@@ -1,5 +1,5 @@
-# Com a mob de la xarxa, als peus: si li queda alguna casella lliure (de les #links), busca un raig nou entre els 3
-# mobs mes propers amb qui encara no estigui connectat (en cap sentit)
+# As a network mob, at its feet: if it has a free slot (of the #links), looks for a new beam among the 3 nearest mobs it
+# isn't connected with yet (either way)
 scoreboard players set #slot daisukes.oc 0
 execute if score #links daisukes.oc matches 3.. unless score @s daisukes.oc_l3 matches 1.. run scoreboard players set #slot daisukes.oc 3
 execute if score #links daisukes.oc matches 2.. unless score @s daisukes.oc_l2 matches 1.. run scoreboard players set #slot daisukes.oc 2

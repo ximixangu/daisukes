@@ -1,4 +1,4 @@
-# Pas seguent (o sequencia acabada)
+# Next step (or sequence done)
 $execute unless data storage daisukes:rush p.$(id).rest[0] run return run function daisukes:modifiers/arrow_rush/win with storage daisukes:rush tmp
 $data modify storage daisukes:rush p.$(id).step set from storage daisukes:rush p.$(id).rest[0]
 $data remove storage daisukes:rush p.$(id).rest[0]

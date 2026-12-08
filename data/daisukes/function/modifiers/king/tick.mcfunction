@@ -4,24 +4,24 @@ scoreboard players operation #t daisukes.king %= #20 daisukes.king
 scoreboard players operation #q daisukes.king = #t daisukes.king
 scoreboard players operation #q daisukes.king %= #5 daisukes.king
 
-# Entrada: fanfarra de trompeta per a tothom
+# Intro: trumpet fanfare for everyone
 execute if score #clock daisukes.king matches ..15 run function daisukes:modifiers/king/herald
 
-# Corones, cada tick: el Rei es viu? On vola? Segueix qui la porta?
+# Crowns, every tick: is the King alive? Where does it fly? Does it follow its wearer?
 execute as @e[type=minecraft:text_display,tag=daisukes.king_crown] at @s run function daisukes:modifiers/king/crown/tick
 
-# Cada mig segon: la cort de cada Rei es invencible (i cada 2 s, fils daurats cap al Rei)
+# Every half second: each King's court is invincible (and every 2 s, golden threads to the King)
 execute if score #t daisukes.king matches 0 run function daisukes:modifiers/king/court/pass
 execute if score #t daisukes.king matches 10 run function daisukes:modifiers/king/court/pass
 
-# Cada segon (a partir dels 2 s): Reis nous, hereus, abdicacions i revisions
+# Every second (from 2 s on): new Kings, heirs, abdications and checks
 execute if score #t daisukes.king matches 5 if score #clock daisukes.king matches 40.. run function daisukes:modifiers/king/second
 
-# Barra de cada cort (vida del Rei o interregne), cada 5 ticks
+# Each court's bar (King's health or interregnum), every 5 ticks
 execute if score #q daisukes.king matches 2 as @e[type=minecraft:text_display,tag=daisukes.king_crown] at @s run function daisukes:modifiers/king/bar/tick
 
-# Espera entre avisos "Protected by the King" de cada jugador
+# Each player's wait between "Protected by the King" warnings
 scoreboard players remove @a[scores={daisukes.king=1..}] daisukes.king 1
 
-# Qui ha mort un Rei (avancament king/regicide) ja ha rebut la corona en aquest tick (crown/regicide)
+# Whoever killed a King (advancement king/regicide) already got the crown this tick (crown/regicide)
 tag @a remove daisukes.king_slayer

@@ -1,5 +1,5 @@
-# Com a monstre protegit que acaba de rebre un cop d'un jugador (on_strike): so de metall, espurnes i un fil daurat
-# fins al Rei que el protegeix
+# As a protected monster just hit by a player (on_strike): metal sound, sparks and a golden thread to the King that
+# protects it
 playsound minecraft:block.anvil.place hostile @a ~ ~ ~ 0.3 2
 playsound minecraft:item.shield.block hostile @a ~ ~ ~ 0.8 1.3
 particle minecraft:enchanted_hit ~ ~1 ~ 0.3 0.4 0.3 0.2 10

@@ -1,6 +1,6 @@
-# Tres boques de sculk surten del terra i et maten
+# Three sculk mouths come out of the ground and kill you
 tag @s add daisukes.hush_caught
-# Surten a l'altura dels peus; si t'enxampen a l'aire (saltant), a l'altura del bloc
+# They come out at feet height; if you're caught in the air (jumping), at block height
 execute if entity @s[nbt={OnGround: true}] run function daisukes:modifiers/hush/mouths
 execute unless entity @s[nbt={OnGround: true}] align y run function daisukes:modifiers/hush/mouths
 particle minecraft:sonic_boom ~ ~1 ~

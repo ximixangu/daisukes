@@ -1,4 +1,4 @@
-# Barres de dalt (daisukes:rush_1 ... _#ids), caixes de clic, etiquetes i titols
+# Top bars (daisukes:rush_1 ... _#ids), click boxes, tags and titles
 execute if score #ids daisukes.rush matches 1.. run function daisukes:modifiers/arrow_rush/unbar
 kill @e[type=minecraft:interaction,tag=daisukes.rush_box]
 tag @a remove daisukes.rush_forward
@@ -8,7 +8,7 @@ tag @a remove daisukes.rush_right
 tag @a remove daisukes.rush_jump
 tag @a remove daisukes.rush_sneak
 tag @a remove daisukes.rush_clicked
-# Fora el que hi hagi al centre i temps dels titols com els deixa el pack en carregar
+# Clear the center and set title times back to what the pack sets on load
 execute as @a[scores={daisukes.rush=1..}] run title @s clear
 execute as @a[scores={daisukes.rush=..-1}] run title @s clear
 title @a times 5t 3s 2s

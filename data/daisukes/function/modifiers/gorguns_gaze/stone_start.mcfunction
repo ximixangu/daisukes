@@ -1,4 +1,4 @@
-# Petrificat: no es pot moure, ni saltar, ni picar, ni fer mal (com a Enter the Gungeon, no pot "disparar")
+# Petrified: can't move, jump, mine or deal damage (as in Enter the Gungeon, they can't "shoot")
 attribute @s minecraft:movement_speed modifier add daisukes:petrified -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add daisukes:petrified -1 add_multiplied_total
 attribute @s minecraft:block_break_speed modifier add daisukes:petrified -1 add_multiplied_total

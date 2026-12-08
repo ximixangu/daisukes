@@ -1,4 +1,4 @@
-# Com al jugador en l'aire: la velocitat prevista, #i ticks despres
+# As a player in the air: the predicted velocity #i ticks later
 scoreboard players operation @s daisukes.jk_vy -= @s daisukes.jk_g
 scoreboard players operation @s daisukes.jk_vy *= #98 daisukes.jk
 scoreboard players operation @s daisukes.jk_vy /= #100 daisukes.jk

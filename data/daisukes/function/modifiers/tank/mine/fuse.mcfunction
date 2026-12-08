@@ -1,5 +1,5 @@
-# Com a mina encesa, cada tick: quan el compte arriba a 0, esclata (boom). Mentrestant parpelleja amb les altres:
-# vermella 2 ticks (amb un bip) i groga 2 ticks
+# As a lit mine, every tick: when the count reaches 0, it explodes (boom). Meanwhile it blinks with the others: red 2
+# ticks (with a beep) and yellow 2 ticks
 execute if score @s daisukes.tk matches ..0 run return run function daisukes:modifiers/tank/mine/boom
 scoreboard players remove @s daisukes.tk 1
 scoreboard players add #lit daisukes.tk 1

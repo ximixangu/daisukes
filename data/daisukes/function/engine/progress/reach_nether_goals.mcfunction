@@ -1,3 +1,3 @@
-# Ja hi ha vara de blaze i tracte amb un piglin (en qualsevol ordre): fase 3. Des d'ara compta #late_seconds per a la fase 4
+# Blaze rod and piglin trade done (in any order): phase 3. #late_seconds to phase 4 count from now
 scoreboard players set #nether_goals daisukes.engine 1
 scoreboard players operation #nether_goals_time daisukes.engine = #elapsed daisukes.engine

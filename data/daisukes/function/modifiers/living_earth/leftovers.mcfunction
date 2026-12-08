@@ -1,5 +1,5 @@
-# Cada segon (core/leftovers), nomes si Ctrl+Z no esta actiu (i no estan desapareixent els negres):
-# el que era en chunks sense carregar, els jugadors que no hi eren i la caixa forta
+# Every second (core/leftovers), only while Ctrl+Z is not active (and black blocks aren't disappearing):
+# whatever was in unloaded chunks, players who were away and the vault
 execute if data storage daisukes:state {active: ["living_earth"]} run return 0
 execute if data storage daisukes:earth {fading: 1b} run return 0
 execute as @e[type=minecraft:block_display,tag=daisukes.earth_black] at @s run function daisukes:modifiers/living_earth/fade_one

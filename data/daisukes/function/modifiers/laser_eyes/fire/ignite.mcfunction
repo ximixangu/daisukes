@@ -1,5 +1,5 @@
-# Com al mob encarat, al centre del bloc dels seus peus: s'encen 8 s, com si trepitges foc (#heat torna a 0: si
-# continua mirant, ho torna a fer). Dins l'aigua, nomes fumet
+# As the targeted mob, at the center of its feet block: on fire for 8 s, as if stepping on fire (#heat back to 0: if
+# they keep looking, it happens again). In water, only smoke
 scoreboard players set #heat daisukes.le 0
 execute if block ~ ~ ~ minecraft:water run return run function daisukes:modifiers/laser_eyes/fire/fizzle
 execute if block ~ ~ ~ minecraft:bubble_column run return run function daisukes:modifiers/laser_eyes/fire/fizzle

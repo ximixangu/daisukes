@@ -1,4 +1,4 @@
-# Com a una pell: sis trossos del mateix material surten disparats (s'animen el tick seguent) i la pell desapareix
+# As a skin: six shards of the same material fly off (animated next tick) and the skin disappears
 data modify storage daisukes:orbital item set from entity @s item
 summon minecraft:item_display ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_shard", "daisukes.orb_shard_new", "daisukes.orb_fresh"], Rotation: [0f, -25f], item_display: "none", brightness: {sky: 15, block: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], translation: [0f, 0f, 0f], scale: [0.2f, 0.2f, 0.2f]}}
 summon minecraft:item_display ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_shard", "daisukes.orb_shard_new", "daisukes.orb_fresh"], Rotation: [60f, 10f], item_display: "none", brightness: {sky: 15, block: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], translation: [0f, 0f, 0f], scale: [0.2f, 0.2f, 0.2f]}}

@@ -1,5 +1,5 @@
-# Com a jugador. Prova la ranura junk.slot i torna 1 si hi ha posat brossa. Si era plena, en prova una altra:
-# a l'atzar els primers 6 cops, i despres la seguent (dona la volta) fins a haver-les mirat totes (42 proves com a molt)
+# As a player. Tries slot junk.slot and returns 1 if junk was put there. If full, tries another: random the first 6 times,
+# then the next one (wrapping around) until all were checked (42 tries at most)
 execute store result score #junk_ok daisukes.math run function daisukes:modifiers/junk/fill with storage daisukes:temp junk
 execute if score #junk_ok daisukes.math matches 1 run return 1
 

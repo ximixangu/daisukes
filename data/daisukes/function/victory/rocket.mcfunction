@@ -1,10 +1,10 @@
-# Macro {yaw}, com a un jugador: un petard en aquella direccio, a 4-9 blocs, amb explosio, colors i alcada a l'atzar
+# Macro {yaw}, as a player: a rocket in that direction, 4-9 blocks away, with random explosion, colors and height
 $data modify storage daisukes:temp victory_rocket.yaw set value $(yaw)
 execute store result storage daisukes:temp victory_rocket.dist int 1 run random value 4..9
 execute store result storage daisukes:temp victory_rocket.life int 1 run random value 12..22
 
-# Colors: daurat 16763196, taronja 16747546, blanc 16777215, groc 16772696, vermell 16726843, magenta 14696699,
-# lila 10243583, rosa 16743110, aqua 4251903, blau 5209343, llima 8191823, verd 3066944
+# Colors: gold 16763196, orange 16747546, white 16777215, yellow 16772696, red 16726843, magenta 14696699,
+# lilac 10243583, pink 16743110, aqua 4251903, blue 5209343, lime 8191823, green 3066944
 execute store result score #pick daisukes.victory run random value 0..8
 execute if score #pick daisukes.victory matches 0 run data modify storage daisukes:temp victory_rocket.explosion set value {shape: "large_ball", colors: [I; 16763196, 16747546], fade_colors: [I; 16777215], has_trail: true, has_twinkle: true}
 execute if score #pick daisukes.victory matches 1 run data modify storage daisukes:temp victory_rocket.explosion set value {shape: "star", colors: [I; 16772696], fade_colors: [I; 16747546], has_trail: true}

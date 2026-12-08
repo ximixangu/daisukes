@@ -1,4 +1,4 @@
-# Com a jugador amb la mida nova: cada atribut de config.attributes, segons la mida. A mida normal, cap
+# As a player with the new size: each attribute of config.attributes, by size. At normal size, none
 execute if score @s daisukes.km_s matches ..100 run return run function daisukes:modifiers/katamari/attr/clear
 scoreboard players operation #g daisukes.km = @s daisukes.km_s
 scoreboard players remove #g daisukes.km 100

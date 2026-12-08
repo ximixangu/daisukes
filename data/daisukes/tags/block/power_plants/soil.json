@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:sculk_replaceable",
+    "#minecraft:substrate_overworld",
+    "minecraft:snow_block",
+    "minecraft:farmland",
+    "minecraft:dirt_path",
+    "minecraft:suspicious_gravel"
+  ]
+}

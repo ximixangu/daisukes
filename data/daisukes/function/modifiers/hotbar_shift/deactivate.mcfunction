@@ -1,12 +1,12 @@
-# Fi de la il·lusió: tothom torna a tenir l'inventari de veritat
+# End of the illusion: everyone gets their real inventory back
 execute as @a[scores={daisukes.shift_dead=1..}] run function daisukes:modifiers/hotbar_shift/died
 execute as @a run function daisukes:modifiers/hotbar_shift/recover
-# Ja no és actiu: els avenços deixen d'escoltar
+# No longer active: the advancements stop listening
 scoreboard players reset #on daisukes.shift
 advancement grant @a only daisukes:hotbar_shift/changed
 advancement grant @a only daisukes:hotbar_shift/rescue
 
-# Restes pel món carregat: objectes a terra, marcs, muntures, fletxes...
+# Leftovers around the loaded world: items on the ground, frames, mounts, arrows...
 execute as @e[type=item] if items entity @s contents *[custom_data~{daisukes_shift:{}}] run function daisukes:modifiers/hotbar_shift/drop
 execute as @e[type=item] if items entity @s contents *[bundle_contents] run function daisukes:modifiers/hotbar_shift/drop_bag
 execute as @e[type=#daisukes:hotbar_shift/holders] run function daisukes:modifiers/hotbar_shift/fix_entity

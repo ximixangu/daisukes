@@ -1,5 +1,5 @@
-# Com a jugador: el wither del nivell #l (1-6) durant 3 s, o cap si #l es 0. Es torna a donar quan canvia de nivell o
-# quan en queda 1 s, no cada tick: renovat cada tick, feia el mateix mal a tots els nivells
+# As a player: wither of level #l (1-6) for 3 s, or none if #l is 0. Given again when the level changes or when 1 s is
+# left, not every tick: renewed every tick, it did the same damage at every level
 effect clear @s minecraft:wither
 execute if score #l daisukes.covid matches 1 run effect give @s minecraft:wither 3 0 true
 execute if score #l daisukes.covid matches 2 run effect give @s minecraft:wither 3 1 true

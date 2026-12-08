@@ -1,4 +1,4 @@
-# Les animes que queden s'esvaeixen
+# The remaining souls fade
 execute as @e[type=minecraft:interaction,tag=daisukes.soul] at @s run function daisukes:modifiers/soul_escape/soul/fizzle
 function daisukes:modifiers/soul_escape/clear
 scoreboard objectives remove daisukes.soul

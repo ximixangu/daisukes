@@ -1,15 +1,15 @@
-# Com al jugador que ha caigut #h centimetres: #V (centmilesimes) i #vy (deumilesimes), la velocitat amb que surt cap
-# amunt. La caiguda, en centmilesimes: cada tick es mou u i despres u = (u + g) x 0,98, amb g la seva gravetat (amb Slow
-# Falling el joc no compta la caiguda: si ara el porta, li ha arribat en acabar de caure). Si es la baixada del seu
-# rebot d'abans (#chain 1), comenca alla on aquell rebot deixa de pujar; si no, des de quiet. Ha picat amb la u del
-# moviment en que toca a terra: el darrer que comenca abans de #h (amb un centimetre de marge: l'estadistica va en
-# centimetres, i potser no compta el darrer moviment, el que toca a terra a mitges). El slime la gira (aqui, x #power %)
-# i en aquell mateix tick ja hi actuen la gravetat i el frec de l'aire
+# As a player who fell #h centimeters: #V (hundred-thousandths) and #vy (ten-thousandths), the speed they leave upward
+# with. The fall, in hundred-thousandths: each tick it moves u and then u = (u + g) x 0.98, with g their gravity (with
+# Slow Falling the game doesn't count the fall: if they have it now, it came after landing). If it's the descent of
+# their previous bounce (#chain 1), it starts where that bounce stops rising; otherwise from rest. They hit with the u
+# of the move that touches the ground: the last one starting before #h (with one centimeter of slack: the stat is in
+# centimeters, and may not count the last move, the one landing halfway). Slime reverses it (here, x #power %) and in
+# that same tick gravity and air drag already act on it
 execute store result score #g daisukes.slimey run attribute @s minecraft:gravity get 100000
 scoreboard players set #V daisukes.slimey 0
 scoreboard players set #vy daisukes.slimey 0
 execute if score #g daisukes.slimey matches ..0 run return 0
-# Mes de 400 blocs ja no canvia res: ja cau a tota velocitat
+# Beyond 400 blocks nothing changes: it's already falling at full speed
 execute if score #h daisukes.slimey matches 40001.. run scoreboard players set #h daisukes.slimey 40000
 scoreboard players operation #lim daisukes.slimey = #h daisukes.slimey
 scoreboard players operation #lim daisukes.slimey *= #1000 daisukes.slimey

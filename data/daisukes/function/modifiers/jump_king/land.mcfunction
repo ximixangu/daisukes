@@ -1,5 +1,5 @@
-# Com al jugador que torna a tocar a terra despres del salt. Si ha caigut de molt amunt (#splat blocs amb la gravetat
-# de sempre, 0,08; amb menys gravetat, de mes amunt), s'estampa. Sobre slime o un llit rebota: no
+# As a player landing after the jump. If they fell from very high (#splat blocks with normal gravity, 0.08; with less
+# gravity, from higher), they splat. Not on slime or a bed: they bounce there
 scoreboard players operation #n daisukes.jk = @s daisukes.jk_ym
 scoreboard players operation #n daisukes.jk -= #y daisukes.jk
 scoreboard players operation #n daisukes.jk *= @s daisukes.jk_g

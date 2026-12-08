@@ -1,4 +1,4 @@
-# Macro: {s: 1, 2 o 3}. Com a mob de la xarxa: el raig de la casella s (si es trenca, la casella queda lliure)
+# Macro {s: 1, 2 or 3}. As a network mob: the beam in slot s (if it breaks, the slot frees up)
 $scoreboard players operation #t daisukes.oc = @s daisukes.oc_l$(s)
 $scoreboard players operation #age daisukes.oc = @s daisukes.oc_a$(s)
 function daisukes:modifiers/overcharge/link/beam

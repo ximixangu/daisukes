@@ -1,4 +1,4 @@
-# Com a la clau: mostra el pas del seu amo (#pk), girant en #idur ticks
+# As the key: shows its owner's step (#pk), turning in #idur ticks
 execute store result entity @s interpolation_duration int 1 run scoreboard players get #idur daisukes.cw
 scoreboard players operation @s daisukes.cw_k = #pk daisukes.cw
 execute if score #pk daisukes.cw matches 0 run data merge entity @s {transformation: {translation: [0f, 0f, -0.325f], left_rotation: [0f, 0f, 0f, 1f], scale: [0.65f, 0.65f, 0.65f], right_rotation: [-0.707107f, 0f, 0f, 0.707107f]}, start_interpolation: 0}

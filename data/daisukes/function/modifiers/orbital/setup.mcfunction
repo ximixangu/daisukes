@@ -1,9 +1,9 @@
-# Orba acabada de crear (etiqueta orb_new): identificador, amo i edat, i es col.loca davant teu
+# Newly created orb (tag orb_new): id, owner and age, and it's placed in front of you
 execute store result score #id daisukes.orb run scoreboard players add #next daisukes.orb 1
 scoreboard players operation @e[tag=daisukes.orb_new] daisukes.orb_id = #id daisukes.orb
 scoreboard players operation @e[type=minecraft:interaction,tag=daisukes.orb_new] daisukes.orb_owner = #owner daisukes.orb
 scoreboard players set @e[type=minecraft:interaction,tag=daisukes.orb_new] daisukes.orb_age 0
-# Valors per a les pells en aquest primer tick (encara a mida zero, contorn blanc)
+# Values for the skins on this first tick (still at size zero, white outline)
 scoreboard players set #age daisukes.orb 0
 scoreboard players set #left daisukes.orb 100
 scoreboard players set #glow daisukes.orb 16777215

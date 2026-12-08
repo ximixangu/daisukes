@@ -1,4 +1,4 @@
-# Com al jugador: lliure (sense lligams ni lentitud)
+# As the player: free (no ties or slowness)
 tag @s remove daisukes.roots_tied
 attribute @s minecraft:jump_strength modifier remove daisukes:roots
 attribute @s minecraft:entity_interaction_range modifier remove daisukes:roots

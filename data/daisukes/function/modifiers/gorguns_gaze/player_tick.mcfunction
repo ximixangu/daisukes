@@ -1,4 +1,4 @@
-# Jugador nou (sense comptador): comença a comptar
+# New player (no counter): starts counting
 execute unless score @s daisukes.gorgun matches -2147483648.. run function daisukes:modifiers/gorguns_gaze/reset_timer
 
 scoreboard players remove @s daisukes.gorgun 1

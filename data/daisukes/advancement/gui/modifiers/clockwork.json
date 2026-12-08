@@ -9,10 +9,16 @@
       "color": "#D9A441",
       "bold": true
     },
-    "description": {
-      "text": "Your spring runs down as you move: spin to the right to wind it up, and stop when it chimes",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "Your spring runs down as you move: spin to the right to wind it up, and stop when it chimes",
+        "color": "white"
+      },
+      {
+        "text": "\nA wind-up key sticks out of your back and its spring runs down fast, faster still when you move: the lower it gets, the slower you walk and mine, and at zero you freeze and it grinds. Spin to the right to wind it up (a friend standing behind you can help). A full wind holds for a while, but stop when it chimes or the spring snaps.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

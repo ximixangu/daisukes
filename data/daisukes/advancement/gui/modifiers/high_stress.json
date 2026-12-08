@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nAfter you take damage, your max health drops to half a heart for 6 s: any hit kills you. Survive it and you heal completely.",
+        "text": "\nAfter you take damage, your max health drops to half a heart for 5 s: any hit kills you. Survive it and you heal completely.",
         "color": "gray"
       }
     ],

@@ -1,4 +1,4 @@
-# Sequencia feta: el centre i la barra de dalt desapareixen i sona l'acord final (sense cap avis)
+# Sequence done: the center and the top bar disappear and the final chord plays (no other notice)
 title @s clear
 $bossbar set daisukes:rush_$(id) visible false
 playsound minecraft:block.note_block.bit master @s ~ ~ ~ 0.6 1.498307

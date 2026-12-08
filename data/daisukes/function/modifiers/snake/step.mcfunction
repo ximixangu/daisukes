@@ -1,6 +1,6 @@
-# Com a jugador: tros numero #i de la linia recta que va de l'ultima casella (#i = 0, ella mateixa) a la d'ara (#i = #k,
-# que no en porta). A cada eix: ultima + signe * arrodonit(#i * |d| / #k), que es ultima + signe * ((2 * #i * |d| + #k)
-# / (2 * #k)): sempre amb nombres positius, perque la divisio del scoreboard arrodoneix cap avall
+# As the player: segment #i of the straight line from the last square (#i = 0, itself) to the current one (#i = #k, not
+# included). Per axis: last + sign * round(#i * |d| / #k), i.e. last + sign * ((2 * #i * |d| + #k) / (2 * #k)): always
+# with positive numbers, since scoreboard division rounds down
 scoreboard players operation #t daisukes.sn = #i daisukes.sn
 scoreboard players operation #t daisukes.sn *= #ax daisukes.sn
 scoreboard players operation #t daisukes.sn *= #2 daisukes.sn

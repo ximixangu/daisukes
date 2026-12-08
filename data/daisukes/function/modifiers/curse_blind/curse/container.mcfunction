@@ -1,4 +1,4 @@
-# Com a jugador: cada ranura de l'inventari (barra i motxilla) que encara es veu
+# As a player: every inventory slot (hotbar and backpack) that still looks normal
 execute if items entity @s container.0 *[minecraft:item_model,!minecraft:item_model="minecraft:structure_void",!minecraft:item_model="minecraft:air"] run item modify entity @s container.0 daisukes:curse_blind/curse
 execute if items entity @s container.1 *[minecraft:item_model,!minecraft:item_model="minecraft:structure_void",!minecraft:item_model="minecraft:air"] run item modify entity @s container.1 daisukes:curse_blind/curse
 execute if items entity @s container.2 *[minecraft:item_model,!minecraft:item_model="minecraft:structure_void",!minecraft:item_model="minecraft:air"] run item modify entity @s container.2 daisukes:curse_blind/curse

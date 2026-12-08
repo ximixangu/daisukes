@@ -1,5 +1,5 @@
-# Un dels llocs possibles (al centre del bloc): pot ser el bloc posat si hi ha un bloc que no es dels que es fan servir ni un
-# que ja torna. Es del tipus de la ma (dreta o esquerra)?
+# One of the possible spots (block center): it can be the placed block if there's a block that isn't a usable one nor
+# one already coming back. Is it the type in hand (main or offhand)?
 execute if entity @e[type=minecraft:marker,tag=daisukes.earth_cand,distance=..0.1] run return 0
 execute if block ~ ~ ~ #minecraft:replaceable run return 0
 execute if block ~ ~ ~ #daisukes:living_earth/usable run return 0

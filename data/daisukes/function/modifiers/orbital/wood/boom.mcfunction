@@ -1,4 +1,4 @@
-# Estelles: 10 s picant i pegant fluix (fatiga i debilitat) i punxen (1 cor)
+# Splinters: 10 s of weak mining and hitting (fatigue and weakness) and they sting (1 heart)
 particle minecraft:block{block_state: "minecraft:oak_log"} ~ ~ ~ 0.3 0.3 0.3 0 40
 particle minecraft:crit ~ ~ ~ 0.3 0.3 0.3 0.4 20
 playsound minecraft:enchant.thorns.hit master @a ~ ~ ~ 1 1

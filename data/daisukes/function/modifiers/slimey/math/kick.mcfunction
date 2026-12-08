@@ -1,7 +1,7 @@
-# Com al jugador: el pal amb els encanteris (nivells #lc...#ff) a la ranura de la cadira, i empenta a l'acte. En
-# sortir del mode espectador el joc aplica tot d'una el que fan els encanteris del que porta posat; en espectador,
-# posar i treure el pal no fa soroll ni vibracio. Al final la ranura torna a ser buida, i en el tick del jugador no hi
-# ha res de nou. Si la ranura ja la fa servir una altra cosa, no
+# As the player: the enchanted stick (levels #lc...#ff) in the saddle slot, and the push right away. On leaving
+# spectator the game applies at once what the enchantments of the worn items do; in spectator, putting and removing the
+# stick makes no sound or vibration. At the end the slot is empty again, and nothing is new on the player's tick. Not
+# if the slot is used by something else
 execute if items entity @s saddle * run return 0
 function daisukes:modifiers/slimey/math/gm_get
 gamemode spectator

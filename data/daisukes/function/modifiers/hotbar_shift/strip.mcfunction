@@ -1,4 +1,4 @@
-# Treu la disfressa de x amb els valors guardats a la marca
+# Removes x's disguise with the values kept in the mark
 execute unless data storage daisukes:shift x.components."minecraft:custom_data".daisukes_shift.d run return 0
 data modify storage daisukes:shift o set from storage daisukes:shift x.components."minecraft:custom_data".daisukes_shift.o
 data remove storage daisukes:shift x.components."minecraft:item_model"

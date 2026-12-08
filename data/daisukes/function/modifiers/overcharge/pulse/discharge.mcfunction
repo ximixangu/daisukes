@@ -1,5 +1,5 @@
-# Macro: {r, rh}. Com al pols: la descarga. Fa mal als jugadors a menys de r blocs que toquen a terra (o son a
-# l'aigua) i tenen els peus a prop de l'altura del pols (de 1 bloc per sota a 1,5 per sobre). Al parallamps, sense mal
+# Macro {r, rh}. As the pulse: the discharge. Hurts players within r blocks who touch the ground (or are in water) and
+# have their feet near the pulse's height (from 1 block below to 1.5 above). At the lightning rod, no damage
 tag @s add daisukes.oc_done
 scoreboard players set @s daisukes.oc_a2 0
 execute if entity @s[tag=daisukes.oc_grounded] run return run function daisukes:modifiers/overcharge/pulse/rod_discharge

@@ -1,4 +1,4 @@
-# Com a la corda que es trenca: es retira cap al seu plomall, que s'enfonsa. Esclat de fusta i so de corda trencada
+# As the rope that breaks: retracts to its tuft, which sinks. A burst of wood and a snapping rope sound
 tag @s add daisukes.roots_dying
 scoreboard players set @s daisukes.roots_t 5
 data merge entity @s {start_interpolation: 0, interpolation_duration: 4, transformation: {translation: [-0.04f, -0.04f, 0f], scale: [0.08f, 0.08f, 0f]}}

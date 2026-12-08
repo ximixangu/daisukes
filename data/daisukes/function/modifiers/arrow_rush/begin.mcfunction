@@ -2,7 +2,7 @@ $data modify storage daisukes:rush p.$(id) set value {done: []}
 $data modify storage daisukes:rush p.$(id).rest set from storage daisukes:rush gen
 scoreboard players operation @s daisukes.rush = #t daisukes.rush
 scoreboard players operation @s daisukes.rush_tm = #t daisukes.rush
-# Barra de dalt, nomes per a ell: el nom es la sequencia i la barra el temps (si ja existeix, l'add falla i ja esta)
+# Top bar, only for them: the name is the sequence and the bar is the time (if it exists, add fails and that's it)
 $bossbar add daisukes:rush_$(id) ""
 $bossbar set daisukes:rush_$(id) players @s
 $bossbar set daisukes:rush_$(id) color green

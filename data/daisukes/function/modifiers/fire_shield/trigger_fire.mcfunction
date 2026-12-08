@@ -1,5 +1,5 @@
-# Com al jugador que ha bloquejat, als seus peus. Un llamp just a sobre seu (no el toca) i un anell de foc
-# de 5x5 al voltant, sense foc a la seva columna
+# As the player who blocked, at their feet. A lightning bolt right above them (it doesn't hit them) and a 5x5 ring of
+# fire around, with no fire in their own column
 summon minecraft:lightning_bolt ~ ~5 ~
 
 execute align xyz run fill ~-2 ~-1 ~-2 ~2 ~1 ~-1 minecraft:fire replace #minecraft:replaceable

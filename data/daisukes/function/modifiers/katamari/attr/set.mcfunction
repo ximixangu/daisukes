@@ -1,3 +1,3 @@
-# Macro: {id, op, v}. Com a jugador: es treu el valor d'abans i es posa el nou
+# Macro {id, op, v}. As a player: the old value is removed and the new one set
 $attribute @s $(id) modifier remove daisukes:katamari
 $attribute @s $(id) modifier add daisukes:katamari $(v) $(op)

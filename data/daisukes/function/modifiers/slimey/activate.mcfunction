@@ -1,19 +1,19 @@
-# Slimey. Qui toca a terra despres de caure #min decimes de bloc o mes surt disparat cap amunt amb la velocitat amb que
-# ha picat, com sobre un bloc de slime (que la gira), i conserva la que porta de costat. Quant ha caigut ho diu
-# l'estadistica fall_one_cm, que el joc suma just en tocar a terra si ha caigut 2 blocs o mes (a l'aigua, a una
-# escala o a una teranyina no), i que l'avancament slimey/land corregeix alla mateix segons el bloc (on_land). Per
-# empenyer-lo es fa servir el pal de Jump King (enchantment/jump_king): el seu mateix truc de la ranura de la cadira.
-# Velocitats en deumilesimes de bloc/tick. Per jugador: slimey_v, la velocitat del seu ultim rebot (centmilesimes), i
-# slimey_t, quant falta perque es doni per perdut si no surt de terra
+# Slimey. Whoever lands after falling #min tenths of a block or more shoots up with the speed they hit with, as on a
+# slime block (which reverses it), and keeps their sideways speed. How far they fell comes from the fall_one_cm stat,
+# which the game adds right on landing if they fell 2 blocks or more (not in water, on a ladder or in cobweb), and which
+# the slimey/land advancement corrects on the spot by block (on_land). The push uses Jump King's stick
+# (enchantment/jump_king): the same saddle slot trick. Velocities in ten-thousandths of a block/tick. Per player:
+# slimey_v, the speed of their last bounce (hundred-thousandths), and slimey_t, how long until it's given up if they
+# don't leave the ground
 scoreboard objectives add daisukes.slimey dummy
 scoreboard objectives add daisukes.slimey_cm minecraft.custom:minecraft.fall_one_cm
 scoreboard objectives add daisukes.slimey_v dummy
 scoreboard objectives add daisukes.slimey_t dummy
 
-# ============================== CONFIGURACIO ==============================
-# Caiguda minima per rebotar, en decimes de bloc (20 = 2 blocs; menys no pot ser: el joc no compta caigudes mes curtes)
+# ================================ SETTINGS ================================
+# Minimum fall to bounce, in tenths of a block (20 = 2 blocks; can't be less: the game doesn't count shorter falls)
 scoreboard players set #min daisukes.slimey 20
-# Velocitat del rebot, en % de la d'un bloc de slime (100 = igual; 50 = la meitat, i puja una quarta part)
+# Bounce speed, in % of a slime block's (100 = same; 50 = half, and rises a quarter as high)
 scoreboard players set #power daisukes.slimey 100
 # ==========================================================================
 
@@ -33,6 +33,6 @@ scoreboard players set #1000 daisukes.slimey 1000
 scoreboard players set #10000 daisukes.slimey 10000
 scoreboard players set #40000 daisukes.slimey 40000
 scoreboard players set #40500 daisukes.slimey 40500
-# #min en centimetres, com l'estadistica
+# #min in centimeters, like the stat
 scoreboard players operation #min_cm daisukes.slimey = #min daisukes.slimey
 scoreboard players operation #min_cm daisukes.slimey *= #10 daisukes.slimey

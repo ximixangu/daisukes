@@ -1,4 +1,4 @@
-# Com al jugador que estira: grinyol, mes agut com mes a prop de trencar-se (4 trams fins a #tough)
+# As a pulling player: a creak, higher the closer it is to breaking (4 steps up to #tough)
 scoreboard players operation #q daisukes.roots = @s daisukes.roots_s
 scoreboard players operation #q daisukes.roots *= #4 daisukes.roots
 scoreboard players operation #q daisukes.roots /= #tough daisukes.roots

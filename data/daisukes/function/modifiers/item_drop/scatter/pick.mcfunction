@@ -1,4 +1,4 @@
-# Mentre en quedin per treure (#k) i n'hi hagi a la llista: una a l'atzar (r.i) surt i es treu de la llista
+# While some are left to drop (#k) and the list isn't empty: a random one (r.i) drops and leaves the list
 execute if score #k daisukes.item_drop matches ..0 run return 0
 execute unless data storage daisukes:item_drop inv[0] run return 0
 execute store result score #n daisukes.item_drop run data get storage daisukes:item_drop inv

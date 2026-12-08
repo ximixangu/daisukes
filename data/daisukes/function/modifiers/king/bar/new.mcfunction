@@ -1,5 +1,4 @@
-# Macro {id}. Barra nova de la cort, sense ningu que la vegi fins que hi hagi Rei (bar/update). Queda apuntada a
-# la llista de barres vives (bar/sweep)
+# Macro {id}. New court bar, seen by nobody until there's a King (bar/update). Added to the list of live bars (bar/sweep)
 $bossbar add daisukes:king_$(id) ""
 $bossbar set daisukes:king_$(id) style progress
 $bossbar set daisukes:king_$(id) color yellow

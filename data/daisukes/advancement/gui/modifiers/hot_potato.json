@@ -5,7 +5,7 @@
       "id": "minecraft:baked_potato"
     },
     "title": {
-      "text": "Hot Potato",
+      "text": "Hot Potato 2",
       "color": "gold",
       "bold": true
     },
@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nGet rid of the potato by punching other entities, which also resets the countdown to 10s.",
+        "text": "\nGet rid of the potato by punching other entities, which also resets the countdown to 12s (20s if you're playing alone).",
         "color": "gray"
       }
     ],

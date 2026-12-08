@@ -1,4 +1,4 @@
-# Dos punts oposats que giren al voltant del jugador (45° per tick)
+# Two opposite points circling the player (45° per tick)
 execute if score #spin daisukes.icarus matches 0 rotated 0 0 run function daisukes:modifiers/icarus/fx_swirl_point
 execute if score #spin daisukes.icarus matches 1 rotated 45 0 run function daisukes:modifiers/icarus/fx_swirl_point
 execute if score #spin daisukes.icarus matches 2 rotated 90 0 run function daisukes:modifiers/icarus/fx_swirl_point

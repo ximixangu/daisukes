@@ -1,4 +1,4 @@
-# Com al jugador que ha posat el bloc: on es (si no se n'han barrejat dos) i, des del marcador dels peus, a buscar-lo
+# As the player who placed the block: where it is (unless two got mixed up) and, from the feet marker, go find it
 scoreboard players operation #me daisukes.earth = @s daisukes.earth
 data remove storage daisukes:earth w
 execute unless entity @s[tag=daisukes.earth_many] run function daisukes:modifiers/living_earth/where

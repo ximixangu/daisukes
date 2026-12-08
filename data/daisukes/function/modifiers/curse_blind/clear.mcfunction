@@ -1,6 +1,6 @@
-# Tot el que estigui carregat i sembli un structure void sense ser-ho torna a ser normal: jugadors (inventari, cursor,
-# graella, cofre de l'ender), objectes a terra i el que duguin marcs, estaques, allays, maniquins i mobs. El que hagi
-# quedat en cofres o en chunks sense carregar torna a ser normal quan torna (leftovers)
+# Everything loaded that looks like a structure void without being one goes back to normal: players (inventory,
+# cursor, crafting grid, ender chest), ground items and what frames, armor stands, allays, mannequins and mobs hold.
+# Whatever stayed in chests or unloaded chunks goes back to normal when it comes back (leftovers)
 execute as @a at @s run function daisukes:modifiers/curse_blind/restore/player
 execute as @e[type=minecraft:item] if items entity @s contents *[minecraft:item_model="minecraft:structure_void"] unless items entity @s contents minecraft:structure_void run function daisukes:modifiers/curse_blind/restore/ground
 execute as @e[type=!minecraft:player,type=!minecraft:item] at @s run function daisukes:modifiers/curse_blind/restore/holder

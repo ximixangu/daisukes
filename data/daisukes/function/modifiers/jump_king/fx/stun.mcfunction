@@ -1,4 +1,4 @@
-# Com al jugador estampat: aixafat (el doble de #squat %), es va refent a poc a poc. I estrelletes de mareig
+# As a splatted player: squashed (double #squat %), slowly recovering. And dizzy stars
 scoreboard players operation #s daisukes.jk = #squat daisukes.jk
 scoreboard players operation #s daisukes.jk *= #20 daisukes.jk
 scoreboard players operation #s daisukes.jk *= @s daisukes.jk_st

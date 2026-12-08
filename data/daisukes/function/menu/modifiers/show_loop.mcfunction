@@ -1,4 +1,4 @@
-# Un modificador del registre (menu/modifiers/show): #i es el seu index i 1000 + #i el numero del seu boto
+# One modifier of the registry (menu/modifiers/show): #i is its index and 1000 + #i the code of its button
 data modify storage daisukes:menu entry.id set from storage daisukes:menu queue[0]
 scoreboard players operation #code daisukes.math = #i daisukes.math
 scoreboard players add #code daisukes.math 1000

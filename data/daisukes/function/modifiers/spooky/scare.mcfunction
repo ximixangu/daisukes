@@ -1,5 +1,5 @@
-# Macro: {d}. Com a jugador que s'espanta, on es: tots els mobs amagats que te prou a prop apareixen de cop (reveal),
-# amb un sol crit des del mes proper (fx/scream). Fins d'aqui a #cooldown ticks no es tornara a espantar
+# Macro {d}. As a scared player, where they are: every hidden mob close enough appears at once (reveal), with a single
+# scream from the nearest one (fx/scream). They can't be scared again for #cooldown ticks
 $tag @e[tag=daisukes.sp_hid,distance=..$(d)] add daisukes.sp_new
 execute as @e[tag=daisukes.sp_new] at @s run function daisukes:modifiers/spooky/reveal
 execute at @n[tag=daisukes.sp_new] run function daisukes:modifiers/spooky/fx/scream

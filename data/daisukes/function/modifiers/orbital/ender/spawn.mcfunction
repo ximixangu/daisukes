@@ -1,4 +1,4 @@
-# Ender: un ull que salta a un altre lloc cada segon. Si esclata, t'arrossega lluny (4 s)
+# Ender: an eye that jumps somewhere else every second. If it explodes, it drags you away (4 s)
 summon minecraft:interaction ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_body", "daisukes.orb_new", "daisukes.orb_ender"], width: 0.85f, height: 0.8f, response: true}
 summon minecraft:item_display ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_body", "daisukes.orb_skin", "daisukes.orb_new"], item: {id: "minecraft:ender_eye"}, item_display: "none", Glowing: true, billboard: "center", brightness: {sky: 15, block: 15}, teleport_duration: 0, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], translation: [0f, 0f, 0f], scale: [0f, 0f, 0f]}}
 scoreboard players set @e[type=minecraft:interaction,tag=daisukes.orb_new] daisukes.orb_life 80

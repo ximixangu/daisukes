@@ -1,4 +1,4 @@
-# Com al jugador: les 4 cordes surten dels plomalls i l'agafen pels peus
+# As the player: the 4 ropes come out of the tufts and grab them by the feet
 scoreboard players set @s daisukes.roots_p 2
 scoreboard players set @s daisukes.roots_n 0
 scoreboard players set @s daisukes.roots_s 0

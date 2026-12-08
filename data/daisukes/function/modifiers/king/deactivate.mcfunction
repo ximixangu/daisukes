@@ -1,4 +1,4 @@
-# Les corones es desfan en pols d'or i els Reis tornen a ser monstres normals
+# Crowns break into gold dust and Kings become normal monsters again
 execute as @e[type=minecraft:text_display,tag=daisukes.king_crown] at @s run function daisukes:modifiers/king/crown/poof
 execute as @e[tag=daisukes.king] run function daisukes:modifiers/king/ruler/uncrown
 tag @e[tag=daisukes.king_heir] remove daisukes.king_heir
@@ -10,10 +10,10 @@ tag @a remove daisukes.king_wearer
 tag @a remove daisukes.king_slayer
 tag @a remove daisukes.king_usurper
 
-# La cort deixa de ser invencible (la dels chunks sense carregar, en 1 s: la Resistencia dura aixo)
+# The court stops being invincible (in unloaded chunks, within 1 s: that's how long the Resistance lasts)
 execute as @e[scores={daisukes.king_sub=1..}] run effect clear @s minecraft:resistance
 
-# Barres de cada cort (daisukes:king_1 ... _#ids)
+# Bars of each court (daisukes:king_1 ... _#ids)
 execute if score #ids daisukes.king matches 1.. run function daisukes:modifiers/king/bar/clear
 
 team remove daisukes.king

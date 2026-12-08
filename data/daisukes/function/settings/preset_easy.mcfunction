@@ -1,5 +1,5 @@
-# Opcions predefinides Easy (menu/settings/preset): fites de Daisuke pero com a molt 2 alhora, canvi cada 3 min
-# (1 min 30 s a l'End) i morir no acaba el repte
+# Easy preset (menu/settings/preset): milestones with at most 2 at once, change every 3 min (1 min 30 s in the End),
+# deaths don't end the challenge
 scoreboard players set #mode daisukes.config 1
 scoreboard players set #start_count daisukes.config 1
 scoreboard players set #max_count daisukes.config 2

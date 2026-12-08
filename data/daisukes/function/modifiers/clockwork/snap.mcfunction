@@ -1,4 +1,4 @@
-# Com al jugador que s'ha passat de corda: la molla es trenca (#snap de mal) i queda al 25 %
+# As an overwound player: the spring breaks (#snap damage) and drops to 25 %
 scoreboard players set @s daisukes.cw_s 6000
 scoreboard players set @s daisukes.cw_h 0
 scoreboard players set @s daisukes.cw_o 0

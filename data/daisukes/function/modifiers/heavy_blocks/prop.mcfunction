@@ -1,2 +1,3 @@
-# Si el bloc te aquesta propietat amb aquest valor, el bloc que cau tambe (si no la te, la macro falla i no passa res)
+# If the block has this property with this value, the falling block does too (otherwise the macro fails and nothing
+# happens)
 $execute if block ~ ~ ~ $(block)[$(p)=$(v)] run data modify storage daisukes:heavy state.Properties.$(p) set value "$(v)"

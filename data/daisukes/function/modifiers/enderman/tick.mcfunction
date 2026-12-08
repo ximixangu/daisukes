@@ -1,1 +1,1 @@
-# Tot passa a on_player_hurt (avancament enderman/player_hurt)
+# Everything happens in on_player_hurt (advancement enderman/player_hurt)

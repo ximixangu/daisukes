@@ -1,4 +1,4 @@
-# Com a jugador, un atribut de la llista cada cop: valor = (mida - 1) x per / 100
+# As a player, one attribute of the list per call: value = (size - 1) x per / 100
 execute unless data storage daisukes:katamari todo[0] run return 0
 data modify storage daisukes:katamari a set from storage daisukes:katamari todo[0]
 data remove storage daisukes:katamari todo[0]

@@ -1,4 +1,4 @@
-# Com a l'objecte. L'encadenat trenca 1 baula; un company, 2 (una sola vegada per tick cadascun)
+# As the item. The chained player breaks 1 link; a teammate, 2 (only once per tick each)
 execute on origin if entity @s[tag=daisukes.anchor_once] run return 0
 scoreboard players set #who daisukes.anchor 0
 execute on origin if entity @s[tag=daisukes.anchor_p] run scoreboard players set #who daisukes.anchor 1

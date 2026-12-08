@@ -1,4 +1,5 @@
-# Com al jugador, al centre del bloc on comenca a escalfar: hi porta la seva marca (o en fa una) i comenca de zero
+# As the player, at the center of the block that starts heating: takes their mark there (or makes one) and starts from
+# zero
 scoreboard players set #tgt daisukes.le 0
 scoreboard players set #heat daisukes.le 0
 scoreboard players set #found daisukes.le 0

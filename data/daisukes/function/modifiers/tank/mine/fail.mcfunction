@@ -1,2 +1,2 @@
-# Com a jugador que no pot plantar (ja en te #max_mines, no hi ha terra ferma o ja hi ha una mina): un clic sec
+# As a player who can't plant (already has #max_mines, no solid ground or a mine already there): a dry click
 playsound minecraft:block.dispenser.fail player @s ~ ~ ~ 0.7 1.4

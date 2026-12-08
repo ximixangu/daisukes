@@ -1,14 +1,13 @@
-# Curse of the Blind. Cada objecte rep el component item_model = structure_void: es veu com un structure void pero
-# continua sent el mateix objecte (nom, us, durabilitat...). En acabar, restore li treu el component i torna a ser com
-# abans. Ho noten l'inventari, l'armadura, la segona ma, el cursor, la graella de crafteig i els objectes de terra a
-# prop dels jugadors (tick)
+# Curse of the Blind. Every item gets the item_model component = structure_void: it looks like a structure void but is
+# still the same item (name, use, durability...). When it ends, restore removes the component. It affects the
+# inventory, armor, offhand, cursor, crafting grid and ground items near players (tick)
 scoreboard objectives add daisukes.cb dummy
 
 # =====================================================================
-#  CONFIGURACIO (es llegeix en activar-se: despres de canviar-la, /reload i torna'l a activar)
+#  SETTINGS (read on activation: after changing them, /reload and activate it again)
 # =====================================================================
-# Objectes a terra que es tornen structure void abans que els agafis, en blocs al voltant de cada jugador. Aixi el
-# que agafes s'apila amb el que ja tens (0 = cap: llavors cada cosa que agafes fa un munt a part)
+# Ground items within this many blocks of each player become structure voids before they're picked up, so they stack
+# with what you already have (0 = none: then everything you pick up makes a separate stack)
 scoreboard players set #ground daisukes.cb 12
 # =====================================================================
 

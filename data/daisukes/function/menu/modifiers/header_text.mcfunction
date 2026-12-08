@@ -1,0 +1,12 @@
+# Text and links of the modifiers list body (menu/modifiers/header)
+$execute if score #pages daisukes.math matches 2.. run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: "◀ Prev", color: "yellow", click_event: {action: "run_command", command: "/trigger daisukes.menu set $(prev_code)"}, hover_event: {action: "show_text", value: "Page $(prev)"}}
+$execute if score #pages daisukes.math matches 2.. run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: "     Page $(page) of $(pages)     ", color: "gray"}
+$execute if score #pages daisukes.math matches 2.. run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: "Next ▶", color: "yellow", click_event: {action: "run_command", command: "/trigger daisukes.menu set $(next_code)"}, hover_event: {action: "show_text", value: "Page $(next)"}}
+execute if score #pages daisukes.math matches 2.. run data modify storage daisukes:menu dialog.body[0].contents.extra append value "\n"
+
+$data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: "$(enabled) of $(total) enabled", color: "gray"}
+execute if score #enabled daisukes.math matches 0 run data modify storage daisukes:menu dialog.body[0].contents.extra[-1] set value {text: "None enabled: the challenge can't start", color: "red"}
+execute if score #enabled daisukes.math < #total daisukes.math run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: " · ", color: "dark_gray"}
+$execute if score #enabled daisukes.math < #total daisukes.math run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: "Enable all", color: "green", underlined: true, click_event: {action: "run_command", command: "/trigger daisukes.menu set $(all_code)"}, hover_event: {action: "show_text", value: "Every modifier can come up"}}
+execute if score #enabled daisukes.math matches 1.. run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: " · ", color: "dark_gray"}
+$execute if score #enabled daisukes.math matches 1.. run data modify storage daisukes:menu dialog.body[0].contents.extra append value {text: "Disable all", color: "red", underlined: true, click_event: {action: "run_command", command: "/trigger daisukes.menu set $(none_code)"}, hover_event: {action: "show_text", value: "None can come up; then enable the ones you want"}}

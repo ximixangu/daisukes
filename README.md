@@ -1,101 +1,102 @@
 # Daisuke's Challenge
 
-Datapack per a Minecraft Java 26.1, per a 1 o més jugadors. Cada cert temps canvien els modificadors actius (Anvil Rain, Ice Run, Gorgun's Gaze...) i cal matar el drac de l'End. Quants modificadors hi ha alhora, cada quant canvien i quins poden sortir es tria al menú.
+Datapack for Minecraft Java 26.1, for 1 or more players. Every few minutes the active modifiers change (Anvil Rain, Ice Run, Gorgun's Gaze...) and you have to kill the Ender Dragon. How many modifiers are active at once, how often they change and which ones can come up is chosen in the menu.
 
-## El menú
+## The menu
 
-Tot es fa des d'un menú amb finestres (diàlegs de Minecraft):
+Everything is done from a menu (Minecraft dialogs):
 
-- En un món nou surt al xat una explicació breu amb l'enllaç **[Open the menu]**.
-- També és al menú de pausa (botó **Daisuke's Challenge**) i a la tecla d'accions ràpides (**G** per defecte).
+- In a new world, chat shows a short welcome with an **[Open the menu]** link.
+- It's also in the pause menu (**Daisuke's** button) and on the quick actions key (**G** by default).
 
-Té quatre botons: **Start**, **Settings**, **Modifiers** i **New game**. Funciona sense trucs ni operador (els botons fan servir `/trigger`), tant en un sol jugador com en un servidor, i qualsevol jugador pot canviar la configuració: quan algú la canvia, surt al xat per a tothom.
+The main menu has four buttons: **Start**, **Settings**, **Modifiers** and **New game**, plus **Close** at the bottom. It works without cheats or op (the buttons use `/trigger`), in singleplayer and on servers, and any player can change the settings: every change is announced in chat.
 
-Fins que algú prem **Start**, ningú es pot moure, saltar ni tocar blocs o criatures, i ningú rep mal (així ningú avança feina abans d'hora). La barra d'accions recorda com obrir el menú. Als jugadors en creatiu o espectador no els afecta.
+In every screen the navigation sits apart from the content: **Done** / **Close** at the bottom, page links above the list. **Esc** works like Done / Close.
 
-Amb Start surt el títol **Challenge Mode** amb el rugit del drac; quan el títol marxa, compte enrere de 5 s i surt el primer modificador.
+Until someone presses **Start**, nobody can move, jump, touch blocks or entities, or take damage (so nobody gets a head start). The action bar says how to open the menu. Creative and spectator players aren't affected.
+
+Start shows the **Challenge Mode** title with the dragon's growl, sets the time to morning and, once the title is gone, a 5 s countdown brings the first modifier.
 
 ## Settings
 
-| Opció | Valors | Per defecte |
+| Option | Values | Default |
 |---|---|---|
-| Difficulty | Daisuke's milestones, Goes up over time, Fixed | Daisuke's milestones |
-| Modifiers at the start | 1 a 5 | 1 |
-| Over time, one more every | 10, 15, 20, 30 o 45 min, 1 hora | 30 min |
-| Most at once | No limit, 2 a 6 | No limit |
-| Modifiers change every | 30 s, 45 s, 1 min, 1 min 30 s, 2, 3, 4 o 5 min | 2 min |
-| They change twice as fast in the End | sí / no | sí |
-| A death ends the challenge | sí / no | sí |
+| Difficulty | Milestones, +1 every 10 / 15 / 20 / 30 / 45 min or every hour, Fixed | Milestones |
+| Modifiers at the start | 1 to 5 | 1 |
+| Max at once | No limit, 2 to 6 | No limit |
+| Change every | 30 s, 45 s, 1 min, 1 min 30 s, 2, 3, 4 or 5 min | 2 min |
+| Twice as fast in the End | on / off | on |
+| A death ends the challenge | on / off | on |
 
-A dalt de tot hi ha el resum de la configuració desada. Els canvis es desen amb **Save**; si la partida ja ha començat, valen a partir del pròxim canvi de modificadors.
+The line at the top shows how many modifiers will be active with the saved settings (hover over it for the milestones). **Done** (or Esc) saves and goes back; if the game is running, changes apply from the next modifier change.
 
-**Daisuke's milestones** (la del repte original). Les fases només pugen:
+**Milestones** (the original challenge). Phases only go up:
 
-1. Al principi, 1.
-2. Als 40 minuts o en entrar al Nether (el que passi abans), dificultat **2-1**: 2 i 1 alternats a cada canvi.
-3. Quan ja s'ha aconseguit una vara de blaze (*Into Fire*) i s'ha fet un tracte amb un piglin (*Oh Shiny*), en qualsevol ordre, 2.
-4. 40 minuts després, dificultat **3-2**.
-5. En arribar a la fortalesa (*Eye Spy*), 3.
-6. A l'End (batalla contra el drac), 4.
+1. At the start, 1.
+2. At 40 minutes or on entering the Nether (whichever comes first), difficulty **2-1**: 2 and 1 take turns at each change.
+3. Once someone has a blaze rod (*Into Fire*) and someone has traded with a piglin (*Oh Shiny*), in any order: 2. Or at 160 min.
+4. 40 minutes later, difficulty **3-2**. Or at 280 min.
+5. On reaching the stronghold (*Eye Spy*): 3.
+6. In the End (dragon fight): 4.
 
-Amb més modificadors a l'inici, totes les fases en tenen els mateixos de més (amb 2: 2 · 3-2 · 3 · 4-3 · 4 · 5). **Most at once** posa un màxim a totes les fases. **Goes up over time** en suma un cada cert temps de partida i **Fixed** no puja mai. Quan puja la dificultat surt al xat i, si n'han de sortir més dels que hi ha, el canvi arriba d'aquí a 5 s.
+More modifiers at the start add the same number to every phase (with 2: 2 · 3-2 · 3 · 4-3 · 4 · 5). **Max at once** caps every phase. **+1 every...** adds one every so often of play time and **Fixed** never goes up. When the difficulty goes up it's announced in chat and, if more modifiers must come up than are active, the change comes in 5 s.
 
-Opcions predefinides (es desen de seguida):
+Presets (saved at once; they don't touch which modifiers are enabled):
 
-| | Dificultat | Canvien cada | Morir acaba el repte |
+| | Difficulty | Change every | A death ends it |
 |---|---|---|---|
-| **Default** | Daisuke's milestones, 1 a l'inici, sense màxim | 2 min (1 min a l'End) | sí |
-| **Easy** | Daisuke's milestones, com a molt 2 alhora | 3 min (1 min 30 s a l'End) | no |
-| **Hard** | Daisuke's milestones, 2 a l'inici (2 · 3-2 · 3 · 4-3 · 4 · 5) | 1 min 30 s (45 s a l'End) | sí |
-| **Chaos** | 3 a l'inici i un més cada 15 min, fins a 6 | 30 s (15 s a l'End) | sí |
-
-**Default** és la configuració original i, a més, torna a activar tots els modificadors.
+| **Default** | Milestones, 1 at the start, no limit | 2 min (1 min in the End) | yes |
+| **Easy** | Milestones, max 2 at once | 3 min (1 min 30 s in the End) | no |
+| **Hard** | Milestones, 2 at the start (2 · 3-2 · 3 · 4-3 · 4 · 5) | 1 min 30 s (45 s in the End) | yes |
+| **Chaos** | 3 at the start, +1 every 15 min, max 6 | 30 s (15 s in the End) | yes |
 
 ## Modifiers
 
-La llista de modificadors, per ordre alfabètic, de 18 en 18. Passant el ratolí per sobre d'un modificador es veu què fa; fent-hi clic s'activa o es desactiva. Els desactivats no surten mai. Hi ha botons per activar-los o desactivar-los tots (per exemple, per desactivar-los tots i activar només els que es vulguin). Cal que n'hi hagi almenys un d'activat per poder començar.
+All modifiers in alphabetical order, 12 per page. Hover over one to see what it does; click it to enable or disable it. Disabled ones never come up. Above the list: **◀ Prev** / **Next ▶**, how many are enabled, and **Enable all** / **Disable all** (e.g. disable all, then enable only the ones you want). At least one must be enabled to start.
 
-Si la partida ja ha començat, els canvis valen a partir del pròxim canvi de modificadors.
+If the game is running, changes apply from the next modifier change.
 
-## Durant la partida
+## During the game
 
-- Els modificadors actius surten sempre a la barra d'accions.
-- Si mor qualsevol jugador (i al menú hi ha **A death ends the challenge**), el repte s'acaba: surt **YOU DIED** amb un so de derrota i s'aturen els modificadors.
-- Quan mor el drac, victòria: títol, música i petards.
-- La pestanya d'avançaments **Challenge Mode** té tots els modificadors amb la seva descripció; els que ja han sortit queden marcats com a completats.
+- The active modifiers are always shown in the action bar.
+- If any player dies (and **A death ends the challenge** is on), the challenge ends: **YOU DIED** with a defeat sound, and the modifiers stop.
+- When the dragon dies: victory, with title, music and fireworks.
+- The **Challenge Mode** advancement tab lists every modifier with its description; the ones that already came up show as completed.
 
-Si sortiu del món i hi torneu a entrar (o feu `/reload`) a mitja partida, el repte continua tal com era, sense títol: els mateixos modificadors i el mateix temps fins al pròxim canvi. Sense ningú connectat el repte no avança.
+Leaving and rejoining the world (or `/reload`) mid-game carries on as it was, without the title: same modifiers and same time to the next change. With nobody online the challenge doesn't advance.
 
-## Partida nova
+## New game
 
-**New game** (al menú, demana confirmació) torna a zero el temps, les fites i la dificultat, en el mateix món. La configuració i els modificadors triats es queden. La partida queda sense començar, amb tothom quiet, fins que algú prem Start. Quan la partida s'ha acabat (victòria o derrota), Start també pregunta si se'n vol fer una de nova.
+**New game** (in the menu, with confirmation) resets time, milestones and difficulty, in the same world. Settings and enabled modifiers stay. The game waits, with everyone frozen, until someone presses Start. When the game is over (victory or defeat), Start also offers a new game.
 
-## Servidor amb Fahare
+## Server with Fahare
 
-El datapack també funciona en un servidor Paper amb el plugin [Fahare](https://modrinth.com/plugin/fahare), que crea un món nou amb una altra llavor quan mor algú (amb Fahare això passa sempre, encara que al menú morir no acabi el repte). Quan Fahare reinicia el món, la partida del datapack també torna a zero i queda sense començar: tothom quiet fins que algú prem Start.
+The datapack also works on a Paper server with the [Fahare](https://modrinth.com/plugin/fahare) plugin, which makes a new world with another seed when someone dies (with Fahare this always happens, even if deaths don't end the challenge in the menu). When Fahare resets the world, the datapack's game resets too and waits for Start, with everyone frozen.
 
-## Comandes (operador)
+## Commands (operator)
 
-No calen per jugar; són per a qui administra el món.
+Not needed to play; they're for whoever runs the world.
 
-| Comanda | Què fa |
+| Command | What it does |
 |---|---|
-| `/function daisukes:start` | Com Start al menú. Si s'havia aturat amb `debug/stop`, continua amb els mateixos modificadors i el mateix temps |
-| `/function daisukes:reset` | Partida nova i en marxa de seguida, amb la presentació (com New game i Start) |
-| `/function daisukes:debug/status` | Temps jugat, modificadors actius, quan és el pròxim canvi i fase |
-| `/function daisukes:debug/skip` | Comença ara el compte enrere de 5 s del pròxim canvi |
-| `/function daisukes:debug/set_active_modifier {active: "moon"}` | Força un modificador durant 2 minuts |
-| `/function daisukes:debug/stop` | Atura el repte (torna amb Start) |
+| `/function daisukes:start` | Like Start in the menu. After `debug/stop`, resumes with the same modifiers and time |
+| `/function daisukes:reset` | New game, started right away with the intro (like New game + Start) |
+| `/function daisukes:debug/status` | Time played, active modifiers, next change and phase |
+| `/function daisukes:debug/skip` | Starts the 5 s countdown to the next change now |
+| `/function daisukes:debug/set_active_modifier {active: "moon"}` | Forces one modifier for 2 minutes |
+| `/function daisukes:debug/set2_active_modifier {a: "hush", b: "jeb"}` | Forces two modifiers together for 2 minutes |
+| `/function daisukes:debug/stop` | Stops the challenge (Start resumes it) |
+| `/function daisukes:debug/victory` | Plays the victory animation without ending the game |
 
-## Configuració avançada
+## Advanced settings
 
-La configuració del menú es guarda al món (scoreboard `daisukes.config` i storage `daisukes:settings`): `/reload` no la canvia. Els valors per defecte són a `data/daisukes/function/settings/defaults.mcfunction` i les opcions predefinides a `settings/preset_*.mcfunction`.
+Menu settings are saved in the world (scoreboard `daisukes.config` and storage `daisukes:settings`): `/reload` doesn't change them. Defaults are in `data/daisukes/function/settings/defaults.mcfunction` and the presets in `settings/preset_*.mcfunction`.
 
-Les constants de les fites de **Daisuke's milestones** (els 40 minuts, quants n'hi ha a cada fase) i la durada dels petards de la victòria són a `data/daisukes/function/core/load.mcfunction`. Després de canviar-les, `/reload`.
+The milestone constants (the 40 minutes, how many in each phase) and how long the victory fireworks last are in `data/daisukes/function/core/load.mcfunction`. After changing them, `/reload`. Some modifiers have their own **SETTINGS** block at the top of their `activate.mcfunction`.
 
-## Treure el datapack
+## Removing the datapack
 
-Si es treu el datapack abans de prémer Start, els jugadors es queden quiets (són modificadors d'atribut guardats al jugador). Millor prémer Start abans de treure'l; si no, cal treure'ls a mà:
+If the datapack is removed before pressing Start, players stay frozen (the attribute modifiers are saved on the player). Better press Start before removing it; otherwise remove them by hand:
 
 ```
 /execute as @a run attribute @s minecraft:movement_speed modifier remove daisukes:freeze
@@ -105,6 +106,14 @@ Si es treu el datapack abans de prémer Start, els jugadors es queden quiets (s�
 /effect clear @a minecraft:resistance
 ```
 
-## Afegir un modificador
+## Adding a modifier
 
-Copia `data/daisukes/function/modifiers/sample/` (té les instruccions al `register.mcfunction`) i afegeix-lo a `data/daisukes/tags/function/register.json`. Surt sol a la llista del menú, en l'ordre d'aquest fitxer (alfabètic pel nom). Incompatibilitats: [INCOMPATIBILITATS.md](INCOMPATIBILITATS.md).
+1. Create `data/daisukes/function/modifiers/<id>/` with:
+   - `register.mcfunction`: appends `"<id>"` to `daisukes:registry modifiers` and sets its name (`daisukes:texts map.<id>`) and description (`daisukes:texts desc.<id>`). Copy any existing one.
+   - `activate.mcfunction`, `tick.mcfunction` (every tick while active) and `deactivate.mcfunction` (must leave nothing behind).
+   - Optional `leftovers.mcfunction`: runs every second while the modifier is not active, to clean up what was in unloaded chunks or on offline players. Add it to `data/daisukes/tags/function/leftovers.json`.
+2. Add `"daisukes:modifiers/<id>/register"` to `data/daisukes/tags/function/register.json`, keeping the alphabetical order by name (the menu list follows it).
+3. Add its entry to the Challenge Mode tab: `data/daisukes/advancement/gui/modifiers/<id>.json` (copy any existing one).
+4. `/reload`. To try it: `/function daisukes:debug/set_active_modifier {active: "<id>"}`.
+
+Incompatibilities: [INCOMPATIBILITIES.md](INCOMPATIBILITIES.md).

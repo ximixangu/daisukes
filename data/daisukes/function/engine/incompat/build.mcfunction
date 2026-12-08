@@ -1,6 +1,6 @@
-# Llegeix les incompatibilitats declarades als register.mcfunction de cada modificador:
+# Reads the incompatibilities declared in each modifier's register.mcfunction:
 #   data modify storage daisukes:registry incompatible.icarus set value ["balloon", "moon"]
-# i munta la taula reciproca daisukes:registry conflicts, que es la que fa servir la tria:
+# and builds the two-way table daisukes:registry conflicts used by the roll:
 #   conflicts.icarus  = [{id: "balloon"}, {id: "moon"}]
 #   conflicts.balloon = [{id: "icarus"}]
 #   conflicts.moon    = [{id: "icarus"}]

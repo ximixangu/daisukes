@@ -1,5 +1,5 @@
-# La pool s'ha quedat sense candidats compatibles a mitja tirada: es torna a omplir
-# i se'n treuen els que ja han sortit en aquesta tirada i tots els seus incompatibles.
+# The pool ran out of compatible candidates mid-roll: refill it, then drop the ones already picked in this roll and
+# everything incompatible with them
 function daisukes:engine/refill_pool
 
 data remove storage daisukes:temp candidates

@@ -1,1 +1,1 @@
-# Tot passa a on_eat_food (avancament chorus_food/eat_food)
+# Everything happens in on_eat_food (advancement chorus_food/eat_food)

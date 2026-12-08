@@ -1,7 +1,7 @@
-# Equip nomes perque els mobs a prop dels jugadors brillin de color verd
+# Team only so mobs near players glow green
 team add daisukes.covid
 team modify daisukes.covid color green
-# L'exposicio de cada jugador (player), el nivell de wither que te posat i les morts, que la tornen a zero
+# Each player's exposure (player), the wither level they have and their deaths, which reset it to zero
 scoreboard objectives add daisukes.covid dummy
 scoreboard objectives add daisukes.covid_w dummy
 scoreboard objectives add daisukes.covid_d deathCount

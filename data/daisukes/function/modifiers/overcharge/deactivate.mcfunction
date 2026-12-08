@@ -1,4 +1,4 @@
-# La xarxa s'apaga
+# The network shuts down
 execute as @a at @s run playsound minecraft:block.beacon.deactivate hostile @s ~ ~ ~ 0.7 1.4
 function daisukes:modifiers/overcharge/clear
 scoreboard objectives remove daisukes.oc

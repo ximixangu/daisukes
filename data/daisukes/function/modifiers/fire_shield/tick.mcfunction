@@ -1,1 +1,1 @@
-# Tot passa a on_damage_block (avancament fire_shield/damage_block)
+# Everything happens in on_damage_block (advancement fire_shield/damage_block)

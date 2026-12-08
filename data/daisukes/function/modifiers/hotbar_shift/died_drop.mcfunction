@@ -1,6 +1,6 @@
 $execute unless data storage daisukes:shift p."$(u)" run return 0
 $data modify storage daisukes:shift e set from storage daisukes:shift p."$(u)"
-# Amb keepInventory no ha caigut res: ja ho desfarà el tick normal
+# With keepInventory nothing dropped: the normal tick will undo it
 execute store result score #kept daisukes.shift run function daisukes:modifiers/hotbar_shift/died_kept with storage daisukes:shift e
 execute if score #kept daisukes.shift matches 1 run return 0
 $data remove storage daisukes:shift p."$(u)"

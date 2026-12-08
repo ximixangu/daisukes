@@ -1,13 +1,13 @@
-# Teletransport a l'atzar a prop, com la fruita de chorus (el fan servir Heisenberg, Chorus Food i Ender Syndrome).
-# Com a l'entitat que salta (normalment un jugador) i als seus peus:
+# Random teleport nearby, like a chorus fruit (used by Heisenberg, Chorus Food and Ender Syndrome).
+# As the entity that jumps (usually a player) and at its feet:
 #   execute at @s run function daisukes:util/teleport/random {near: 2, far: 8}
 #
-# Busca una columna a l'atzar entre near i far blocs (en qualsevol direccio; near ha de ser mes petit que far)
-# i hi baixa nomes per l'aire, des d'1 bloc per sobre dels peus fins a 16 per sota, fins a trobar terra ferm.
-# No travessa mai roca (de dins d'un tunel no apareix a una cova de sota ni a la superficie), no arriba mai al
-# sostre del Nether, i evita aigua, lava, foc i el que hi ha a #daisukes:teleport/no_floor.
-# Fins a 20 intents. Si salta, deixa #done daisukes.tp a 1 i torna 1; si no troba lloc, #done a 0 i falla.
-# Nomes fa la purpurina del lloc d'on surt: els efectes de l'arribada, cadascu els seus.
+# Picks a random column between near and far blocks away (any direction; near must be smaller than far) and goes
+# down it through air only, from 1 block above the feet to 16 below, until solid ground.
+# Never goes through rock (from a tunnel it won't end up in a cave below or on the surface), never reaches the
+# Nether roof, and avoids water, lava, fire and #daisukes:teleport/no_floor.
+# Up to 20 tries. On success sets #done daisukes.tp to 1 and returns 1; with no spot, #done 0 and fails.
+# Only makes the sparkles at the start: each caller does its own landing effects
 scoreboard players set #done daisukes.tp 0
 scoreboard players set #tries daisukes.tp 20
 $function daisukes:util/teleport/try {near: $(near), far: $(far)}

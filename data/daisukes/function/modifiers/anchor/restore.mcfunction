@@ -1,4 +1,5 @@
-# Com a un jugador que estava encadenat (tambe si ha mort o torna d'estar desconnectat): tot com abans, i baixa suau
+# As a player who was chained (also if they died or return from being offline): everything as before, and a gentle
+# descent
 attribute @s minecraft:gravity modifier remove daisukes:anchor
 attribute @s minecraft:block_interaction_range modifier remove daisukes:anchor
 attribute @s minecraft:entity_interaction_range modifier remove daisukes:anchor

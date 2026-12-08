@@ -1,5 +1,5 @@
-# Com a jugador que ha mort (pot ser encara a la pantalla de mort): torna a comencar fred.
-# La barra s'amaga i torna quan reapareix
+# As a player who died (maybe still on the death screen): starts cold again.
+# The bar hides and comes back on respawn
 scoreboard players reset @s daisukes.heat_d
 scoreboard players set @s daisukes.heat 0
 scoreboard players set @s daisukes.heat_b 0

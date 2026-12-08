@@ -1,4 +1,4 @@
-# Perfect: escut de 2 cors durant 8 s (com l'Iso) i so de premi
+# Perfect: a 2-heart shield for 8 s (like Iso's) and a reward sound
 effect give @s minecraft:absorption 8 0 true
 particle minecraft:end_rod ~ ~1 ~ 0.4 0.5 0.4 0.06 12
 particle minecraft:instant_effect{color: [1.0, 0.85, 0.35]} ~ ~1 ~ 0.4 0.5 0.4 0 12

@@ -1,6 +1,7 @@
-# Repte sense comencar (core/lobby): aquest jugador no es pot moure ni saltar, no arriba a cap bloc ni criatura (aixi
-# no pot avancar feina abans d'hora) i no rep mal (resistencia V). Ho treu core/unfreeze en comencar.
-# Son modificadors d'atribut i es guarden al jugador: si es treu el datapack amb algu quiet, cal treure'ls a ma (README)
+# Not started (core/lobby): this player can't move or jump, can't reach any block or entity (no head start) and takes
+# no damage (Resistance V). Removed by core/unfreeze on start.
+# The attribute modifiers are saved on the player: if the datapack is removed while someone is frozen, they must be
+# removed by hand (README)
 tag @s add daisukes.frozen
 attribute @s minecraft:movement_speed modifier add daisukes:freeze -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add daisukes:freeze -1 add_multiplied_total

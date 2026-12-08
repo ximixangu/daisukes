@@ -1,5 +1,5 @@
-# Com a tros que deixa de ser-ho (el mes vell d'una cua massa llarga, el de qui ha mort o ja no hi es, el final del
-# modificador): ja no compta ni fa mal, s'encongeix en 4 ticks i seg/fade el treu
+# As a segment that stops being one (the oldest of a tail too long, one of whoever died or is gone, the end of the
+# modifier): no longer counts or hurts, shrinks in 4 ticks and seg/fade removes it
 tag @s remove daisukes.sn_seg
 tag @s remove daisukes.sn_fresh
 tag @s remove daisukes.sn_armed

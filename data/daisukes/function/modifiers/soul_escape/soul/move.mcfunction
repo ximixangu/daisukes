@@ -1,3 +1,3 @@
-# Macro: {x, y, z}. Com a l'anima: mou el seu centre (0,35 per sobre de la posicio) en coordenades locals,
-# mirant als ulls del jugador (soul_me): x de costat, y amunt i z cap a ell (negatiu, enrere)
+# Macro {x, y, z}. As the soul: moves its center (0.35 above the position) in local coordinates, looking at the
+# player's eyes (soul_me): x sideways, y up and z toward them (negative, away)
 $execute at @s positioned ~ ~0.35 ~ facing entity @a[tag=daisukes.soul_me,limit=1] eyes positioned ^$(x) ^$(y) ^$(z) positioned ~ ~-0.35 ~ run tp @s ~ ~ ~

@@ -9,10 +9,16 @@
       "color": "#b75f00",
       "bold": true
     },
-    "description": {
-      "text": "Every fall makes the ground cave in under you",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "Every fall makes the ground cave in under you",
+        "color": "white"
+      },
+      {
+        "text": "\nFalls make the ground cave in under you: it sinks as many blocks as you fell, and once more when you drop into the hole. Small drops don't count.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

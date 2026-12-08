@@ -1,5 +1,5 @@
-# Index a l'atzar entre 0 i #size-1 dins dels candidats.
-# Si nomes en queda 1, l'index es 0 directament ("random value 0..0" dona error).
+# Random index between 0 and #size-1 among the candidates.
+# With only 1 left the index is 0 directly ("random value 0..0" is an error)
 scoreboard players set #index daisukes.math 0
 
 execute store result score #max_index daisukes.math run scoreboard players get #size daisukes.math

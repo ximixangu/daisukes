@@ -1,4 +1,4 @@
-# Les caixes que esperaven desapareixen sense intercanviar res
+# Waiting boxes disappear without swapping anything
 function daisukes:modifiers/world_edit/clear
 execute in minecraft:overworld run forceload remove 29998976 29998976 29999007 29999007
 data remove storage daisukes:world_edit vault

@@ -1,5 +1,5 @@
-# Macro: {block, damage}. Com al jugador mossegat, al centre del tros: una picada minima des del tros, que l'empeny enrere
-# (com els raigs d'Overcharge), i el mal (magic: l'armadura no el redueix; magic sol no empeny)
+# Macro {block, damage}. As a bitten player, at the segment's center: a tiny hit from the segment that knocks them back
+# (like Overcharge's beams), and the damage (magic: armor doesn't reduce it; magic alone doesn't knock back)
 damage @s 0.01 minecraft:sting at ~ ~ ~
 $damage @s $(damage) minecraft:magic
 scoreboard players operation @s daisukes.sn_cd = #cooldown daisukes.sn

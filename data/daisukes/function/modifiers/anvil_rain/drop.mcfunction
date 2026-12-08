@@ -1,3 +1,3 @@
-# Macro: {dx, dz}. L'enclusa apareix 100 blocs per sobre del jugador i cau. Nomes si alla hi ha aire:
-# mai substitueix cap bloc (una muntanya, el sostre de la base, un cofre...), i qui es sota cobert no rep
+# Macro {dx, dz}: the anvil appears 100 blocks above the player and falls. Only into air: it never replaces a block
+# (a mountain, the base roof, a chest...), and whoever is under cover is safe
 $execute positioned ~$(dx) ~100 ~$(dz) if block ~ ~ ~ #minecraft:air run setblock ~ ~ ~ minecraft:damaged_anvil

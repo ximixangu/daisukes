@@ -1,4 +1,4 @@
-# Rastre de cada tipus (a la posicio del tick anterior: queda darrere seu). Mentre brilla blanca, purpurina: es el moment del perfect
+# Each kind's trail (at the previous tick's position: it stays behind). While glowing white, sparkles: it's the perfect moment
 execute if score #age daisukes.orb matches ..24 run particle minecraft:end_rod ~ ~ ~ 0.2 0.2 0.2 0.01 1
 execute if entity @s[tag=daisukes.orb_volt] run particle minecraft:witch ~ ~ ~ 0.15 0.15 0.15 0 1
 execute if entity @s[tag=daisukes.orb_volt] run particle minecraft:dust{color: [0.71, 0.3, 1.0], scale: 0.6} ~ ~ ~ 0.05 0.05 0.05 0 1

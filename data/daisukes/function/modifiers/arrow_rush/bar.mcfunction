@@ -1,4 +1,4 @@
-# Barra de temps: verda, groga a la meitat i vermella l'ultim quart
+# Time bar: green, yellow at half and red in the last quarter
 $execute store result bossbar daisukes:rush_$(id) value run scoreboard players get @s daisukes.rush
 scoreboard players operation #x daisukes.rush = @s daisukes.rush
 scoreboard players operation #x daisukes.rush *= #4 daisukes.rush

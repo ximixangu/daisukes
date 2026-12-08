@@ -1,7 +1,7 @@
-# Com a nou portador: el temps de #full (activate). Un jugador la pot passar; un mob explota quan s'acaba el temps.
+# As the new holder: #full time (activate). A player can pass it; a mob explodes when time's up
 tag @s remove daisukes.potato2_next
 tag @s add daisukes.potato2_holder
-# Si s'ha actualitzat el datapack amb el modificador actiu, activate no l'ha calculat: 12 s, com abans
+# If the datapack was updated with the modifier active, activate didn't set it: 12 s, as before
 execute unless score #full daisukes.potato2 matches 1.. run scoreboard players set #full daisukes.potato2 240
 scoreboard players operation #time daisukes.potato2 = #full daisukes.potato2
 scoreboard players set #held daisukes.potato2 0

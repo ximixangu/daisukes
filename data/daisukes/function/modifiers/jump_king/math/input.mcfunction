@@ -1,5 +1,5 @@
-# Com al jugador en ple salt: suma a la velocitat prevista el que l'empeny WASD (com el joc: d'una sola tecla, x 0,98;
-# en diagonal, x 0,7071 per eix; ajupit, x 0,294)
+# As a player mid-jump: adds the WASD push to the predicted velocity (as the game does: one key, x 0.98; diagonal,
+# x 0.7071 per axis; sneaking, x 0.294)
 scoreboard players set #a daisukes.jk 0
 scoreboard players set #b daisukes.jk 0
 execute if predicate daisukes:jump_king/forward run scoreboard players add #a daisukes.jk 1

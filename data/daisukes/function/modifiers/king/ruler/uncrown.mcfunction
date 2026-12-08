@@ -1,4 +1,4 @@
-# Com a monstre que deixa de ser Rei sense morir (la corona s'esvaeix, s'acaba el modificador...)
+# As a monster that stops being King without dying (the crown fades, the modifier ends...)
 tag @s remove daisukes.king
 scoreboard players reset @s daisukes.king_id
 attribute @s minecraft:max_health modifier remove daisukes:king

@@ -1,4 +1,4 @@
-# Ticks seguits de cada jugador lluny de qualsevol jeb_. Sense puntuacio = encara no te ovella (jeb/adopt)
+# Consecutive ticks each player spends away from every jeb_. No score = no sheep yet (jeb/adopt)
 scoreboard objectives add daisukes.jeb dummy
-# Morts: qui reapareix lluny de la seva jeb_ en rep una de nova (si no, TNT al punt de reaparicio sense parar)
+# Deaths: whoever respawns far from their jeb_ gets a new one (otherwise endless TNT at the spawn point)
 scoreboard objectives add daisukes.jeb_deaths deathCount

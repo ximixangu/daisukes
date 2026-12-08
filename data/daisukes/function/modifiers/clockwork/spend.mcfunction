@@ -1,5 +1,5 @@
-# Com al jugador: el que gasta aquest tick (quiet 10; caminar i nedar x5/6 per cm; correr x5/3; saltar 400), tot per
-# #drain (percentatge) i per #mult (desenes: cada minut, una mes)
+# As the player: what this tick costs (standing 10; walking and swimming x5/6 per cm; sprinting x5/3; jumping 400),
+# all times #drain (percent) and #mult (tenths: one more every minute)
 scoreboard players set #dr daisukes.cw 10
 scoreboard players operation #t daisukes.cw = @s daisukes.cw_wk
 scoreboard players operation #t daisukes.cw *= #5 daisukes.cw
@@ -20,9 +20,9 @@ scoreboard players set @s daisukes.cw_wk 0
 scoreboard players set @s daisukes.cw_sr 0
 scoreboard players set @s daisukes.cw_sw 0
 scoreboard players set @s daisukes.cw_j 0
-# Durant l'entrada no se'n gasta i el temps lliure no corre (encara no hi ha clau)
+# During the intro nothing is spent and free time doesn't run (there's no key yet)
 execute if score #intro daisukes.cw matches 1.. run return 0
-# Plena: no se'n gasta (temps lliure)
+# Full: nothing is spent (free time)
 execute if score @s daisukes.cw_h matches 1.. run return run function daisukes:modifiers/clockwork/hold
 execute if score #dr daisukes.cw matches 10001.. run scoreboard players set #dr daisukes.cw 10000
 scoreboard players operation #dr daisukes.cw *= #mult daisukes.cw

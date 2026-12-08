@@ -1,6 +1,6 @@
-# Macro {cmd: "..."}: executa la comanda a cada mon on es pot jugar. Per a gamerule, time i weather:
-# en el joc normal valen per a tot el servidor, pero en un servidor Paper cada mon te les seves, i amb
-# Fahare l'overworld on es juga es fahare:overworld (sense Fahare aquesta ultima linia falla i no fa res)
+# Macro {cmd: "..."}: runs the command in every playable world. For gamerule, time and weather: in vanilla they're
+# server-wide, but on a Paper server each world has its own, and with Fahare the played overworld is
+# fahare:overworld (without Fahare that last line fails and does nothing)
 $execute in minecraft:overworld run $(cmd)
 $execute in minecraft:the_nether run $(cmd)
 $execute in minecraft:the_end run $(cmd)

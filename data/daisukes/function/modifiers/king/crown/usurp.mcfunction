@@ -1,5 +1,5 @@
-# Com a corona del Rei que acaba de morir: vola cap al cap de qui l'ha mort, que en sera el "Rei" fins que
-# s'acabi l'interregne (i, mentrestant, te Forca i Velocitat per acabar amb la cort)
+# As the crown of a King who just died: flies to the killer's head, who will be "King" until the interregnum ends (and
+# meanwhile has Strength and Speed to finish off the court)
 execute as @a[tag=daisukes.king_usurper,limit=1] at @s run function daisukes:modifiers/king/player/usurper with storage daisukes:king arg
 tag @s add daisukes.king_fly
 tag @s add daisukes.king_to_wearer

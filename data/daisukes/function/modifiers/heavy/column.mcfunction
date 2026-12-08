@@ -1,3 +1,3 @@
-# Com al marcador d'un bloc que trepitja: s'enfonsa la columna (#d: el que queda, en centesimes de bloc)
+# As the marker of a stepped block: the column sinks (#d: what's left, in hundredths of a block)
 scoreboard players operation #d daisukes.weight = #left daisukes.weight
 function daisukes:modifiers/heavy/dig

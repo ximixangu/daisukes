@@ -1,4 +1,4 @@
-# Com a un creaking: el seu amo encara hi es i esta lligat?
+# As a creaking: is its owner still here and bound?
 execute unless score @s daisukes.heart matches 1.. run return run function daisukes:modifiers/heartbound/crumble
 scoreboard players operation #o daisukes.heart = @s daisukes.heart
 scoreboard players set #own daisukes.heart 0

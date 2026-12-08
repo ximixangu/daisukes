@@ -1,4 +1,4 @@
-# Com al lligat: com mes estirada la corda mes tensa, mes lent
+# As the tied player: the tighter the tightest rope, the slower
 scoreboard players operation @s daisukes.roots_v = #b daisukes.roots
 attribute @s minecraft:movement_speed modifier remove daisukes:roots
 execute if score #b daisukes.roots matches 0 run attribute @s minecraft:movement_speed modifier add daisukes:roots -0.15 add_multiplied_total

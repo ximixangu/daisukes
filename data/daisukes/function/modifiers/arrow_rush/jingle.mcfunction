@@ -1,4 +1,4 @@
-# Jingle del codi Konami (amunt agut, avall greu, esquerra i dreta al mig) i acord final
+# Konami code jingle (up high, down low, left and right in between) and a final chord
 execute if score #clock daisukes.rush matches 30 run function daisukes:modifiers/arrow_rush/beep {pitch: 1.498307}
 execute if score #clock daisukes.rush matches 33 run function daisukes:modifiers/arrow_rush/beep {pitch: 1.498307}
 execute if score #clock daisukes.rush matches 36 run function daisukes:modifiers/arrow_rush/beep {pitch: 0.749154}

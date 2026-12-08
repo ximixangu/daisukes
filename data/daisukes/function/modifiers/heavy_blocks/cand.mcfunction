@@ -1,5 +1,5 @@
-# Un dels llocs possibles (a sota, al mig del bloc): hi ha d'haver el bloc que tenia a la ma (dreta o esquerra), sense res
-# a sota i que no sigui dels que pengen
+# One of the possible spots (below, mid-block): it must hold the block they had in hand (main or offhand), with nothing
+# below, and not be a hanging one
 execute if entity @e[type=minecraft:marker,tag=daisukes.heavy_cand,distance=..0.1] run return 0
 execute unless block ~ ~-1 ~ #minecraft:replaceable run return 0
 execute if function daisukes:modifiers/heavy_blocks/exempt run return 0

@@ -1,11 +1,11 @@
-# Com al mob que s'acaba de morir, als seus peus. Identificador del jugador que l'ha mort (el primer cop)
-# i quantes animes l'empaiten ja
+# As a mob that just died, at its feet. Id of the player who killed it (the first time) and how many souls already
+# chase them
 execute as @a[tag=daisukes.soul_prey] unless score @s daisukes.soul_id matches 1.. store result score @s daisukes.soul_id run scoreboard players add #next daisukes.soul 1
 scoreboard players operation #prey daisukes.soul = @a[tag=daisukes.soul_prey,limit=1] daisukes.soul_id
 scoreboard players set #n daisukes.soul 0
 execute as @e[type=minecraft:interaction,tag=daisukes.soul] if score @s daisukes.soul_id = #prey daisukes.soul run scoreboard players add #n daisukes.soul 1
 
-# Quantes en surten (#chance1-3, a activate): tirada entre 0 i la suma de les tres (si sumen 0, una)
+# How many come out (#chance1-3, in activate): a roll between 0 and the sum of the three (if 0, one)
 scoreboard players operation #total daisukes.soul = #chance1 daisukes.soul
 scoreboard players operation #total daisukes.soul += #chance2 daisukes.soul
 scoreboard players operation #total daisukes.soul += #chance3 daisukes.soul
@@ -18,7 +18,7 @@ execute if score #roll daisukes.soul matches 0.. run scoreboard players set #cou
 scoreboard players operation #roll daisukes.soul -= #chance2 daisukes.soul
 execute if score #roll daisukes.soul matches 0.. run scoreboard players set #count daisukes.soul 3
 
-# Les animes, una darrere l'altra (cada una surt 0,2 s despres) i cap a costats diferents (120 graus)
+# The souls, one after another (each 0.2 s after the last) and in different directions (120 degrees)
 scoreboard players set #delay daisukes.soul 0
 execute store result score #yaw daisukes.soul run random value -180..179
 execute positioned ~ ~0.3 ~ summon minecraft:interaction run function daisukes:modifiers/soul_escape/soul/setup

@@ -1,5 +1,5 @@
-# Com a jugador amb massa per creixer un pas (fins a daisukes.km_next): creix nomes si, a la mida nova, el cap i els
-# ulls queden en lloc lliure. Si no, ho torna a provar d'aqui a 4 ticks
+# As a player with mass to grow a step (up to daisukes.km_next): grows only if, at the new size, head and eyes are in free
+# space. Otherwise tries again in 4 ticks
 scoreboard players operation #x daisukes.km = @s daisukes.km_next
 scoreboard players operation #x daisukes.km *= #18 daisukes.km
 scoreboard players operation #x daisukes.km /= #10 daisukes.km

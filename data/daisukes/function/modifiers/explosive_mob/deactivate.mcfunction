@@ -1,1 +1,1 @@
-# Els que ja estan encesos esclaten igualment (la TNT ja va sola)
+# The ones already lit explode anyway (the TNT is on its own)

@@ -1,6 +1,6 @@
-# Mal per caiguda x4 a cada jugador (x4 sobre el que ja tingues), tambe a qui entra mes tard o reapareix.
-# Si ja el te, la comanda falla i no fa res
+# Fall damage x4 for every player (x4 on top of whatever they had), also late joiners and respawns.
+# If they already have it, the command fails and does nothing
 execute as @e[type=minecraft:player] run attribute @s minecraft:fall_damage_multiplier modifier add daisukes:vertigo 3 add_multiplied_total
 
-# A l'aire mes de 1,5 s seguits: ceguesa
+# In the air for more than 1.5 s in a row: blindness
 execute as @e[type=minecraft:player,gamemode=!spectator] run function daisukes:modifiers/vertigo/check

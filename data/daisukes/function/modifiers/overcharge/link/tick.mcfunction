@@ -1,5 +1,5 @@
-# Com a mob de la xarxa, als peus (un tick de cada dos): els seus rajos; cada 2 s, si n'hi ha algun d'actiu, un
-# brunzit; i cada 10 ticks, si li queden rajos per fer, en busca
+# As a network mob, at its feet (every other tick): its beams; every 2 s, if any is active, a hum; and every 10 ticks,
+# if it has beams left to make, it looks for them
 scoreboard players operation #a daisukes.oc = @s daisukes.oc_id
 scoreboard players set #live daisukes.oc 0
 execute if score #links daisukes.oc matches 1.. if score @s daisukes.oc_l1 matches 1.. run function daisukes:modifiers/overcharge/link/slot {s: 1}

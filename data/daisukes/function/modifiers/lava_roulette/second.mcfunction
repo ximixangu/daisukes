@@ -1,4 +1,4 @@
-# Segon bloc, que no sigui el primer (#tries2 intents). Si el troba, va a curse.b i #two queda a 1
+# Second block, different from the first (#tries2 tries). If found, it goes to curse.b and #two becomes 1
 function daisukes:modifiers/lava_roulette/pick
 data modify storage daisukes:lava same set from storage daisukes:lava curse.a
 execute if data storage daisukes:lava new store success score #two daisukes.lava run data modify storage daisukes:lava same set from storage daisukes:lava new

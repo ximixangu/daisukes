@@ -1,4 +1,4 @@
-# Macro {r: radi}. Com a jugador, als seus peus: anell de foc arran de terra i guspires de lava al centre
+# Macro {r: radius}. As a player, at their feet: a ring of fire at ground level and lava sparks in the center
 $execute rotated 0 0 run particle minecraft:flame ^ ^0.1 ^$(r) 0.1 0.05 0.1 0.01 2
 $execute rotated 22.5 0 run particle minecraft:flame ^ ^0.1 ^$(r) 0.1 0.05 0.1 0.01 2
 $execute rotated 45 0 run particle minecraft:flame ^ ^0.1 ^$(r) 0.1 0.05 0.1 0.01 2

@@ -1,7 +1,7 @@
-# Com a mob que toca un jugador gran (daisukes.km_me): si te tanta vida o menys com la que aixafa el jugador
-# (daisukes.km_hp) i no es de ningu (domesticat, amb nom, lligat) ni intocable (invulnerable, o amb Resistencia V com
-# la cort del Rei), se l'emporta: el mob mor com si l'hagues matat ell (deixa el boti i l'experiencia, i compta com a
-# mort per a la massa)
+# As a mob touching a big player (daisukes.km_me): if its health is at most what the player crushes (daisukes.km_hp)
+# and it belongs to nobody (tamed, named, on a lead) and isn't untouchable (invulnerable, or with Resistance V like the
+# King's court), it's taken: the mob dies as if the player killed it (drops loot and xp, and counts as a kill for the
+# mass)
 execute if predicate daisukes:katamari/shielded run return 0
 data modify storage daisukes:katamari mob set from entity @s
 execute if data storage daisukes:katamari mob.Owner run return 0

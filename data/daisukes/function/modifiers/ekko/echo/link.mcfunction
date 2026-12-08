@@ -1,5 +1,5 @@
-# Com al jugador amb eco, cada 2 ticks: el marca (perque no l'escombrin), el fa parpellejar l'ultim segon i hi
-# estira el fil (si es a la mateixa dimensio i a menys de 32 blocs)
+# As a player with an echo, every 2 ticks: marks it (so it isn't swept), makes it blink in the last second and draws
+# the thread (same dimension and within 32 blocks)
 scoreboard players operation #id daisukes.ek = @s daisukes.ek_id
 execute as @e[type=minecraft:mannequin,tag=daisukes.ek] if score @s daisukes.ek_id = #id daisukes.ek run tag @s add daisukes.ek_this
 tag @e[type=minecraft:mannequin,tag=daisukes.ek_this] add daisukes.ek_ok

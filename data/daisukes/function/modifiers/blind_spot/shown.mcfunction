@@ -1,4 +1,4 @@
-# Marcada: brases a terra, flameta i una guspira que puja cada mig segon, per a tothom (tambe de prop)
+# Marked: embers on the ground, a small flame and a rising spark every half second, for everyone (close ones too)
 scoreboard players remove @s daisukes.bspot_fx 1
 particle minecraft:dust{color:[1.0,0.32,0.05],scale:1.3} ~ ~0.05 ~ 0.3 0 0.3 0 2 force @a[distance=..24]
 particle minecraft:small_flame ~ ~0.25 ~ 0.02 0.02 0.02 0.002 1 force @a[distance=..24]

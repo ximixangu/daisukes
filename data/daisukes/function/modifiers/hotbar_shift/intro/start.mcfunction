@@ -1,4 +1,4 @@
-# Cada jugador: so d'il·lusió, espurnes i la seva hotbar flotant davant dels ulls
+# Each player: illusion sound, sparks and their floating hotbar in front of the eyes
 execute store result score @s daisukes.shift_uid run data get entity @s UUID[0]
 advancement revoke @s only daisukes:hotbar_shift/changed
 advancement revoke @s only daisukes:hotbar_shift/rescue

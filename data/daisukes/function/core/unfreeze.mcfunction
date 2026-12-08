@@ -1,4 +1,4 @@
-# El repte ha comencat (o aquest jugador es en creatiu o espectador): es pot tornar a moure (core/lobby, core/freeze)
+# The challenge started (or this player is in creative or spectator): free to move again (core/lobby, core/freeze)
 tag @s remove daisukes.frozen
 attribute @s minecraft:movement_speed modifier remove daisukes:freeze
 attribute @s minecraft:jump_strength modifier remove daisukes:freeze

@@ -4,6 +4,6 @@ tag @a remove daisukes.potato2_holder
 tag @e[tag=daisukes.potato2_holder] remove daisukes.potato2_holder
 bossbar set daisukes:potato players
 
-# Treva de 5 s i torna a sortir
+# A 5 s truce, then it comes again
 scoreboard players set #phase daisukes.potato2 0
 scoreboard players set #time daisukes.potato2 100

@@ -1,6 +1,5 @@
-# Com al tros que toca el jugador sn_me, a la seva cantonada: mossegada des del centre del tros, i el tros fa
-# pampallugues vermelles uns moments. Una sola mossegada per tick: si ja l'ha mossegat un altre tros (sn_me ja no hi
-# es), res
+# As the segment touching player sn_me, at its corner: a bite from the segment's center, and the segment flashes red for
+# a moment. One bite per tick: if another segment already bit them (sn_me is gone), nothing
 execute unless entity @a[tag=daisukes.sn_me] run return 0
 execute positioned ~0.5 ~0.5 ~0.5 as @a[tag=daisukes.sn_me,limit=1] run function daisukes:modifiers/snake/hurt with storage daisukes:snake config
 tag @a remove daisukes.sn_me

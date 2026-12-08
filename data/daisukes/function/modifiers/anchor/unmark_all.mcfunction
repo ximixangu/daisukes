@@ -1,4 +1,4 @@
-# Com a un jugador: tot el que li brilla torna a ser normal (tambe el cofre de l'ender)
+# As a player: everything glowing for them goes back to normal (the ender chest too)
 execute unless items entity @s container.* *[minecraft:custom_data~{daisukes_anchor:{}}] unless items entity @s weapon.offhand *[minecraft:custom_data~{daisukes_anchor:{}}] unless items entity @s armor.* *[minecraft:custom_data~{daisukes_anchor:{}}] unless items entity @s player.cursor *[minecraft:custom_data~{daisukes_anchor:{}}] unless items entity @s player.crafting.* *[minecraft:custom_data~{daisukes_anchor:{}}] unless items entity @s enderchest.* *[minecraft:custom_data~{daisukes_anchor:{}}] run return 0
 execute if items entity @s container.0 *[minecraft:custom_data~{daisukes_anchor:{}}] run item modify entity @s container.0 daisukes:anchor/unmark
 execute if items entity @s container.1 *[minecraft:custom_data~{daisukes_anchor:{}}] run item modify entity @s container.1 daisukes:anchor/unmark

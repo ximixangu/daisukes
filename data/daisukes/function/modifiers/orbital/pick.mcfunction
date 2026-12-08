@@ -1,5 +1,5 @@
-# Tipus a l'atzar entre els que ja poden sortir (el volt, que mata, surt el doble).
-# La primera orba de cada jugador sempre es de fusta, per aprendre
+# Random kind among those that can come up already (volt, which kills, comes up twice as often).
+# Each player's first orb is always wood, to learn
 execute store result score #r daisukes.orb run random value 0..599
 scoreboard players operation #r daisukes.orb %= #kinds daisukes.orb
 execute if entity @s[tag=daisukes.orb_rookie] run scoreboard players set #r daisukes.orb 0

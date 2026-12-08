@@ -1,4 +1,4 @@
-# Còpia falsa de src: un bloc de comandes que no fa res però es veu igual (model, nom, quantitat, colors i durabilitat)
+# Fake copy of src: a command block that does nothing but looks the same (model, name, count, colors and durability)
 function daisukes:modifiers/hotbar_shift/look
 data modify storage daisukes:shift x set value {id:"minecraft:command_block",count:1,components:{"minecraft:max_stack_size":99,"minecraft:tooltip_display":{hide_tooltip:1b},"minecraft:custom_data":{daisukes_shift:{j:1b}}}}
 data modify storage daisukes:shift x.count set from storage daisukes:shift src.count
@@ -6,7 +6,7 @@ data modify storage daisukes:shift x.components."minecraft:item_model" set from 
 data modify storage daisukes:shift x.components."minecraft:item_name" set from storage daisukes:shift look.n
 data modify storage daisukes:shift x.components."minecraft:enchantment_glint_override" set from storage daisukes:shift look.g
 
-# Colors i dibuixos (pocions, cuir tenyit, estendards, caps, focs...): en un bloc de comandes no fan res
+# Colors and patterns (potions, dyed leather, banners, heads, fireworks...): they do nothing on a command block
 data modify storage daisukes:shift x.components."minecraft:potion_contents" set from storage daisukes:shift src.components."minecraft:potion_contents"
 data modify storage daisukes:shift x.components."minecraft:dyed_color" set from storage daisukes:shift src.components."minecraft:dyed_color"
 data modify storage daisukes:shift x.components."minecraft:profile" set from storage daisukes:shift src.components."minecraft:profile"
@@ -20,5 +20,5 @@ data modify storage daisukes:shift x.components."minecraft:charged_projectiles" 
 data modify storage daisukes:shift x.components."minecraft:pot_decorations" set from storage daisukes:shift src.components."minecraft:pot_decorations"
 data modify storage daisukes:shift x.components."minecraft:bundle_contents" set from storage daisukes:shift src.components."minecraft:bundle_contents"
 
-# Barra de durabilitat
+# Durability bar
 execute if data storage daisukes:shift src.components."minecraft:damage" unless data storage daisukes:shift src.components."minecraft:unbreakable" run function daisukes:modifiers/hotbar_shift/fake_bar

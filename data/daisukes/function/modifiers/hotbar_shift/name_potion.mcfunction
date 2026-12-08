@@ -1,5 +1,5 @@
-# item.minecraft.<tipus>.effect.<efecte>: «Potion of Healing», «Splash Potion of Swiftness», «Arrow of Poison»...
-# L'efecte és el nom de la poció sense long_ ni strong_ (si no en té, «empty»)
+# item.minecraft.<type>.effect.<effect>: "Potion of Healing", "Splash Potion of Swiftness", "Arrow of Poison"...
+# The effect is the potion's name without long_ or strong_ (if none, "empty")
 data modify storage daisukes:shift args.k set string storage daisukes:shift src.id 10
 data modify storage daisukes:shift args.e set value "empty"
 data modify storage daisukes:shift args.e set string storage daisukes:shift src.components."minecraft:potion_contents".potion 10

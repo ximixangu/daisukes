@@ -1,5 +1,5 @@
-# Omple la pool amb tots els modificadors registrats, en format [{id: "agua"}, {id: "alyra"}, ...]
-# (amb compounds es poden treure elements pel nom: pool[{id: "agua"}])
+# Fills the pool with every registered modifier, as [{id: "agua"}, {id: "alyra"}, ...]
+# (compounds allow removing by name: pool[{id: "agua"}])
 scoreboard players set #refilled daisukes.math 1
 
 data modify storage daisukes:temp pool set value []

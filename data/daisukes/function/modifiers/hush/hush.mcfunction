@@ -1,4 +1,4 @@
-# Boques noves: pugen del terra (teleport_duration ho fa suau)
+# New mouths: they rise from the ground (teleport_duration makes it smooth)
 execute as @e[type=block_display,tag=daisukes.hush_new] at @s run tp @s ~ ~1 ~
 tag @e[type=block_display,tag=daisukes.hush_new] remove daisukes.hush_new
 

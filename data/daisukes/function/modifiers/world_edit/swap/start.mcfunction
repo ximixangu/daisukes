@@ -1,5 +1,5 @@
-# Com a caixa blava, al seu origen, quan s'acaba el compte: busca la seva vermella (mateixa parella, mateixa
-# dimensio) i s'intercanvien els blocs (swap/go). Si no la troba o el clone no es pot fer, s'esvaeixen sense res
+# As a blue box, at its origin, when the countdown ends: finds its red one (same pair, same dimension) and the blocks
+# swap (swap/go). If not found or the clone can't be done, they fade without anything
 scoreboard players operation #id daisukes.we = @s daisukes.we_id
 data modify storage daisukes:world_edit swap set from storage daisukes:world_edit config.vault
 data modify storage daisukes:world_edit swap.ax set from entity @s data.x

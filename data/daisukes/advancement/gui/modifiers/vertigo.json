@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nWhenever your feet leave the ground (jumping, falling, swimming, riding...) you go blind.",
+        "text": "\nStay off the ground for more than 1.5 seconds (falling, swimming, riding...) and you go blind. Fall damage is 4x.",
         "color": "gray"
       }
     ],

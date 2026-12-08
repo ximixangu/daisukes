@@ -1,5 +1,5 @@
-# Macro: {s}, la ranura. Com quan mors: surt de l'altura dels ulls (-0,3), cap amunt (0,2) i en una direccio a l'atzar
-# (fins a 0,35 per eix), i no es pot recollir fins al cap de 2 s
+# Macro {s}, the slot. As on death: comes out at eye height (-0.3), upward (0.2) and in a random direction (up to 0.35
+# per axis), and can't be picked up for 2 s
 summon minecraft:item ~ ~1.3 ~ {Tags: ["daisukes.slip"], PickupDelay: 40, Motion: [0.0, 0.2, 0.0], Item: {id: "minecraft:stone", count: 1}}
 $item replace entity @n[type=minecraft:item,tag=daisukes.slip] contents from entity @s $(s)
 $item replace entity @s $(s) with minecraft:air

@@ -1,4 +1,4 @@
-# Escala de la pell: #k (x1000 de la seva mida) en #d ticks, amb interpolacio
+# Skin scale: #k (x1000 of its size) in #d ticks, interpolated
 scoreboard players operation #s daisukes.orb = #k daisukes.orb
 scoreboard players operation #s daisukes.orb *= @s daisukes.orb_size
 scoreboard players operation #s daisukes.orb /= #1000 daisukes.orb

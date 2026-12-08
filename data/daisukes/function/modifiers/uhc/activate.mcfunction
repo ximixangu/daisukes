@@ -1,3 +1,3 @@
-# Sense regeneracio natural, com a UHC: amb la barra de menjar plena ja no es cura.
-# Les pomes d'or, les pocions i qualsevol efecte de regeneracio continuen curant
+# No natural regeneration, as in UHC: a full hunger bar no longer heals.
+# Golden apples, potions and any regeneration effect still heal
 function daisukes:util/in_worlds {cmd: "gamerule natural_health_regeneration false"}

@@ -1,8 +1,8 @@
-# Una columna mes enlla, a l'altura dels peus. #steps = columnes que queden fins al desti
+# One more column ahead, at feet height. #steps = columns left to the destination
 scoreboard players remove #steps daisukes.ender_step 1
 execute if score #steps daisukes.ender_step matches 0 run return run function daisukes:modifiers/ender_step/step
 
-# La del mig (corrent) se salta per sobre: ni tanques ni murs (1,5 d'alt), i amb lloc a l'altura del cap
+# The middle one (sprinting) is jumped over: no fences or walls (1.5 high), and room at head height
 execute if block ~ ~ ~ #minecraft:fences run return 0
 execute if block ~ ~ ~ #minecraft:walls run return 0
 execute if block ~ ~ ~ #minecraft:fence_gates[open=false] run return 0

@@ -1,10 +1,10 @@
-# Blocs que hi ha sota la hitbox del jugador (0.6 x 0.6): un per cada cantonada, 0.15 per sota dels peus.
-# Aixi es mira el bloc que l'aguanta de debo encara que no faci un bloc sencer (lloses, escales, sorra
-# d'animes...); abans es mirava 0.9 per sota i, damunt d'aquests blocs, es convertia el de sota i no queia.
-# Les catifes i les capes primes de neu (menys de 0.15) fan que es miri el bloc de sota, com abans.
-# El joc aguanta el jugador mentre la hitbox toqui el bloc per mes de 0.0000001 (fent shift a la vora),
-# per aixo les cantonades es miren a 0.00000001 de la vora: es detecta el bloc que l'aguanta, i
-# un bloc del costat que nomes toca la cara (sense trepitjar-lo) no compta.
+# Blocks under the player's hitbox (0.6 x 0.6): one per corner, 0.15 below the feet.
+# This checks the block that really holds them even when it's not a full block (slabs, stairs, soul sand...); it used
+# to check 0.9 below and, on those blocks, converted the one beneath and the player didn't fall.
+# Carpets and thin snow layers (under 0.15) make it check the block below, as before.
+# The game holds the player while the hitbox overlaps the block by more than 0.0000001 (sneaking at the edge), so the
+# corners are checked 0.00000001 from the edge: the block holding them is found, and a neighboring block that only
+# touches a face (without being stood on) doesn't count
 execute positioned ~0.29999999 ~-0.15 ~0.29999999 unless block ~ ~ ~ #daisukes:ice_run/non_convertible run function daisukes:modifiers/ice_run/freeze
 execute positioned ~-0.29999999 ~-0.15 ~0.29999999 unless block ~ ~ ~ #daisukes:ice_run/non_convertible run function daisukes:modifiers/ice_run/freeze
 execute positioned ~0.29999999 ~-0.15 ~-0.29999999 unless block ~ ~ ~ #daisukes:ice_run/non_convertible run function daisukes:modifiers/ice_run/freeze

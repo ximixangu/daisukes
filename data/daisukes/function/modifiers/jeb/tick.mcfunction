@@ -1,8 +1,8 @@
-# Qui ha mort i ja ha reaparegut torna a adoptar (si no te cap jeb_ a prop)
+# Whoever died and already respawned adopts again (if no jeb_ is nearby)
 execute as @e[type=minecraft:player,scores={daisukes.jeb_deaths=1..}] run function daisukes:modifiers/jeb/respawn
 
-# Cada jugador viu te la seva jeb_ (tambe qui entra mes tard)
+# Every living player has their jeb_ (late joiners too)
 execute as @e[type=minecraft:player,gamemode=!spectator] unless score @s daisukes.jeb matches 0.. at @s run function daisukes:modifiers/jeb/adopt
 
-# Lluny de totes les jeb_ (mes de 8 blocs) durant 1 s: TNT als peus, i cada segon que hi segueixi
+# Away from every jeb_ (more than 8 blocks) for 1 s: TNT at the feet, and every second they stay away
 execute as @e[type=minecraft:player,gamemode=!spectator] at @s run function daisukes:modifiers/jeb/check

@@ -1,4 +1,4 @@
-# Les Hot Potatoes es refreden i desapareixen (inventaris i terra): que no quedin com a crema de magma gratis
+# Hot Potatoes cool down and vanish (inventories and ground): they mustn't stay as free magma cream
 function daisukes:modifiers/cursed_potato/remove_all
 
 scoreboard objectives remove daisukes.potato

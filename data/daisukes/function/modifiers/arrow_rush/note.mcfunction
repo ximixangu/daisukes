@@ -1,4 +1,4 @@
-# Nota del pas: escala pentatonica que puja amb cada pas fet
+# Note of the step: a pentatonic scale rising with each step done
 $execute store result score #i daisukes.rush run data get storage daisukes:rush p.$(id).done
 execute if score #i daisukes.rush matches 0 run playsound minecraft:block.note_block.bit master @s ~ ~ ~ 0.5 0.749154
 execute if score #i daisukes.rush matches 1 run playsound minecraft:block.note_block.bit master @s ~ ~ ~ 0.5 0.840896

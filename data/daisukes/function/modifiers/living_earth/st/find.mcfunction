@@ -1,4 +1,4 @@
-# A la casella del jugador de la caixa: quin bloc hi ha i amb quines propietats (a daisukes:earth s)
+# In the player's vault slot: which block is there and with which properties (in daisukes:earth s)
 execute if block ~ ~ ~ minecraft:stone run return run data modify storage daisukes:earth s set value {Name: "minecraft:stone"}
 execute if block ~ ~ ~ minecraft:deepslate run return run function daisukes:modifiers/living_earth/st/s0 {name: "minecraft:deepslate"}
 execute if block ~ ~ ~ minecraft:dirt run return run data modify storage daisukes:earth s set value {Name: "minecraft:dirt"}

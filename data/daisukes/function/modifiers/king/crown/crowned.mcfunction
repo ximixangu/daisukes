@@ -1,4 +1,4 @@
-# Com a corona que s'acaba de posar sobre el cap de l'hereu (king_dest): visca el Rei!
+# As a crown that just landed on the heir's head (king_dest): long live the King!
 tag @s remove daisukes.king_fly
 tag @s remove daisukes.king_vacant
 tag @s remove daisukes.king_worn
@@ -6,7 +6,7 @@ tag @s add daisukes.king_reign
 scoreboard players set @s daisukes.king 0
 data merge entity @s {text: {text: "♚", color: "#FFC83D", bold: true}}
 
-# Per al titol si un dia desapareix sense morir (crown/vanished)
+# For the title in case it vanishes some day without dying (crown/vanished)
 execute if entity @e[type=minecraft:creeper,tag=daisukes.king_dest] run tag @s add daisukes.king_creeper
 execute if entity @e[type=minecraft:silverfish,tag=daisukes.king_dest] run tag @s add daisukes.king_silverfish
 execute if entity @e[type=minecraft:creaking,tag=daisukes.king_dest] run tag @s add daisukes.king_creaking

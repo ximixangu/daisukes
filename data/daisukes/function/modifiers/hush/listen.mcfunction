@@ -2,14 +2,14 @@ execute if score #deaf daisukes.hush matches 1.. run scoreboard players remove #
 execute if score #sink daisukes.hush matches 1 run kill @e[type=block_display,tag=daisukes.hush_mouth]
 execute if score #sink daisukes.hush matches 1.. run scoreboard players remove #sink daisukes.hush 1
 
-# El silenci buida la barra: 1 per jugador viu i tick
+# The silence empties the bar: 1 per living player and tick
 execute store result score #players daisukes.hush if entity @e[type=player,gamemode=!spectator]
 scoreboard players operation #noise daisukes.hush -= #players daisukes.hush
 execute if score #noise daisukes.hush matches ..-1 run scoreboard players set #noise daisukes.hush 0
 execute store result bossbar daisukes:hush value run scoreboard players get #noise daisukes.hush
 
-# Colors, batec i crit segons el tant per mil de la barra (#max, activate). Si s'ha actualitzat el datapack amb Hush
-# actiu, activate no l'ha calculat: 1000, com abans
+# Colors, heartbeat and scream by the per-mille of the bar (#max, activate). If the datapack was updated with Hush
+# active, activate didn't set it: 1000, as before
 execute unless score #max daisukes.hush matches 1.. run scoreboard players set #1000 daisukes.hush 1000
 execute unless score #max daisukes.hush matches 1.. run scoreboard players set #max daisukes.hush 1000
 scoreboard players operation #pct daisukes.hush = #noise daisukes.hush

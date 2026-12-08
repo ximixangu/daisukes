@@ -1,5 +1,5 @@
-# Com a cada objecte nou a terra (un sol cop). Si porta la marca, la hi treu; si es de l'ancorada d'ara, torna a qui l'ha
-# llencat i, mentre l'encadenat espera, trenca baules
+# As each new item on the ground (only once). If it carries the mark, it's removed; if it's from the current
+# anchoring, it returns to whoever dropped it and, while the chained player waits, breaks links
 tag @s add daisukes.anchor_seen
 execute unless items entity @s contents *[minecraft:custom_data~{daisukes_anchor:{}}] run return 0
 scoreboard players set #nn daisukes.anchor 0

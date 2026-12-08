@@ -1,18 +1,18 @@
-# Com a cada jugador viu (@e) que no es espectador, als peus
+# As each living (@e) non-spectator player, at their feet
 execute unless score @s daisukes.km_s matches 1.. run function daisukes:modifiers/katamari/join
 execute if score @s daisukes.km_dead matches 1.. run function daisukes:modifiers/katamari/died
 execute if score @s daisukes.km_kills matches 1.. run function daisukes:modifiers/katamari/feed/kills
 execute if score @s daisukes.km_ph = #clock daisukes.km run function daisukes:modifiers/katamari/second
 
-# Aixafa el que troba, un tick si i un no (abans de mirar si s'ha encallat: potser aixi ja hi cap). Ajupit va de
-# puntetes: no aixafa res i no se li senten les passes
+# Crushes what it finds, every other tick (before checking if stuck: maybe that makes room). Sneaking walks on tiptoe:
+# crushes nothing and makes no footstep sounds
 execute if score #odd daisukes.km matches 0 if score @s daisukes.km_s matches 101.. unless predicate daisukes:katamari/sneaking run function daisukes:modifiers/katamari/crush/start
 
-# Encallat (els ulls dins d'un bloc que ofega: pedra, terra...; no fulles ni vidre): s'encongeix un pas cada tick fins
-# que hi torna a cabre
+# Stuck (eyes inside a suffocating block: stone, dirt...; not leaves or glass): shrinks one step each tick until it fits
+# again
 execute if score @s daisukes.km_s matches 101.. anchored eyes positioned ^ ^ ^ unless block ~ ~ ~ #daisukes:katamari/no_squeeze run return run function daisukes:modifiers/katamari/squeeze
 
-# Creix un pas cada 2 ticks mentre la massa ho permeti
+# Grows one step every 2 ticks while the mass allows it
 scoreboard players remove @s[scores={daisukes.km_cd=1..}] daisukes.km_cd 1
 execute if score @s daisukes.km_cd matches ..0 if score @s daisukes.km_s < #max daisukes.km if score @s daisukes.km_mass >= @s daisukes.km_need run function daisukes:modifiers/katamari/grow/try
 

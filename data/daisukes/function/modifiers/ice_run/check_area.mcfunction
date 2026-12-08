@@ -1,4 +1,4 @@
-# Els 9 blocs de sota el jugador (3x3 al voltant del bloc on te el centre)
+# The 9 blocks below the player (3x3 around the block of their center)
 execute positioned ~-1 ~-0.15 ~-1 unless block ~ ~ ~ #daisukes:ice_run/non_convertible run function daisukes:modifiers/ice_run/freeze
 execute positioned ~ ~-0.15 ~-1 unless block ~ ~ ~ #daisukes:ice_run/non_convertible run function daisukes:modifiers/ice_run/freeze
 execute positioned ~1 ~-0.15 ~-1 unless block ~ ~ ~ #daisukes:ice_run/non_convertible run function daisukes:modifiers/ice_run/freeze

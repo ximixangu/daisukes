@@ -1,4 +1,5 @@
-# Tot és on el vam deixar? (S disfressat amb T còpia falsa, o S còpia de la mà amb T buida, i res marcat enlloc més)
+# Is everything where we left it? (S disguised with T a fake copy, or S a copy of the hand with T empty, and nothing
+# marked anywhere else)
 $execute unless data storage daisukes:shift p."$(u)" run return 0
 $execute unless items entity @s hotbar.$(s) *[custom_data~{daisukes_shift:{}}] run return 0
 $execute if items entity @s hotbar.$(s) *[custom_data~{daisukes_shift:{d:1b}}] unless items entity @s hotbar.$(t) *[custom_data~{daisukes_shift:{j:1b}}] run return 0

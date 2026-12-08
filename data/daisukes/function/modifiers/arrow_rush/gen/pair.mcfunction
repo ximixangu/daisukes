@@ -1,4 +1,4 @@
-# Doble: la segona fletxa (b, h) tambe a l'atzar
+# Double: the second arrow (b, h) is random too
 data modify storage daisukes:rush first set from storage daisukes:rush arg
 execute store result score #i daisukes.rush run random value 1..4
 function daisukes:modifiers/arrow_rush/gen/dir

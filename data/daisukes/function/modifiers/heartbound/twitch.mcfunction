@@ -1,4 +1,4 @@
-# Com al creaking que acaben de picar (si ja tremolava, res, com al joc): tremola 7 ticks i fa el so del creaking
-# protegit pel cor
+# As a creaking that was just hit (if already shaking, nothing, as in the game): shakes for 7 ticks and plays the
+# heart-protected creaking sound
 scoreboard players set @s daisukes.heart_s 8
 playsound minecraft:entity.creaking.sway hostile @a ~ ~ ~ 1 1

@@ -1,4 +1,4 @@
-# Com a jugador, als seus peus: el modificador comenca
+# As a player, at their feet: the modifier starts
 particle minecraft:portal ~ ~1 ~ 0.4 0.8 0.4 1.5 150
 particle minecraft:reverse_portal ~ ~1 ~ 0.5 1 0.5 0.05 80
 particle minecraft:instant_effect{color: [0.71, 0.3, 1.0]} ~ ~0.2 ~ 1.2 0.1 1.2 0 60

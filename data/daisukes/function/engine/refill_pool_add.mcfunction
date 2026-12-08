@@ -1,4 +1,4 @@
-# Els modificadors desactivats al menu (daisukes:settings disabled, menu/modifiers) no entren a la pool:
-# aixi no surten mai, i la resta (incompatibilitats, no repetir) funciona igual
+# Modifiers disabled in the menu (daisukes:settings disabled, menu/modifiers) don't enter the pool: they never come
+# up, and the rest (incompatibilities, no repeats) works the same
 $execute if data storage daisukes:settings disabled.$(id) run return 0
 $data modify storage daisukes:temp pool append value {id: "$(id)"}

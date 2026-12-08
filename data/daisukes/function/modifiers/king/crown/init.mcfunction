@@ -1,5 +1,5 @@
-# Com a la corona nova, 7 blocs per sobre de l'hereu (#cid: la seva cort). Daurada, sempre de cara a la
-# camera, es veu a traves de les parets (aixi es troba el Rei a les coves) i es mou suau. Baixa volant (crown/fly)
+# As the new crown, 7 blocks above the heir (#cid: its court). Golden, always facing the camera, visible through walls
+# (so the King can be found in caves) and moving smoothly. It flies down (crown/fly)
 data merge entity @s {Tags: ["daisukes.king_crown", "daisukes.king_fly"], text: {text: "♚", color: "#FFC83D", bold: true}, billboard: "center", see_through: true, shadow: true, background: 0, brightness: {sky: 15, block: 15}, view_range: 1.5f, teleport_duration: 2, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], translation: [0f, 0.25f, 0f], scale: [2.2f, 2.2f, 2.2f]}}
 scoreboard players operation @s daisukes.king_id = #cid daisukes.king_id
 scoreboard players set @s daisukes.king 0

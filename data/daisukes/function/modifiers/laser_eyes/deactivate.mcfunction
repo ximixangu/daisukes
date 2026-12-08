@@ -1,5 +1,5 @@
-# Els lasers s'apaguen i no en queda res: ni lasers, ni marques, ni etiquetes, ni puntuacions (tambe les dels mobs).
-# El foc que hagin ences no es toca: crema i s'apaga com qualsevol altre foc
+# The lasers go out and nothing is left: no lasers, marks, tags or scores (mobs' ones too).
+# Fires they started are left alone: they burn and go out like any other fire
 execute as @e[type=minecraft:player,gamemode=!spectator] at @s run playsound minecraft:block.beacon.deactivate master @a ~ ~ ~ 0.6 1.6
 kill @e[tag=daisukes.le,type=!minecraft:player]
 tag @a remove daisukes.le_me

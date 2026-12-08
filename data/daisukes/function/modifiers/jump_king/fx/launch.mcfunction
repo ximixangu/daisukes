@@ -1,4 +1,4 @@
-# Com al jugador que salta, amb #c: so de salt (mes greu com mes carregat) i una bufada de pols als peus
+# As a jumping player, with #c: jump sound (lower the more charged) and a puff of dust at the feet
 scoreboard players operation #p daisukes.jk = #c daisukes.jk
 scoreboard players operation #p daisukes.jk *= #-6 daisukes.jk
 scoreboard players operation #p daisukes.jk /= #10 daisukes.jk

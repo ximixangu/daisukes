@@ -1,5 +1,5 @@
-# Opcions predefinides Chaos (menu/settings/preset): per temps, 3 a l'inici i un mes cada 15 min fins a 6,
-# canvi cada 30 s (15 s a l'End) i morir acaba el repte
+# Chaos preset (menu/settings/preset): over time, 3 at the start and one more every 15 min up to 6, change every 30 s
+# (15 s in the End), a death ends the challenge
 scoreboard players set #mode daisukes.config 2
 scoreboard players set #start_count daisukes.config 3
 scoreboard players set #every_choice daisukes.config 2

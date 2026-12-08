@@ -1,9 +1,9 @@
-# Esclat: qui estigui mirant la mirada queda petrificat
+# Blast: whoever is looking at the gaze is petrified
 tag @s add daisukes.gorgun_now
 execute as @a[gamemode=!spectator,distance=..48] at @s run function daisukes:modifiers/gorguns_gaze/look_check
 tag @s remove daisukes.gorgun_now
 
-# Onda expansiva on hi havia els ulls
+# Shockwave where the eyes were
 data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[0f,-0.55f,0f],scale:[4.4f,4.4f,4.4f]}}
 playsound minecraft:entity.warden.sonic_boom hostile @a[distance=..48] ~ ~ ~ 0.9 1.7
 playsound minecraft:entity.ender_eye.death hostile @a[distance=..48] ~ ~ ~ 1.5 0.6

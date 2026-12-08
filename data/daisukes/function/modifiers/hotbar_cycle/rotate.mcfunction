@@ -1,6 +1,6 @@
-# Com a jugador, als seus peus. Cada objecte de la barra passa a la ranura de la dreta (el de la 9 va a la 1).
-# La ranura temporal es un armor stand invisible als peus del jugador (sempre carregat; abans es creava al
-# punt d'aparicio del mon, i si no estava carregat es perdia l'objecte de la ranura 9)
+# As a player, at their feet. Every hotbar item moves one slot right (slot 9 goes to 1).
+# The temporary slot is an invisible armor stand at the player's feet (always loaded; it used to be created at the
+# world spawn, and if that wasn't loaded the item in slot 9 was lost)
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b, Marker: 1b, NoGravity: 1b, Silent: 1b, Tags: ["daisukes.hotbar_holder"]}
 execute unless entity @n[type=minecraft:armor_stand,tag=daisukes.hotbar_holder,distance=..1] run return fail
 
@@ -17,7 +17,7 @@ item replace entity @s hotbar.1 from entity @s hotbar.0
 
 item replace entity @s hotbar.0 from entity @n[type=minecraft:armor_stand,tag=daisukes.hotbar_holder] weapon.mainhand
 
-# Es buida abans de treure'l, per si de cas (que no en caigui res)
+# Emptied before removing it, just in case (so nothing drops)
 item replace entity @n[type=minecraft:armor_stand,tag=daisukes.hotbar_holder] weapon.mainhand with minecraft:air
 kill @e[type=minecraft:armor_stand,tag=daisukes.hotbar_holder]
 playsound minecraft:item.bundle.drop_contents player @s ~ ~ ~ 0.8 1.4

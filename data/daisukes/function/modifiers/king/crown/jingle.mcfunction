@@ -1,4 +1,4 @@
-# Com a corona amb musica pendent (king_fx: ticks que queden): fanfarra de coronacio o marxa funebre
+# As a crown with pending music (king_fx: ticks left): coronation fanfare or funeral march
 scoreboard players remove @s daisukes.king_fx 1
 execute if entity @s[tag=daisukes.king_fanfare] run function daisukes:modifiers/king/sound/fanfare
 execute if entity @s[tag=daisukes.king_dirge] run function daisukes:modifiers/king/sound/dirge

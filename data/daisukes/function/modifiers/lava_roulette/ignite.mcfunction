@@ -1,4 +1,4 @@
-# Ara crema: tots els blocs triats del voltant s'encenen alhora
+# Burning now: every chosen block around lights at once
 scoreboard players set #phase daisukes.lava 3
 scoreboard players operation #t daisukes.lava = #burn daisukes.lava
 data modify storage daisukes:lava curse.act set value "scorch"

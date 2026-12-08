@@ -1,4 +1,4 @@
-# Com a mob que deixa d'estar vigilat (lluny dels jugadors, o el modificador s'acaba): sense etiquetes ni valors
+# As a mob no longer watched (far from players, or the modifier ends): tags and scores off
 tag @s remove daisukes.em_mob
 tag @s remove daisukes.em_0
 tag @s remove daisukes.em_1

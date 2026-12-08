@@ -1,5 +1,5 @@
-# Macro: {top, eye, c, e}. Com a jugador, als peus: amb la mida nova, la part de dalt del cap (al mig i a les quatre
-# cantonades) i els ulls (al mig i a les cantonades de la seva caixa) han de quedar en lloc lliure
+# Macro {top, eye, c, e}. As a player, at their feet: with the new size, the top of the head (center and four corners)
+# and the eyes (center and the corners of their box) must be in free space
 $execute unless block ~ ~$(top) ~ #daisukes:katamari/room run return 0
 $execute unless block ~$(c) ~$(top) ~$(c) #daisukes:katamari/room run return 0
 $execute unless block ~-$(c) ~$(top) ~$(c) #daisukes:katamari/room run return 0

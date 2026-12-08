@@ -1,3 +1,3 @@
-# Overheat no deixa res quan s'acaba (deactivate ho treu tot: barres i puntuacions), aixi que aqui no hi ha
-# res a netejar. Ha d'existir perque es a la llista de leftovers: si hi falta, Minecraft descarta la llista sencera
+# Overheat leaves nothing when it ends (deactivate removes everything: bars and scores), so there's nothing to clean
+# here. It must exist because it's in the leftovers list: if it's missing, Minecraft drops the whole list
 execute if data storage daisukes:state {active: ["overheat"]} run return 0

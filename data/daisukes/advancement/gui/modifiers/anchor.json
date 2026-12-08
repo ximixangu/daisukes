@@ -9,10 +9,16 @@
       "color": "#6FA8DC",
       "bold": true
     },
-    "description": {
-      "text": "An anchor chains you in the air: drop the glowing item",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "An anchor chains you in the air: drop the glowing item",
+        "color": "white"
+      },
+      {
+        "text": "\nEvery so often an anchor slams down next to a player and chains them in the air: they can't break, build or hit, but they can still get hurt. Drop the item that glows in your hotbar (or inventory) to break a link; a friend's glowing item breaks two. More links as time goes on.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

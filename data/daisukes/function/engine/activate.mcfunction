@@ -1,4 +1,5 @@
+# Macro {active}: activates one modifier of the new roll (engine/activate_active_loop)
 $function daisukes:modifiers/$(active)/activate
 
-# Pestanya d'avancaments "Challenge Mode": el modificador queda marcat com a descobert
+# Challenge Mode advancement tab: the modifier shows up as discovered
 $advancement grant @a only daisukes:gui/modifiers/$(active)

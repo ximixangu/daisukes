@@ -1,4 +1,4 @@
-# Com al mob o jugador que el raig toca, al punt del raig. Si es el mateix d'abans, s'escalfa; si no, comenca de zero
+# As the mob or player the beam hits, at the beam point. If it's the same one as before, it heats; otherwise from zero
 execute unless score @s daisukes.le_id matches 1.. store result score @s daisukes.le_id run scoreboard players add #ids daisukes.le 1
 execute unless score @s daisukes.le_id = #tgt daisukes.le run scoreboard players set #heat daisukes.le 0
 scoreboard players operation #tgt daisukes.le = @s daisukes.le_id

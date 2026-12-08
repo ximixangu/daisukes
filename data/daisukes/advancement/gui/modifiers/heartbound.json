@@ -9,10 +9,16 @@
       "color": "#FC7812",
       "bold": true
     },
-    "description": {
-      "text": "A creaking follows you while nobody watches it: find its buried heart and strike it",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "A creaking follows you while nobody watches it: find its buried heart and strike it",
+        "color": "white"
+      },
+      {
+        "text": "\nA creaking is bound to each of you for the whole modifier: it only moves while nobody is looking at it, it can't die, and it's faster and hits harder than a normal one. If it falls behind, it comes back for you.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

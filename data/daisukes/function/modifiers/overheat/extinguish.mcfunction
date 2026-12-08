@@ -1,5 +1,5 @@
-# Com a jugador que cremava i acaba de tocar aigua, als seus peus: s'apaga amb un "tsss" i una bufada de vapor.
-# Quan es refredi del tot sonara la campaneta (heat_w 2)
+# As a burning player who just touched water, at their feet: goes out with a "tsss" and a puff of steam.
+# When fully cooled the chime will play (heat_w 2)
 scoreboard players set @s daisukes.heat_b 0
 scoreboard players set @s daisukes.heat_w 2
 

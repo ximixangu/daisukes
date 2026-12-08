@@ -1,4 +1,4 @@
-# Com al jugador amb la corda plena, als seus peus: temps lliure. La resta de la campaneta, i en acabar, un tic
+# As a fully wound player, at their feet: free time. The rest of the chime, and a tick when it ends
 scoreboard players remove @s daisukes.cw_h 1
 execute if entity @s[tag=daisukes.cw_ding] if score @s daisukes.cw_h = #f3 daisukes.cw run playsound minecraft:block.note_block.bell player @a ~ ~ ~ 0.8 1.0
 execute if entity @s[tag=daisukes.cw_ding] if score @s daisukes.cw_h = #f6 daisukes.cw run playsound minecraft:block.note_block.bell player @a ~ ~ ~ 0.8 1.189207

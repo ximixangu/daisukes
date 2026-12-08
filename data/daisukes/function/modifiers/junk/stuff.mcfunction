@@ -1,6 +1,6 @@
-# Com a jugador, als seus peus. Brossa a una ranura buida de l'inventari (0-8 barra d'eines, 9-35 la resta):
-# primer se'n proven 6 a l'atzar (que quedi escampada per tot arreu) i, si son plenes, totes les altres per ordre.
-# Amb l'inventari ple no n'hi entra, pero la de terra continua sortint
+# As a player, at their feet. Junk into an empty inventory slot (0-8 hotbar, 9-35 the rest): first 6 random tries (so it
+# spreads everywhere) and, if they're full, all the others in order.
+# With a full inventory none fits, but the ground junk keeps coming
 scoreboard players set @s daisukes.junk 0
 scoreboard players set #junk_try daisukes.math 0
 execute store result storage daisukes:temp junk.slot int 1 run random value 0..35

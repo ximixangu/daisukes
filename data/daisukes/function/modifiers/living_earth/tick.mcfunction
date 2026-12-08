@@ -1,12 +1,12 @@
-# Blocs posats que encara no s'han buscat (l'avenc used no ha saltat: nenufars...): ara, abans que es mogui el cursor.
-# Si en queda algun marcador, el jugador ja no hi es
+# Placed blocks not searched yet (the used advancement didn't fire: lily pads...): now, before the cursor moves.
+# Any marker left means the player is gone
 execute as @a[tag=daisukes.earth_placing] run function daisukes:modifiers/living_earth/finish
 kill @e[type=minecraft:marker,tag=daisukes.earth_pend]
 
-# Cada jugador que pot picar: el bloc que mirava, l'ha trencat? I que mira ara?
+# Each player who can mine: did they break the block they were looking at? And what do they look at now?
 execute as @e[type=minecraft:player,gamemode=!creative,gamemode=!spectator] at @s run function daisukes:modifiers/living_earth/look
 
-# Els forats esperen i tornen negres; els blocs posats tornen a l'amo
+# Holes wait and come back black; placed blocks go back to their owner
 execute as @e[type=minecraft:block_display,tag=daisukes.earth_black,tag=daisukes.earth_wait] at @s run function daisukes:modifiers/living_earth/hole
 execute as @e[type=minecraft:marker,tag=daisukes.earth_placed] at @s run function daisukes:modifiers/living_earth/held
 

@@ -1,4 +1,4 @@
-# Sobrecarrega: descarrega com un llamp, pero sense foc (4 cors)
+# Overload: discharges like lightning, but without fire (4 hearts)
 particle minecraft:flash{color: [0.6, 0.95, 1.0, 1.0]} ~ ~ ~
 particle minecraft:electric_spark ~ ~ ~ 0.4 0.4 0.4 0.8 40
 playsound minecraft:item.trident.thunder master @a ~ ~ ~ 0.8 1.2

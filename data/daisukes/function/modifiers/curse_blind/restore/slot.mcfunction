@@ -1,5 +1,5 @@
-# Macro: {slot}. Com a qui duu l'objecte, al costat de l'ajudant: l'objecte passa a l'ajudant, se li treu
-# l'item_model (torna al de sempre, i el de dins si es un bundle) i torna a la seva ranura
+# Macro {slot}. As the holder, next to the helper: the item moves to the helper, loses its item_model (back to its own,
+# and its contents' if it's a bundle) and returns to its slot
 $item replace entity @n[type=minecraft:item_display,tag=daisukes.cb_tmp] contents from entity @s $(slot)
 data remove entity @n[type=minecraft:item_display,tag=daisukes.cb_tmp] item.components."minecraft:item_model"
 data remove entity @n[type=minecraft:item_display,tag=daisukes.cb_tmp] item.components."minecraft:bundle_contents"[{components: {"minecraft:item_model": "minecraft:structure_void"}}].components."minecraft:item_model"

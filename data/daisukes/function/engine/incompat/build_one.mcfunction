@@ -1,4 +1,4 @@
-# Macro: {a: "modificador"} -> recorre la seva llista incompatible.<a> (si en te)
+# Macro {a: "modifier"}: goes through its incompatible.<a> list (if any)
 data remove storage daisukes:temp pair_queue
 $data modify storage daisukes:temp pair_queue set from storage daisukes:registry incompatible.$(a)
 

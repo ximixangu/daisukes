@@ -1,5 +1,5 @@
-# Com a jugador encallat (un tunel, un portal que l'ha deixat dins la roca, sorra que li ha caigut a sobre...): torna un
-# pas enrere. La massa es queda: quan torni a haver-hi lloc, tornara a creixer
+# As a stuck player (a tunnel, a portal that left them inside rock, sand falling on them...): one step back. The mass
+# stays: when there's room again, it grows again
 scoreboard players operation #n daisukes.km = @s daisukes.km_s
 scoreboard players operation #n daisukes.km *= #100 daisukes.km
 scoreboard players operation #d daisukes.km = #step daisukes.km

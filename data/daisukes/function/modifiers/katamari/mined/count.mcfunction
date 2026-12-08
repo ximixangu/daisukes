@@ -1,4 +1,4 @@
-# Com a jugador, cada segon: suma a #mn els blocs que ha picat des de l'ultim cop (un objectiu per bloc, mined/add)
+# As a player, every second: adds to #mn the blocks mined since last time (one objective per block, mined/add)
 execute if score @s daisukes.km.acacia_button matches 1.. run function daisukes:modifiers/katamari/mined/take {o: "daisukes.km.acacia_button"}
 execute if score @s daisukes.km.acacia_door matches 1.. run function daisukes:modifiers/katamari/mined/take {o: "daisukes.km.acacia_door"}
 execute if score @s daisukes.km.acacia_fence matches 1.. run function daisukes:modifiers/katamari/mined/take {o: "daisukes.km.acacia_fence"}

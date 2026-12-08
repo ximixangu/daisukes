@@ -1,9 +1,9 @@
-# Valors d'aquest tick per a les pells: edat, el que queda i el color del contorn
+# This tick's values for the skins: age, what's left and the outline color
 scoreboard players operation #age daisukes.orb = @s daisukes.orb_age
 scoreboard players operation #left daisukes.orb = @s daisukes.orb_life
 scoreboard players operation #left daisukes.orb -= #age daisukes.orb
-# Blanc mentre es pot fer un perfect (1,2 s), despres el del tipus, vermell intermitent l'ultim segon i mig
-# i blanc quan s'infla per esclatar
+# White while a perfect is possible (1.2 s), then the kind's color, blinking red in the last second and a half, and
+# white when it inflates to explode
 scoreboard players operation #glow daisukes.orb = @s daisukes.orb_color
 execute if score #age daisukes.orb matches ..24 run scoreboard players set #glow daisukes.orb 16777215
 scoreboard players operation #m daisukes.orb = #age daisukes.orb
@@ -13,7 +13,7 @@ execute if score #left daisukes.orb matches ..30 if score #m daisukes.orb matche
 execute if score #flash daisukes.orb matches 1 run scoreboard players set #glow daisukes.orb 16723504
 execute if score #left daisukes.orb matches ..3 run scoreboard players set #glow daisukes.orb 16777215
 
-# Avis: cinc pitets cada cop mes aguts. Sonen des de l'orba, aixi ajuden a trobar-la
+# Warning: five beeps, higher each time. They play from the orb, so they help find it
 execute if score #left daisukes.orb matches 30 at @s run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 0.8 1
 execute if score #left daisukes.orb matches 24 at @s run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 0.8 1.19
 execute if score #left daisukes.orb matches 18 at @s run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 0.8 1.41

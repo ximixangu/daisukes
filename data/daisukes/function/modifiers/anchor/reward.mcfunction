@@ -1,4 +1,4 @@
-# Com a l'alliberat (viu): una pluja de totem, un acord de campanes i 2 cors d'or durant 30 s
+# As the freed player (alive): a totem shower, a chord of bells and 2 golden hearts for 30 s
 particle minecraft:totem_of_undying ~ ~1 ~ 0.5 0.8 0.5 0.35 50 force @a[distance=..48]
 playsound minecraft:block.note_block.bell player @a ~ ~ ~ 1 1
 playsound minecraft:block.note_block.bell player @a ~ ~ ~ 1 1.259921

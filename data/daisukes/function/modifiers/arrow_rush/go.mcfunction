@@ -1,10 +1,10 @@
-# Ronda nova per a tothom alhora. La del tick 70 es l'escalfament (codi Konami, sense mal)
+# New round for everyone at once. The one at tick 70 is the warm-up (Konami code, no damage)
 execute store success score #warm daisukes.rush if score #clock daisukes.rush matches 70
-# La seguent arriba quan tothom ha acabat i passa el descans: 6 s que baixen fins a 4 s, mes fins a 1 s a l'atzar
+# The next one comes once everyone is done and the rest is over: 6 s going down to 4 s, plus up to 1 s at random
 execute store result score #next daisukes.rush run random value 0..20
 scoreboard players operation #next daisukes.rush += #rest daisukes.rush
 execute if score #rest daisukes.rush matches 82.. run scoreboard players remove #rest daisukes.rush 2
-# Nivell (no es veu): 1 al principi i +1 cada 30 s (600 ticks) que fa que esta actiu, fins al 4 (a l'1:30)
+# Level (hidden): 1 at first and +1 every 30 s (600 ticks) it's been active, up to 4 (at 1:30)
 scoreboard players operation #lv daisukes.rush = #clock daisukes.rush
 scoreboard players operation #lv daisukes.rush /= #300 daisukes.rush
 scoreboard players add #lv daisukes.rush 1

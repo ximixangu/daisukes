@@ -1,4 +1,4 @@
-# La ruleta s'atura: acord agradable, espurnes i les figures es fan una mica més grans
+# The roulette stops: a pleasant chord, sparks and the figures grow a bit
 execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.8 1
 execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.6 1.26
 execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.6 1.5

@@ -1,4 +1,4 @@
-# Mort, sortida del servidor o espectador: fora la sequencia, sense mal, i la barra amagada
+# Death, leaving the server or spectator: the sequence goes, no damage, and the bar hides
 scoreboard players reset @s daisukes.rush_d
 scoreboard players reset @s daisukes.rush_l
 execute unless score @s daisukes.rush matches 0 run title @s clear

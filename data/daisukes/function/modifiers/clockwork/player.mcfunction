@@ -1,7 +1,7 @@
-# Com a cada jugador que pot jugar (viu, en supervivencia o aventura)
+# As each player who can play (alive, in survival or adventure)
 execute unless score @s daisukes.cw matches 1.. run function daisukes:modifiers/clockwork/join
 scoreboard players operation #me daisukes.cw = @s daisukes.cw
-# No el veiem des de fa mes d'un tick (ha mort, era en creatiu o espectador, s'havia desconnectat): corda plena
+# Not seen for more than a tick (died, was in creative or spectator, had disconnected): full winding
 scoreboard players operation #gap daisukes.cw = #now daisukes.cw
 scoreboard players operation #gap daisukes.cw -= @s daisukes.cw_l
 scoreboard players operation @s daisukes.cw_l = #now daisukes.cw

@@ -1,5 +1,5 @@
-# Rellotge de 20 ticks: cada jugador fa el seu segon (blocs picats i comprovacio dels atributs) al seu tick
-# (daisukes.km_ph). Aixafar, un tick si i un no
+# 20-tick clock: each player runs their second (mined blocks and the attribute check) on their own tick
+# (daisukes.km_ph). Crushing, every other tick
 scoreboard players add #clock daisukes.km 1
 execute if score #clock daisukes.km matches 20.. run scoreboard players set #clock daisukes.km 0
 scoreboard players operation #odd daisukes.km = #clock daisukes.km

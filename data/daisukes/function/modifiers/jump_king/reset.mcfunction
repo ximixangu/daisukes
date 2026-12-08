@@ -1,4 +1,4 @@
-# Com al jugador: deixa de carregar, de saltar i d'estar estampat
+# As the player: stops charging, jumping and being splatted
 scoreboard players set @s daisukes.jk_c 0
 scoreboard players set @s daisukes.jk_t 0
 scoreboard players set @s daisukes.jk_st 0

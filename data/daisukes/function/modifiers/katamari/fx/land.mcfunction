@@ -1,5 +1,5 @@
-# Recompensa de l'avancament katamari/land (aterra d'una caiguda o d'un salt de 2 blocs o mes): si es gran i no va
-# ajupit, cop sec i pols al voltant dels peus. Es revoca sol; si Katamari no es actiu, no fa res mes
+# Reward of the katamari/land advancement (landing from a fall or jump of 2 blocks or more): if big and not sneaking, a
+# thud and dust around the feet. It revokes itself; if Katamari is not active, nothing else
 advancement revoke @s only daisukes:katamari/land
 execute unless data storage daisukes:state {active: ["katamari"]} run return 0
 execute if score #steps daisukes.km matches ..0 run return 0

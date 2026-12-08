@@ -1,5 +1,5 @@
-# Partida nova des de zero i en marxa de seguida, amb la presentacio (com New game i Start al menu).
-# La configuracio del menu i els modificadors desactivats es queden igual
+# New game from zero, started right away with the intro (like New game and Start in the menu).
+# Settings and disabled modifiers stay as they are
 # /function daisukes:reset
 function daisukes:engine/new_game
 function daisukes:start

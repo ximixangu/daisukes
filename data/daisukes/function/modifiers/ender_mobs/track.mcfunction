@@ -1,8 +1,8 @@
-# Com a mob nou a prop d'un jugador: es vigila, amb una fase (de 0 a 7, per torns) que diu en quin tick de cada 8
-# es mira. Si el tenen a prop dos jugadors surt dos cops en el mateix tick: nomes compta el primer
+# As a new mob near a player: watched, with a phase (0 to 7, in turns) that says which tick in 8 it's checked. With two
+# players nearby it shows up twice in the same tick: only the first counts
 execute if entity @s[tag=daisukes.em_mob] run return 0
 tag @s add daisukes.em_mob
-# HurtTime de partida, el maxim: un mal d'abans d'entrar no compta
+# Starting HurtTime, the max: damage from before doesn't count
 scoreboard players set @s daisukes.em_ht 10
 scoreboard players add #rr daisukes.em 1
 execute if score #rr daisukes.em matches 8.. run scoreboard players set #rr daisukes.em 0

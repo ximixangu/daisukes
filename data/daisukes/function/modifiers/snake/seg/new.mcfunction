@@ -1,5 +1,5 @@
-# Com a tros nou (block_display), a la cantonada de la seva casella: de qui es (#me), en quin ordre (#seq) i l'aspecte.
-# Fins que el seu amo no en surti del tot no fa mal (sn_fresh, seg/arm)
+# As a new segment (block_display), at the corner of its square: whose it is (#me), in which order (#seq) and its look.
+# It doesn't hurt until its owner has fully left it (sn_fresh, seg/arm)
 tag @s add daisukes.sn
 tag @s add daisukes.sn_seg
 tag @s add daisukes.sn_fresh

@@ -1,5 +1,5 @@
-# Com a jugador, als seus peus: salta amunt. 1,5 blocs, com el punt mes alt d'un salt normal: dona temps
-# de posar un bloc a sota (pilars). Si el sostre no ho deixa, nomes 1
+# As a player, at their feet: jumps up. 1.5 blocks, like the top of a normal jump: time to place a block below
+# (pillaring). If the ceiling doesn't allow it, only 1
 scoreboard players operation @s daisukes.ender_step = #jump daisukes.ender_step
 particle minecraft:reverse_portal ~ ~0.5 ~ 0.25 0.3 0.25 0.02 10
 execute positioned ~ ~3.3 ~ if predicate daisukes:ender_step/open at @s run tp @s ~ ~1.5 ~

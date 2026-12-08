@@ -6,5 +6,5 @@ bossbar remove daisukes:potato
 scoreboard objectives remove daisukes.potato2
 scoreboard objectives remove daisukes.potato2_hit
 
-# Per si la patata s'ha quedat en un chunk sense carregar (mon tancat amb el modificador actiu)
+# In case the potato stayed in an unloaded chunk (world closed with the modifier active)
 schedule function daisukes:modifiers/hot_potato/leftovers 30s

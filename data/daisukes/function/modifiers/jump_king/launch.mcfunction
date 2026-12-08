@@ -1,5 +1,5 @@
-# Com al jugador quiet que salta amb #hf endavant i #hl a l'esquerra (segons cap on mira) i #v amunt. Al mon,
-# endavant es (-sin, cos) i l'esquerra (cos, sin), amb l'angle horitzontal
+# As a still player jumping with #hf forward, #hl to the left (by where they look) and #v up. In the world, forward is
+# (-sin, cos) and left (cos, sin), with the horizontal angle
 execute store result score #ang daisukes.jk run data get entity @s Rotation[0] 10
 function daisukes:modifiers/jump_king/math/trig
 scoreboard players operation @s daisukes.jk_vx = #hl daisukes.jk
@@ -19,8 +19,8 @@ scoreboard players operation @s daisukes.jk_ox = @s daisukes.jk_vx
 scoreboard players operation @s daisukes.jk_oz = @s daisukes.jk_vz
 function daisukes:modifiers/jump_king/math/impulse
 
-# El vol: on comenca, el punt mes alt, on era (decimes de bloc en horitzontal, per no passar de l'enter si es molt
-# lluny) i la gravetat (per preveure la velocitat i saber si toca un sostre o una paret)
+# The flight: where it starts, the highest point, where they were (horizontal in tenths of a block, so far jumps don't
+# overflow) and gravity (to predict velocity and detect ceilings and walls)
 execute store result score @s daisukes.jk_g run attribute @s minecraft:gravity get 10000
 execute store result score @s daisukes.jk_y0 run data get entity @s Pos[1] 100
 scoreboard players operation @s daisukes.jk_ym = @s daisukes.jk_y0
@@ -31,9 +31,8 @@ scoreboard players set @s daisukes.jk_t 1
 scoreboard players set @s daisukes.jk_cx 0
 scoreboard players set @s daisukes.jk_cy 0
 scoreboard players set @s daisukes.jk_cz 0
-# El primer tick encara es a terra (com en tot salt): si prem WASD hi camina una mica (jk_acc: velocitat x 0,216 /
-# friccio^3), i en acabar la velocitat horitzontal es queda en el 54,6 % (sobre gel, 89 %; sobre slime, 73 %). Despres,
-# en l'aire, en el 91 %
+# The first tick they're still on the ground (as in any jump): holding WASD moves them a bit (jk_acc: velocity x 0.216 /
+# friction^3), and then horizontal velocity stays at 54.6 % (on ice, 89 %; on slime, 73 %). Then, in the air, 91 %
 scoreboard players set @s daisukes.jk_fr 546
 scoreboard players set #kg daisukes.jk 1000
 execute if block ~ ~-0.5 ~ #minecraft:ice run scoreboard players set @s daisukes.jk_fr 892
@@ -47,8 +46,8 @@ scoreboard players operation @s daisukes.jk_acc *= #kg daisukes.jk
 scoreboard players operation @s daisukes.jk_acc /= #1000 daisukes.jk
 tag @s remove daisukes.jk_air
 tag @s remove daisukes.jk_top
-# La caiguda compta des de dalt de tot: es perdona el que pujara el salt, i nomes fa mal el que baixi per sota d'on
-# ha saltat (com sense Jump King)
+# The fall counts from the very top: what the jump rises is forgiven, and only what goes below the takeoff height
+# hurts (as without Jump King)
 function daisukes:modifiers/jump_king/math/apex
 execute store result storage daisukes:jump_king fall.h double 0.0001 run scoreboard players get #y daisukes.jk
 function daisukes:modifiers/jump_king/fall_set with storage daisukes:jump_king fall

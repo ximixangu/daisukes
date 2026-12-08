@@ -1,4 +1,4 @@
-# Com a jugador, al bloc que ha trepitjat: s'hi pot quedar? (#done = 1 si hi ha terra 3 blocs avall o menys)
+# As a player, at the stepped block: can they stay? (#done = 1 if there's ground 3 blocks down or less)
 scoreboard players set #probe daisukes.ender_step 1
 scoreboard players set #h daisukes.ender_step 0
 execute align y unless predicate daisukes:ender_step/open run scoreboard players set #done daisukes.ender_step 1

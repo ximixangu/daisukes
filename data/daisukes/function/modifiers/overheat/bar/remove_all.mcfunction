@@ -1,4 +1,4 @@
-# Treu totes les barres, de daisukes:heat_#ids a daisukes:heat_1 (deactivate, i activate per si en quedava alguna)
+# Removes every bar, from daisukes:heat_#ids down to daisukes:heat_1 (deactivate, and activate in case one was left)
 execute store result storage daisukes:heat tmp.id int 1 run scoreboard players get #ids daisukes.heat
 function daisukes:modifiers/overheat/bar/remove with storage daisukes:heat tmp
 scoreboard players remove #ids daisukes.heat 1

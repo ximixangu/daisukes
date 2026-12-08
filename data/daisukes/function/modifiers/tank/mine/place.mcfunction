@@ -1,5 +1,5 @@
-# Com a jugador, al centre del bloc on te els peus: hi ha d'haver terra ferma a sota (no aire, aigua ni herba) i cap
-# altra mina en aquest bloc
+# As a player, at the center of the block at their feet: there must be solid ground below (not air, water or grass) and
+# no other mine in this block
 execute if block ~ ~-0.05 ~ #daisukes:tank/loose run return run function daisukes:modifiers/tank/mine/fail
 execute if entity @e[type=minecraft:block_display,tag=daisukes.tk_mine,distance=..0.5] run return run function daisukes:modifiers/tank/mine/fail
 execute summon minecraft:block_display run function daisukes:modifiers/tank/mine/setup

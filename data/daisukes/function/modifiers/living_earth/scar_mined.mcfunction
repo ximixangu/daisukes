@@ -1,4 +1,4 @@
-# Com a un bloc negre que s'acaba de trencar: no dona res i torna a fer forat (amb el mateix bloc guardat)
+# As a black block just broken: drops nothing and becomes a hole again (with the same saved block)
 execute positioned ~-0.5 ~-0.5 ~-0.5 run kill @e[type=minecraft:item,dx=0,dy=0,dz=0,nbt={Age: 0s}]
 tag @s remove daisukes.earth_set
 tag @s add daisukes.earth_wait

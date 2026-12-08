@@ -1,5 +1,5 @@
-# Entrada (primers ticks): fanfarra de trompeta per a tothom, Sol, Do, Mi i l'acord final Do-Mi amb campana
-# (els blocs musicals sobre coure fan de trompeta des de la 26.1)
+# Intro (first ticks): trumpet fanfare for everyone, G, C, E and a final C-E chord with a bell
+# (note blocks on copper play trumpets since 26.1)
 execute if score #clock daisukes.king matches 2 as @a at @s run playsound minecraft:block.note_block.trumpet master @s ~ ~ ~ 0.8 1.059463
 execute if score #clock daisukes.king matches 5 as @a at @s run playsound minecraft:block.note_block.trumpet master @s ~ ~ ~ 0.8 1.414214
 execute if score #clock daisukes.king matches 8 as @a at @s run playsound minecraft:block.note_block.trumpet master @s ~ ~ ~ 0.8 1.781797

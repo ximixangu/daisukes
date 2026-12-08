@@ -1,5 +1,5 @@
-# Recompensa de l'avancament victory/dragon_killed: com al jugador que ha fet el cop final al drac.
-# La victoria no comenca aqui (som enmig del cop): la comenca victory/watch al tick seguent.
+# Reward of the victory/dragon_killed advancement, as the player who dealt the final blow.
+# The victory doesn't start here (we're in the middle of the hit): victory/watch starts it next tick
 advancement revoke @s only daisukes:victory/dragon_killed
 execute unless score #engine_active daisukes.engine matches 1 run return 0
 

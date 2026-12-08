@@ -1,4 +1,4 @@
-# Comença la il·lusió
+# The illusion begins
 kill @e[type=item_display,tag=daisukes.shift_fx]
 scoreboard players set #intro daisukes.shift 0
 bossbar set daisukes:shift color purple

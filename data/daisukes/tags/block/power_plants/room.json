@@ -1,0 +1,17 @@
+{
+  "values": [
+    "#daisukes:power_plants/open",
+    "#minecraft:replaceable",
+    "minecraft:kelp",
+    "minecraft:kelp_plant",
+    "minecraft:sugar_cane",
+    "minecraft:torch",
+    "minecraft:wall_torch",
+    "minecraft:soul_torch",
+    "minecraft:soul_wall_torch",
+    "minecraft:redstone_torch",
+    "minecraft:redstone_wall_torch",
+    "minecraft:copper_torch",
+    "minecraft:copper_wall_torch"
+  ]
+}

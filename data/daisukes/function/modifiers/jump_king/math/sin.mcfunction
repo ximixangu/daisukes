@@ -1,4 +1,4 @@
-# #x graus -> #r = sin x (deumilesimes)
+# #x degrees -> #r = sin x (ten-thousandths)
 scoreboard players operation #x daisukes.jk %= #360 daisukes.jk
 scoreboard players set #neg daisukes.jk 0
 execute if score #x daisukes.jk matches 180.. run scoreboard players set #neg daisukes.jk 1

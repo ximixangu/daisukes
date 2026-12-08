@@ -1,4 +1,4 @@
-# 4 s de silenci: la barra es buida mentre compta
+# 4 s of silence: the bar empties while it counts
 scoreboard players set #phase daisukes.hush 2
 scoreboard players set #time daisukes.hush 80
 scoreboard players reset @a daisukes.hush_still

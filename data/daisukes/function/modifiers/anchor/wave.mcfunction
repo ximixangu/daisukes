@@ -1,4 +1,4 @@
-# Com al punt de l'impacte: l'ona de pols s'eixampla (2,2 blocs i 3 blocs)
+# As the impact point: the dust wave widens (2.2 blocks and 3 blocks)
 execute if score #t daisukes.anchor matches 1 run particle minecraft:poof ~2.20 ~0.15 ~0.00 0 0 0 0.02 1 force @a[distance=..48]
 execute if score #t daisukes.anchor matches 1 run particle minecraft:poof ~1.98 ~0.15 ~0.95 0 0 0 0.02 1 force @a[distance=..48]
 execute if score #t daisukes.anchor matches 1 run particle minecraft:poof ~1.37 ~0.15 ~1.72 0 0 0 0.02 1 force @a[distance=..48]

@@ -1,4 +1,4 @@
-# Fora claus, rellotges, atributs, brillantor, barres, scoreboards i storage
+# Keys, clocks, attributes, glowing, bars, scoreboards and storage go
 execute as @e[type=minecraft:item_display,tag=daisukes.cw] run function daisukes:modifiers/clockwork/remove
 execute as @a[tag=daisukes.cw_has] run function daisukes:modifiers/clockwork/clear
 execute as @a[tag=daisukes.cw_frozen] run function daisukes:modifiers/clockwork/unfreeze

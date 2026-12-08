@@ -1,4 +1,4 @@
-# Prova l'animacio de victoria (titol, petards i musica) sense acabar la partida ni aturar els modificadors.
-# La de veritat surt sola quan mor el drac de l'End (victory/watch)
+# Tests the victory animation (title, fireworks and music) without ending the game or stopping the modifiers.
+# The real one comes by itself when the Ender Dragon dies (victory/watch)
 # /function daisukes:debug/victory
 function daisukes:victory/celebrate

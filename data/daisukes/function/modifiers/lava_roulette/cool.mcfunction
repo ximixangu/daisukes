@@ -1,4 +1,4 @@
-# Fi: la lava es refreda (vapor i un xiulet) i descans fins a la tirada seguent
+# End: the lava cools (steam and a hiss) and rest until the next roll
 scoreboard players set #phase daisukes.lava 0
 scoreboard players operation #t daisukes.lava = #rest daisukes.lava
 bossbar set daisukes:lava visible false

@@ -1,4 +1,4 @@
-# Com a l'ull de l'ancora, mirant els peus de l'encadenat: la guspira baixa 2 baules per tick
+# As the anchor's eye, facing the chained player's feet: the spark goes down 2 links per tick
 execute if score #pulse daisukes.anchor matches 0..0 run particle minecraft:electric_spark ^ ^ ^0.40 0.04 0.04 0.04 0.02 2 force @a[distance=..48]
 execute if score #pulse daisukes.anchor matches 0..1 run particle minecraft:electric_spark ^ ^ ^1.20 0.04 0.04 0.04 0.02 2 force @a[distance=..48]
 execute if score #pulse daisukes.anchor matches 1..2 run particle minecraft:electric_spark ^ ^ ^2.00 0.04 0.04 0.04 0.02 2 force @a[distance=..48]

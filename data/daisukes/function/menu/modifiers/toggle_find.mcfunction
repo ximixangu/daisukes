@@ -1,2 +1,2 @@
-# Quin modificador es (menu/modifiers/toggle). Si l'index no existeix, args.id no hi es i no es fa res
+# Which modifier it is (menu/modifiers/toggle). If the index doesn't exist, args.id stays unset and nothing happens
 $data modify storage daisukes:menu args.id set from storage daisukes:registry modifiers[$(index)]

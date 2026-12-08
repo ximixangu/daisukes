@@ -1,4 +1,4 @@
-# Com al jugador que ja baixa: el perdo de la caiguda passa a ser el que ha pujat de debo
+# As a player going down: the fall forgiveness becomes what they really rose
 tag @s add daisukes.jk_top
 scoreboard players operation #n daisukes.jk = @s daisukes.jk_ym
 scoreboard players operation #n daisukes.jk -= @s daisukes.jk_y0

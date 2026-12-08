@@ -1,4 +1,4 @@
-# Slime: si el piques es parteix en tres de petits que s'han de picar tots. Si n'esclata algun, enganxa (4 s)
+# Slime: hit it and it splits into three small ones that must all be hit. If any explodes, it sticks (4 s)
 summon minecraft:interaction ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_body", "daisukes.orb_new", "daisukes.orb_slime"], width: 0.9f, height: 0.8f, response: true}
 summon minecraft:item_display ~ ~ ~ {Tags: ["daisukes.orb", "daisukes.orb_body", "daisukes.orb_skin", "daisukes.orb_new"], item: {id: "minecraft:slime_block"}, item_display: "none", Glowing: true, brightness: {sky: 15, block: 15}, teleport_duration: 1, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [-0.32505f, 0f, 0.32505f, 0.88807f], translation: [0f, 0f, 0f], scale: [0f, 0f, 0f]}}
 scoreboard players set @e[type=minecraft:interaction,tag=daisukes.orb_new] daisukes.orb_life 200

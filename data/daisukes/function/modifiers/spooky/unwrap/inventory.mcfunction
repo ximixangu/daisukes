@@ -1,4 +1,4 @@
-# Com a jugador, amb l'ajudant (sp_tmp) al costat: les carbasses de l'inventari i de la segona ma
+# As a player, with the helper (sp_tmp) beside them: the pumpkins in the inventory and the offhand
 execute unless items entity @s container.* minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] unless items entity @s weapon.offhand minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] run return 0
 execute if items entity @s container.0 minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] run function daisukes:modifiers/spooky/unwrap/slot {slot: "container.0"}
 execute if items entity @s container.1 minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] run function daisukes:modifiers/spooky/unwrap/slot {slot: "container.1"}

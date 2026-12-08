@@ -1,4 +1,4 @@
-# Barres de dalt (daisukes:heat_1 ... _#ids) i marcadors. No queda res als jugadors: ni efectes ni foc de debo
+# Top bars (daisukes:heat_1 ... _#ids) and markers. Nothing stays on players: no effects and no real fire
 execute if score #ids daisukes.heat matches 1.. run function daisukes:modifiers/overheat/bar/remove_all
 scoreboard objectives remove daisukes.heat
 scoreboard objectives remove daisukes.heat_b

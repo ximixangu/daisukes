@@ -1,4 +1,4 @@
-# Un tick mes de caiguda, si el moviment d'ara (#u) encara comenca abans de #lim
+# One more tick of falling, if the current move (#u) still starts before #lim
 scoreboard players operation #t daisukes.slimey = #s daisukes.slimey
 scoreboard players operation #t daisukes.slimey += #u daisukes.slimey
 execute if score #t daisukes.slimey > #lim daisukes.slimey run return 0

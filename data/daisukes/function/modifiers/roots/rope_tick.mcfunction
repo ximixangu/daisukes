@@ -1,4 +1,4 @@
-# Com a una corda: mira cap als peus del seu lligat i es fa llarga com la distancia (nivells de 0,125 blocs)
+# As a rope: faces the feet of its tied player and gets as long as the distance (0.125-block steps)
 execute facing entity @a[tag=daisukes.roots_me,limit=1] feet run tp @s ~ ~ ~ ~ ~
 scoreboard players set #k daisukes.roots 17
 execute if entity @a[tag=daisukes.roots_me,limit=1,distance=..2.250] run scoreboard players set #k daisukes.roots 16

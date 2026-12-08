@@ -1,9 +1,9 @@
-# Com al mob que salta, als peus. Com util/teleport (la fruita de chorus), pero per a mobs: fins a 10 columnes a
-# l'atzar entre #near i #far blocs, on nomes baixa per lloc buit (no travessa roca: de dins d'una cova no surt a
-# fora) i on el mob hi cap (alts i amples: #daisukes:ender_mobs/tall i wide). Els de l'aigua (#minecraft:aquatic)
-# busquen aigua; els altres, terra ferm i, si son a l'aigua i no en troben, aigua. Deixa #done a 1 si ha saltat
+# As the jumping mob, at its feet. Like util/teleport (the chorus fruit), but for mobs: up to 10 random columns between
+# #near and #far blocks away, going down through empty space only (never through rock: from inside a cave it won't
+# get out) and where the mob fits (tall and wide: #daisukes:ender_mobs/tall and wide). Water mobs (#minecraft:aquatic)
+# look for water; the rest for solid ground and, if they're in water and find none, water. Sets #done to 1 if it jumped
 scoreboard players set #done daisukes.em 0
-# Cada columna es mira des d'1 bloc per sobre dels peus; si es a l'aigua, des de 2 (aixi pot sortir a la riba)
+# Each column is checked from 1 block above the feet; in water, from 2 (so it can get out onto the shore)
 scoreboard players set #up daisukes.em 1
 execute if predicate daisukes:ender_mobs/in_water run scoreboard players set #up daisukes.em 2
 execute store result storage daisukes:ender_mobs at.up int 1 run scoreboard players get #up daisukes.em

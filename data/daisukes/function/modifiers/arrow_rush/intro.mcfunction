@@ -1,4 +1,4 @@
-# Entrada: ARROW RUSH, el codi Konami de colors a sota i vuit fletxes que surten disparades
+# Intro: ARROW RUSH, the Konami code in colors below and eight arrows flying off
 playsound minecraft:entity.arrow.shoot player @a[distance=..16] ~ ~ ~ 1 0.8
 playsound minecraft:entity.arrow.shoot player @a[distance=..16] ~ ~ ~ 1 1.3
 particle minecraft:crit ~ ~1 ~ 1 0 0 2 0

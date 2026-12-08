@@ -9,10 +9,16 @@
       "color": "light_purple",
       "bold": true
     },
-    "description": {
-      "text": "Your hand secretly holds the item a few slots away",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "Your hand secretly holds the item a few slots away",
+        "color": "white"
+      },
+      {
+        "text": "\nYour hotbar is shifted: the item you select is only for show, and what you really hold and use is the one a few slots to the side. The number and the direction come up at the top when it starts.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

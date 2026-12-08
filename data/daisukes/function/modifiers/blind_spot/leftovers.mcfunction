@@ -1,4 +1,4 @@
-# Cada segon (core/leftovers), nomes si Blind Spot no esta actiu: el que era en chunks que no estaven carregats
+# Every second (core/leftovers), only while Blind Spot is not active: whatever was in chunks that weren't loaded
 execute if data storage daisukes:state {active: ["blind_spot"]} run return 0
 kill @e[type=minecraft:marker,tag=daisukes.bspot]
 kill @e[type=minecraft:marker,tag=daisukes.bspot_probe]

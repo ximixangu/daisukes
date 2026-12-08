@@ -1,4 +1,4 @@
-# Primer cop que el veiem: un numero (i el que hagi caminat abans, per exemple en creatiu, no compta)
+# First time we see them: a number (and what they walked before, in creative for example, doesn't count)
 scoreboard players add #ids daisukes.roots 1
 scoreboard players operation @s daisukes.roots = #ids daisukes.roots
 scoreboard players set @s daisukes.roots_p 0

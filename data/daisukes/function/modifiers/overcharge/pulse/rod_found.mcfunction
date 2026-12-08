@@ -1,5 +1,5 @@
-# Com al pols, al bloc del parallamps: un arc des d'on ha tocat a terra fins a la punta, i s'hi queda (la descarga
-# hi anira a parar, sense mal)
+# As the pulse, at the lightning rod block: an arc from where it touched the ground to the tip, and it stays there (the
+# discharge goes there, harmless)
 scoreboard players set #rod daisukes.oc 1
 tag @s add daisukes.oc_grounded
 execute align xyz positioned ~0.5 ~1 ~0.5 run tp @e[type=minecraft:marker,tag=daisukes.oc_pointer,limit=1] ~ ~ ~

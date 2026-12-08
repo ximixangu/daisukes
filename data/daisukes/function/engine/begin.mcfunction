@@ -1,12 +1,15 @@
-# Posa en marxa el repte amb la presentacio (start la primera vegada: Start al menu o /function daisukes:start).
-# Quan hi hagi algu connectat surt el titol Challenge Mode (engine/intro), compte enrere de 5 s i primer modificador.
-# El primer canvi arriba quan el titol ja ha marxat (105 ticks) i s'ha acabat el compte enrere (100 ticks)
+# Starts the challenge with the intro (first start of a game: Start in the menu, /function daisukes:start or reset).
+# Once someone is online the Challenge Mode title comes up (engine/intro), then a 5 s countdown and the first modifier.
+# The first change comes when the title is gone (105 ticks) and the countdown is over (100 ticks)
 function daisukes:engine/progress/recalc
 
-# Les fites aconseguides abans de comencar no compten (vara de blaze, tracte amb un piglin i fortalesa)
+# Goals reached before the start don't count (blaze rod, piglin trade and stronghold)
 advancement revoke @a only daisukes:progress/blaze_rod
 advancement revoke @a only daisukes:progress/piglin_trade
 advancement revoke @a only daisukes:progress/stronghold
+
+# Every game starts in the morning
+function daisukes:util/in_worlds {cmd: "time set day"}
 
 scoreboard players set #engine_active daisukes.engine 1
 scoreboard players set #intro daisukes.engine 1

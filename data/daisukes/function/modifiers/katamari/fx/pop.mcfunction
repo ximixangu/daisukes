@@ -1,4 +1,4 @@
-# Com a jugador que acaba de creixer un pas: s'infla (peix globus, mes greu com mes gran) amb una mica de pols
+# As a player who just grew a step: puffs up (pufferfish, lower the bigger) with a bit of dust
 execute store result storage daisukes:katamari fx.pitch double 0.01 run scoreboard players get @s daisukes.km_pop
 scoreboard players operation #r daisukes.km = @s daisukes.km_s
 scoreboard players operation #r daisukes.km *= #3 daisukes.km

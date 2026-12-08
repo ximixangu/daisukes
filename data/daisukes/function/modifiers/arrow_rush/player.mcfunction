@@ -1,4 +1,4 @@
-# Tecles: #p = 2 si ha premut nomes la que toca, 1 si n'ha premut una altra; #h = 1 si te premuda la que toca
+# Keys: #p = 2 if only the right one was pressed, 1 if another one was; #h = 1 if the right one is held
 scoreboard players set #p daisukes.rush 0
 scoreboard players set #h daisukes.rush 0
 function daisukes:modifiers/arrow_rush/key {key: "forward", n: 1}

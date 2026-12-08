@@ -1,5 +1,5 @@
-# Com a jugador que acaba de premer Shift, als seus peus: planta una mina al centre del bloc (mine/place), si es a
-# terra, no va muntat (Shift el fa baixar) i no te ja #max_mines (les que estan a punt d'esclatar no compten)
+# As a player who just pressed Shift, at their feet: plants a mine at the block center (mine/place), if they're on the
+# ground, not riding (Shift dismounts) and don't have #max_mines already (those about to explode don't count)
 execute if predicate daisukes:tank/riding run return 0
 execute unless predicate daisukes:on_ground run return 0
 scoreboard players operation #me daisukes.tk = @s daisukes.tk_id

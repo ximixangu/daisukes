@@ -1,5 +1,5 @@
-# Com al jugador: empenta #L a l'esquerra, #U amunt i #F endavant (deumilesimes, eixos locals). Cada eix fa servir
-# dos encanteris: un de gruixut (nivell 128: 0; cada nivell, 0,1) i un de fi (cada nivell, 0,001)
+# As the player: push #L left, #U up and #F forward (ten-thousandths, local axes). Each axis uses two enchantments: a
+# coarse one (level 128: 0; each level, 0.1) and a fine one (each level, 0.001)
 scoreboard players operation #n daisukes.jk = #L daisukes.jk
 function daisukes:modifiers/jump_king/math/level
 scoreboard players operation #lc daisukes.jk = #q daisukes.jk

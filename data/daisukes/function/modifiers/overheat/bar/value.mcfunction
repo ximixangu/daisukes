@@ -1,2 +1,2 @@
-# Macro {id}. Com a jugador: la barra marca la seva escalfor
+# Macro {id}. As a player: the bar shows their heat
 $execute store result bossbar daisukes:heat_$(id) value run scoreboard players get @s daisukes.heat

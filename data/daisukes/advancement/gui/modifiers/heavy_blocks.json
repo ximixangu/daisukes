@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nBlocks you place have gravity. Ladders, torches and other blocks that hang from walls or ceilings stay put.",
+        "text": "\nBlocks you place fall like sand if there is nothing under them. Ladders, torches and other blocks that hang from walls or ceilings stay put.",
         "color": "gray"
       }
     ],

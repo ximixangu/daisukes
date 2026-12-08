@@ -1,4 +1,4 @@
-# Com a qui l'ha llencat: deixa de brillar (tambe la resta de la pila) i, si encara queden baules, li'n brilla un altre
+# As whoever dropped it: it stops glowing (the rest of the stack too) and, if links are left, another one glows
 function daisukes:modifiers/anchor/unmark_all
 tag @s remove daisukes.anchor_m
 tag @s add daisukes.anchor_once

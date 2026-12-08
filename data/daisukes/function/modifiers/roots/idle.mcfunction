@@ -1,5 +1,5 @@
-# Esperant la propera tanda. Quan toca, les arrels surten a tothom qui sigui a terra i sense muntura (qui ja es mou
-# les esquiva). Si algu salta o va muntat, l'esperen fins a 2 s, i despres surten als que puguin
+# Waiting for the next round. When due, roots come out for everyone on the ground and not riding (those already moving
+# dodge them). If someone is jumping or riding, it waits up to 2 s for them, then comes out for whoever it can
 scoreboard players remove #wait daisukes.roots 1
 execute if score #wait daisukes.roots matches 1.. run return 0
 execute store result score #all daisukes.roots if entity @e[type=minecraft:player,gamemode=!creative,gamemode=!spectator]

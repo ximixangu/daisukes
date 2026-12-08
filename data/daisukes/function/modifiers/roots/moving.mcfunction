@@ -1,5 +1,6 @@
-# Com al jugador, cada tick: com es mou ara mateix. Els cm que ha caminat o corregut aquest tick (tambe dins l'aigua;
-# ajupit no compta), mes la meitat del que portava. Caminant en surt uns 43, corrent uns 56; quiet o ajupit, 0 en pocs ticks
+# As the player, every tick: how they move right now. The cm walked or sprinted this tick (in water too; sneaking
+# doesn't count), plus half of what they had. Walking gives about 43, sprinting about 56; still or sneaking, 0 in a few
+# ticks
 scoreboard players operation @s daisukes.roots_q /= #2 daisukes.roots
 scoreboard players operation @s daisukes.roots_q += @s daisukes.roots_mw
 scoreboard players operation @s daisukes.roots_q += @s daisukes.roots_ms

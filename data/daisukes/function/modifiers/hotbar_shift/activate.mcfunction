@@ -4,19 +4,19 @@ scoreboard objectives add daisukes.shift_rot dummy
 scoreboard objectives add daisukes.shift_dirty dummy
 scoreboard objectives add daisukes.shift_dead deathCount
 
-# ==================== CONFIGURACIÓ ====================
-# Número mínim i màxim que pot sortir (d'1 a 8: la hotbar té 9 caselles)
+# ====================== SETTINGS ======================
+# Min and max number that can come up (1 to 8: the hotbar has 9 slots)
 scoreboard players set #min daisukes.shift 1
 scoreboard players set #max daisukes.shift 8
-# Cap on va la mà (on és el de veritat): 1 = dreta (a dalt surt ←), 2 = esquerra (→), 0 = a l'atzar
+# Where the hand goes (where the real one is): 1 = right (← shows on top), 2 = left (→), 0 = random
 scoreboard players set #dir daisukes.shift 1
-# Durada de la ruleta de l'entrada, en ticks (20 = 1 segon)
+# Length of the intro roulette, in ticks (20 = 1 second)
 scoreboard players set #roll daisukes.shift 50
-# Hotbar flotant a l'entrada: 1 = sí, 0 = no
+# Floating hotbar in the intro: 1 = yes, 0 = no
 scoreboard players set #fx daisukes.shift 1
 # ======================================================
 
-# Si algun valor està fora de rang, es corregeix sol
+# Out-of-range values are corrected
 execute unless score #min daisukes.shift matches 1..8 run scoreboard players set #min daisukes.shift 1
 execute unless score #max daisukes.shift matches 1..8 run scoreboard players set #max daisukes.shift 8
 execute if score #max daisukes.shift < #min daisukes.shift run scoreboard players operation #max daisukes.shift = #min daisukes.shift
@@ -32,7 +32,7 @@ scoreboard players set #900 daisukes.shift 900
 scoreboard players set #1000 daisukes.shift 1000
 scoreboard players set #1801 daisukes.shift 1801
 
-# Tirada: #num és el número que es veu (entre #min i #max) i #d la direcció (1 dreta, 2 esquerra)
+# Roll: #num is the number shown (between #min and #max) and #d the direction (1 right, 2 left)
 execute store result score #num daisukes.shift run random value 0..999
 scoreboard players operation #span daisukes.shift = #max daisukes.shift
 scoreboard players operation #span daisukes.shift -= #min daisukes.shift
@@ -41,12 +41,12 @@ scoreboard players operation #num daisukes.shift %= #span daisukes.shift
 scoreboard players operation #num daisukes.shift += #min daisukes.shift
 scoreboard players operation #d daisukes.shift = #dir daisukes.shift
 execute unless score #d daisukes.shift matches 1..2 store result score #d daisukes.shift run random value 1..2
-# #n: quantes caselles a la dreta hi ha el que es fa servir de veritat (N a l'esquerra = 9-N a la dreta)
+# #n: how many slots to the right the really used one is (N to the left = 9-N to the right)
 scoreboard players operation #n daisukes.shift = #num daisukes.shift
 execute if score #d daisukes.shift matches 2 run scoreboard players set #n daisukes.shift 9
 execute if score #d daisukes.shift matches 2 run scoreboard players operation #n daisukes.shift -= #num daisukes.shift
 
-# Bossbar de dalt (el número surt a la ruleta)
+# Top boss bar (the number shows in the roulette)
 bossbar remove daisukes:shift
 bossbar add daisukes:shift ""
 bossbar set daisukes:shift color purple
@@ -55,7 +55,7 @@ bossbar set daisukes:shift players @a
 execute if score #d daisukes.shift matches 1 run bossbar set daisukes:shift name ["",{"text":"⇄ Sleight of Hand ⇄","color":"light_purple","bold":true},{"text":"   Select ","color":"gray"},{"text":"? ←","color":"white","bold":true},{"text":"","color":"gray"}]
 execute if score #d daisukes.shift matches 2 run bossbar set daisukes:shift name ["",{"text":"⇄ Sleight of Hand ⇄","color":"light_purple","bold":true},{"text":"   Select ","color":"gray"},{"text":"? →","color":"white","bold":true},{"text":"","color":"gray"}]
 
-# Entrada: ruleta i hotbar flotant davant de cada jugador
+# Intro: roulette and floating hotbar in front of each player
 kill @e[type=item_display,tag=daisukes.shift_fx]
 scoreboard players set #on daisukes.shift 1
 scoreboard players set #intro daisukes.shift 1

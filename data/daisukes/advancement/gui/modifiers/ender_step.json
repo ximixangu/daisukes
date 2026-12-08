@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nYou can't walk: every step teleports you 2 blocks away (3 sprinting), skipping the one in front. Jump to blink up. You can climb 1 block (2 jumping) and drop 3 at most. Sneak to never drop.",
+        "text": "\nWhenever you step into the next block, you blink over it to the one after (two further when sprinting). Jumping blinks you straight up. You climb 1-block steps on your own, and you can't walk off drops of more than 3, or any drop while sneaking.",
         "color": "gray"
       }
     ],

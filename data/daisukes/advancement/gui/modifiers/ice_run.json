@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nEvery block you stand on turns into slippery packed ice and shatters 2 s later. Chests, beds, ores and portals are spared.",
+        "text": "\nEvery block you stand on turns into slippery packed ice and shatters 2.5 s later. Chests, beds, ores and portals are spared.",
         "color": "gray"
       }
     ],

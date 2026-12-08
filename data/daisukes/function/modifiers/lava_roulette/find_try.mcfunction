@@ -1,4 +1,4 @@
-# Un intent: una columna a l'atzar, fins a 5 blocs en cada direccio
+# One try: a random column, up to 5 blocks in each direction
 execute store result storage daisukes:lava at.dx int 1 run random value -5..5
 execute store result storage daisukes:lava at.dz int 1 run random value -5..5
 execute store result score #ok daisukes.lava run function daisukes:modifiers/lava_roulette/find_at with storage daisukes:lava at

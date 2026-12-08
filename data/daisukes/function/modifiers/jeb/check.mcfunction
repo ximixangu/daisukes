@@ -1,5 +1,4 @@
-# Com a jugador, als seus peus. Prop d'alguna jeb_: compte a zero (abans el compte era compartit entre
-# tots els jugadors i no es reiniciava mai)
+# As a player, at their feet. Near any jeb_: counter to zero (it used to be shared by all players and never reset)
 execute if entity @e[type=minecraft:sheep,tag=daisukes.jeb_sheep,distance=..9] run return run scoreboard players set @s daisukes.jeb 0
 
 scoreboard players add @s daisukes.jeb 1

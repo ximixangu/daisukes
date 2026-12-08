@@ -1,5 +1,5 @@
-# Com a una entitat que pot dur objectes (marc, estaca, allay, maniqui, mob...), on es: el que sembli un structure void
-# sense ser-ho torna a ser normal. Un item_display ajudant (cb_tmp) fa la feina i despres desapareix
+# As an entity that can hold items (frame, armor stand, allay, mannequin, mob...), where it is: whatever looks like a
+# structure void without being one goes back to normal. A helper item_display (cb_tmp) does the work, then goes away
 execute unless items entity @s contents *[minecraft:item_model="minecraft:structure_void"] unless items entity @s weapon.* *[minecraft:item_model="minecraft:structure_void"] unless items entity @s armor.* *[minecraft:item_model="minecraft:structure_void"] unless items entity @s armor.body *[minecraft:item_model="minecraft:structure_void"] unless items entity @s saddle *[minecraft:item_model="minecraft:structure_void"] run return 0
 execute summon minecraft:item_display run tag @s add daisukes.cb_tmp
 execute if items entity @s contents *[minecraft:item_model="minecraft:structure_void"] unless items entity @s contents minecraft:structure_void run function daisukes:modifiers/curse_blind/restore/slot {slot: "contents"}

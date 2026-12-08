@@ -1,7 +1,7 @@
-# Com a cada jugador que pot jugar
+# As each player who can play
 execute unless score @s daisukes.heart matches 1.. run function daisukes:modifiers/heartbound/join
 scoreboard players operation #me daisukes.heart = @s daisukes.heart
-# No el veiem des de fa mes d'un tick (ha mort, era en creatiu o espectador, s'havia desconnectat): el seu creaking torna en 5 s
+# Not seen for more than a tick (died, was in creative or spectator, had disconnected): their creaking comes back in 5 s
 scoreboard players operation #gap daisukes.heart = #now daisukes.heart
 scoreboard players operation #gap daisukes.heart -= @s daisukes.heart_l
 scoreboard players operation @s daisukes.heart_l = #now daisukes.heart

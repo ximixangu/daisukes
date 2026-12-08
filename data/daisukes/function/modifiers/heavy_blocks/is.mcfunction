@@ -1,3 +1,3 @@
-# El bloc d'aqui es del tipus de l'objecte (si l'objecte no es un bloc, la macro falla)
+# This block is of the item's type (if the item isn't a block, the macro fails)
 $execute if block ~ ~ ~ $(block) run return 1
 return 0

@@ -1,7 +1,7 @@
-# Si el bloc d'aqui es del tipus de l'objecte de la ma (si l'objecte no es un bloc, la macro falla), es converteix
-# en un bloc que cau, com la sorra: mateix tipus, la mateixa orientacio i el que porti a dins
+# If this block is of the held item's type (if the item isn't a block, the macro fails), it becomes a falling block,
+# like sand: same type, same orientation and whatever it holds
 $execute unless block ~ ~ ~ $(block) run return fail
-# L'estat sencer (tipus i orientacio) va dins el summon: el client nomes rep l'estat que te en apareixer
+# The whole state (type and orientation) goes in the summon: the client only gets the state it spawns with
 data remove storage daisukes:heavy state
 $data modify storage daisukes:heavy state.Name set value "$(block)"
 $function daisukes:modifiers/heavy_blocks/prop {block: "$(block)", p: "facing", v: "north"}
@@ -54,12 +54,12 @@ $function daisukes:modifiers/heavy_blocks/prop {block: "$(block)", p: "honey_lev
 $function daisukes:modifiers/heavy_blocks/prop {block: "$(block)", p: "honey_level", v: "5"}
 function daisukes:modifiers/heavy_blocks/summon with storage daisukes:heavy
 data remove storage daisukes:heavy state
-# Nomes es treu el bloc si de debo hi ha el bloc que cau (si no, el jugador el perdria)
+# Only remove the block if the falling block really exists (otherwise the player would lose it)
 execute unless entity @e[type=minecraft:falling_block,tag=daisukes.heavy_new] run return fail
-# El que porta a dins (rusc amb abelles, caps de jugador...): nomes ho fa servir el servidor quan aterra
+# Its contents (a beehive with bees, player heads...): only used by the server when it lands
 data modify entity @e[type=minecraft:falling_block,tag=daisukes.heavy_new,limit=1] TileEntityData set from block ~ ~ ~
 tag @e[type=minecraft:falling_block,tag=daisukes.heavy_new] remove daisukes.heavy_new
-# Com la sorra: si el bloc tenia aigua a dins, l'aigua es queda; si no, hi queda aire
+# Like sand: if the block had water inside the water stays; otherwise air
 execute if predicate {condition: "minecraft:location_check", predicate: {block: {state: {waterlogged: "true"}}}} run return run setblock ~ ~ ~ minecraft:water
 setblock ~ ~ ~ minecraft:air
 return 1

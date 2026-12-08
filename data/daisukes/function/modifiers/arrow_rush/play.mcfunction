@@ -1,4 +1,4 @@
-# CLICK: la caixa invisible et segueix i qualsevol clic hi va
+# CLICK: the invisible box follows you and any click hits it
 execute if score @s daisukes.rush_a matches 7 run function daisukes:modifiers/arrow_rush/follow
 execute if score @s daisukes.rush_a matches 7 if entity @s[tag=daisukes.rush_clicked] if score #p daisukes.rush matches 0 run scoreboard players set #p daisukes.rush 2
 execute if score #p daisukes.rush matches 2 run function daisukes:modifiers/arrow_rush/hit with storage daisukes:rush tmp

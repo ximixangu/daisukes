@@ -1,4 +1,4 @@
-# Si hi havia algu encadenat, baixa suau; res no queda brillant i fora l'ancora
+# If someone was chained, they float down gently; nothing stays glowing and the anchor goes
 execute at @e[type=minecraft:marker,tag=daisukes.anchor_root,limit=1] run particle minecraft:poof ~ ~1 ~ 0.4 0.8 0.4 0.02 20 force @a[distance=..48]
 execute as @a[tag=daisukes.anchor_p] run function daisukes:modifiers/anchor/restore
 execute as @a run function daisukes:modifiers/anchor/unmark_all

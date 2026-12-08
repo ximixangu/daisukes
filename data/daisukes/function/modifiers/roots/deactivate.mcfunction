@@ -1,4 +1,4 @@
-# Tothom deslligat, fora les arrels i els scoreboards
+# Everyone untied, roots and scoreboards removed
 execute as @a[tag=daisukes.roots_tied] run function daisukes:modifiers/roots/unbind
 kill @e[tag=daisukes.roots,type=!minecraft:player]
 scoreboard objectives remove daisukes.roots

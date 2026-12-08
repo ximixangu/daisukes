@@ -1,6 +1,6 @@
-# Com a corona d'un Rei que ja no hi es sense haver mort, o que ja no es un monstre: tron buit.
-# Un creeper que esclata, un peix de plata que es fica dins la pedra (el Wall Mimic d'Enter the Gungeon), un
-# creaking quan li trenquen el cor (o es fa de dia), un monstre que desapareix lluny, un zombi vilata curat...
+# As the crown of a King who's gone without dying, or is no longer a monster: empty throne.
+# A creeper that exploded, a silverfish that went into stone (Enter the Gungeon's Wall Mimic), a creaking whose heart
+# was broken (or day came), a monster that despawned far away, a cured zombie villager...
 execute on vehicle run function daisukes:modifiers/king/ruler/uncrown
 ride @s dismount
 

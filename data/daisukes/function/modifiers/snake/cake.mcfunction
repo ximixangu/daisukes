@@ -1,3 +1,3 @@
-# Com a jugador que s'ha menjat un tros de pastis des del tick anterior (el pastis no salta a l'avancament snake/eat)
+# As a player who ate a cake slice since the previous tick (cake doesn't fire the snake/eat advancement)
 scoreboard players set @s daisukes.sn_cake 0
 function daisukes:modifiers/snake/grow

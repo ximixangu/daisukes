@@ -1,4 +1,4 @@
-# Com al jugador, als seus peus: la corda ja es plena. Campaneta (re, i despres fa#, la, re) i temps lliure (#free)
+# As the player, at their feet: fully wound now. Chime (D, then F#, A, D) and free time (#free)
 scoreboard players set @s daisukes.cw_s 24000
 scoreboard players operation @s daisukes.cw_h = #free daisukes.cw
 scoreboard players set @s daisukes.cw_o 0

@@ -1,5 +1,5 @@
-# Com a cada jugador, cada mig segon de la celebracio (victory/beat): confeti sempre (tambe sota terra)
-# i, una vegada de cada dues, un petard al voltant en una direccio a l'atzar
+# As each player, every half second of the celebration (victory/beat): confetti always (underground too) and, one
+# time in two, a rocket around them in a random direction
 particle minecraft:totem_of_undying ~ ~2.5 ~ 1.5 0.4 1.5 0.15 5
 particle minecraft:firework ~ ~1.2 ~ 1.8 0.8 1.8 0.02 2
 

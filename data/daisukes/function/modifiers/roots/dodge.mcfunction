@@ -1,4 +1,4 @@
-# Com al jugador que ja es movia: les arrels surten igual a les cantonades, es tanquen al buit i tornen a entrar
+# As a player who was already moving: the roots come out at the corners anyway, close on nothing and go back in
 execute align xz run function daisukes:modifiers/roots/tufts
 execute as @e[type=minecraft:block_display,tag=daisukes.roots_tuft,tag=!daisukes.roots_dying] if score @s daisukes.roots = #me daisukes.roots run function daisukes:modifiers/roots/snap_set
 execute align xz positioned ~0.5 ~ ~0.5 run playsound minecraft:block.rooted_dirt.break player @a ~ ~ ~ 0.8 0.6

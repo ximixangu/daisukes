@@ -1,4 +1,4 @@
-# Es el bloc posat si no te res a sota, no es dels que pengen i es del tipus de la ma (dreta o esquerra)
+# It's the placed block if nothing is below, it doesn't hang and it's the type in hand (main or offhand)
 execute unless block ~ ~-1 ~ #minecraft:replaceable run return 0
 execute if function daisukes:modifiers/heavy_blocks/exempt run return 0
 scoreboard players set #ok daisukes.heavy 0

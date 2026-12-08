@@ -1,8 +1,6 @@
-# La configuracio ha canviat des del menu (menu/settings/save, menu/settings/preset): valors per al motor, interval i
-# nombre de modificadors recalculats sense avisos (amb la partida en marxa, valen a partir del proxim canvi),
-# avis a tothom i el dialeg d'opcions torna a sortir amb els valors nous
+# The settings changed from the menu (menu/settings/save, menu/settings/preset): engine values and the number of
+# modifiers are recalculated without notices (mid-game they apply from the next change) and everyone is told
 function daisukes:settings/apply
 function daisukes:engine/progress/recalc
 function daisukes:settings/summary
 function daisukes:settings/announce
-function daisukes:menu/settings/show

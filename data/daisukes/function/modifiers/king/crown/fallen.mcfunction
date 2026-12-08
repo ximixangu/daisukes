@@ -1,5 +1,5 @@
-# Com a corona que acaba de quedar-se sense Rei (mort o desaparegut): comença l'interregne, la seva cort
-# queda indefensa i toquen a morts (campana i "wah wah wah waaah")
+# As a crown just left without a King (dead or vanished): the interregnum starts, its court is defenseless and the
+# death knell plays (bell and "wah wah wah waaah")
 tag @s remove daisukes.king_reign
 tag @s remove daisukes.king_creeper
 tag @s remove daisukes.king_silverfish

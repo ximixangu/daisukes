@@ -1,4 +1,4 @@
-# Com al jugador que s'ha quedat sense corda, als seus peus
+# As a player who ran out of winding, at their feet
 tag @s add daisukes.cw_frozen
 effect give @s minecraft:glowing 3 0 true
 playsound minecraft:entity.item.break player @a ~ ~ ~ 0.8 0.7

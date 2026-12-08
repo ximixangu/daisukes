@@ -1,4 +1,4 @@
-# #d blocs endavant, segons el gir de la sonda
+# #d blocks forward, following the probe's rotation
 execute if score #d daisukes.bspot matches 6 run tp @s ^ ^ ^6
 execute if score #d daisukes.bspot matches 7 run tp @s ^ ^ ^7
 execute if score #d daisukes.bspot matches 8 run tp @s ^ ^ ^8

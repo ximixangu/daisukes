@@ -1,5 +1,5 @@
-# Com a creeper que acaba de quedar connectat a la xarxa: es converteix en creeper carregat (com si li hagues caigut
-# un llamp). Quan s'acaba el modificador, torna a ser normal (clear)
+# As a creeper just connected to the network: it becomes a charged creeper (as if struck by lightning). When the
+# modifier ends it becomes normal again (clear)
 execute if data entity @s {powered: true} run return 0
 data merge entity @s {powered: true}
 tag @s add daisukes.oc_charged

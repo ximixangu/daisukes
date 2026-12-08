@@ -1,2 +1,2 @@
-# L'avancament chorus_food/eat_food salta cada cop que un jugador menja (es revoca sol a cada cop)
+# The chorus_food/eat_food advancement fires every time a player eats (it revokes itself each time)
 advancement revoke @a only daisukes:chorus_food/eat_food

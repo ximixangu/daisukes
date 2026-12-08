@@ -1,4 +1,4 @@
-# Com al jugador: els rellotges es fonen en la clau (que surt ara), amb un cop de carraca i un ding
+# As the player: the clocks melt into the key (which appears now), with a ratchet hit and a ding
 execute as @e[type=minecraft:item_display,tag=daisukes.cw_intro] if score @s daisukes.cw = #me daisukes.cw run function daisukes:modifiers/clockwork/remove
 playsound minecraft:item.crossbow.loading_end player @a ~ ~ ~ 1 1
 playsound minecraft:block.note_block.bell player @a ~ ~ ~ 0.8 1.587401

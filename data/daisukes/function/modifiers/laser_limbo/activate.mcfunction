@@ -3,11 +3,11 @@ scoreboard objectives add daisukes.laser_cd dummy
 scoreboard objectives add daisukes.laser_x dummy
 scoreboard objectives add daisukes.laser_z dummy
 
-# Per si queden lasers d'una partida anterior (mon tancat amb el modificador actiu)
+# In case lasers from an earlier game are left (world closed with the modifier active)
 kill @e[type=block_display,tag=daisukes.laser]
 
-# Ajustos (es poden canviar aqui):
-#   #max      -> lasers alhora al voltant de cada jugador. Als 30 s puja sol a 4 (mira tick)
+# Settings (can be changed here):
+#   #max      -> lasers at once around each player. At 30 s it goes up to 4 by itself (see tick)
 scoreboard players set #t daisukes.laser 0
 scoreboard players set #max daisukes.laser 5
 scoreboard players set @a daisukes.laser_cd 80

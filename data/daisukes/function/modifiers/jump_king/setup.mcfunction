@@ -1,10 +1,10 @@
-# Com al jugador que encara no se sap si pot fer servir Jump King: prova de posar-li el pal amb els encanteris (els
-# encanteris nous hi son nomes si el mon s'ha reobert despres de posar el datapack; amb /reload, no). Es fa en
-# espectador, perque posar i treure el pal no faci soroll ni vibracio, i no mentre vola (en creatiu ho deixaria de fer)
+# As a player not yet known to support Jump King: tries to put the enchanted stick on them (the new enchantments only
+# exist if the world was reopened after adding the datapack; not with /reload). Done in spectator so putting and
+# removing the stick makes no sound or vibration, and not while flying (in creative it would stop)
 execute if predicate daisukes:jump_king/flying run return 0
 tag @s add daisukes.jk_off
 attribute @s minecraft:jump_strength modifier remove daisukes:jump_king
-# La ranura ja la fa servir una altra cosa: salta com sempre (es torna a provar quan torni a entrar)
+# The slot is used by something else: they jump as usual (checked again when they rejoin)
 execute if items entity @s saddle * run return 0
 function daisukes:modifiers/jump_king/math/gm_get
 gamemode spectator

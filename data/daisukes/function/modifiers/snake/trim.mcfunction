@@ -1,5 +1,4 @@
-# Com a jugador (#me): mentre la seva cua tingui mes trossos que la seva llargada, el mes vell (el de #seq mes baix)
-# desapareix
+# As a player (#me): while their tail has more segments than its length, the oldest (lowest #seq) disappears
 execute store result score #n daisukes.sn if entity @e[type=minecraft:block_display,tag=daisukes.sn_seg,predicate=daisukes:snake/mine]
 execute if score #n daisukes.sn <= @s daisukes.sn_len run return 0
 scoreboard players set #min daisukes.sn 2147483647
