@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/hotbar_cycle",
   "display": {
     "icon": {
       "id": "minecraft:black_bundle"

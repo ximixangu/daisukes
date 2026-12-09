@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/category/mobs",
   "display": {
     "icon": {
       "id": "minecraft:lightning_rod"

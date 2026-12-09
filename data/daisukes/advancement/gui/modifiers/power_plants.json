@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/overcharge",
   "display": {
     "icon": {
       "id": "minecraft:creeper_head"

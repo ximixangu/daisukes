@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/anvil_rain",
   "display": {
     "icon": {
       "id": "minecraft:tnt_minecart"

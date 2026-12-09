@@ -17,6 +17,7 @@
     "daisukes:modifiers/dark/register",
     "daisukes:modifiers/curse_blind/register",
     "daisukes:modifiers/heartbound/register",
+    "daisukes:modifiers/drifting/register",
     "daisukes:modifiers/dunce/register",
     "daisukes:modifiers/ekko/register",
     "daisukes:modifiers/ender_mobs/register",
@@ -48,6 +49,7 @@
     "daisukes:modifiers/moon/register",
     "daisukes:modifiers/overcharge/register",
     "daisukes:modifiers/overheat/register",
+    "daisukes:modifiers/power_plants/register",
     "daisukes:modifiers/shadow/register",
     "daisukes:modifiers/no_arms/register",
     "daisukes:modifiers/hotbar_shift/register",
@@ -60,12 +62,10 @@
     "daisukes:modifiers/tank/register",
     "daisukes:modifiers/king/register",
     "daisukes:modifiers/thunderstruck/register",
+    "daisukes:modifiers/trivia/register",
     "daisukes:modifiers/uhc/register",
     "daisukes:modifiers/vertigo/register",
     "daisukes:modifiers/world_edit/register",
-    "daisukes:modifiers/zombie_tsunami/register",
-    "daisukes:modifiers/trivia/register",
-    "daisukes:modifiers/power_plants/register",
-    "daisukes:modifiers/drifting/register"
+    "daisukes:modifiers/zombie_tsunami/register"
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/agua",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

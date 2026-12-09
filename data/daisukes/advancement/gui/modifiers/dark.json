@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/balloon",
   "display": {
     "icon": {
       "id": "minecraft:sculk_sensor"

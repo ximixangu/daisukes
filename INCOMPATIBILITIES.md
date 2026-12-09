@@ -22,7 +22,10 @@ Incompatibilities only matter with 2 or more modifiers at once (from the 2-1 pha
 
 ## To test it
 
+The datapack turns command feedback off, so turn it on first to see what `/data get` says:
+
 ```
+/gamerule send_command_feedback true
 /function daisukes:debug/set2_active_modifier {a: "uhc", b: "high_stress"}
 /data get storage daisukes:registry conflicts
 ```

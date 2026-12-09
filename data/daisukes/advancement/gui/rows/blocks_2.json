@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/world_edit",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

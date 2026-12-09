@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/category/minigames",
   "display": {
     "icon": {
       "id": "minecraft:spectral_arrow"

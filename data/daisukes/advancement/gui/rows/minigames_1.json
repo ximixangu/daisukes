@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/trivia",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

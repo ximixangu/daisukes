@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/ender_step",
   "display": {
     "icon": {
       "id": "minecraft:ender_pearl"

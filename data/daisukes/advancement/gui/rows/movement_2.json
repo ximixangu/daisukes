@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/vertigo",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

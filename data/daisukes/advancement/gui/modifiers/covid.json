@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/bone_voyage",
   "display": {
     "icon": {
       "id": "minecraft:green_dye"

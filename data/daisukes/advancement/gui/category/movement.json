@@ -1,0 +1,57 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:rabbit_foot"
+    },
+    "title": {
+      "text": "Movement",
+      "color": "#7FD4FF",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Walking, jumping and falling work differently",
+        "color": "white"
+      },
+      {
+        "text": "\n10 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/backwards": true,
+                  "daisukes:gui/modifiers/no_jump": true,
+                  "daisukes:gui/modifiers/clockwork": true,
+                  "daisukes:gui/modifiers/icarus": true,
+                  "daisukes:gui/modifiers/jump_king": true,
+                  "daisukes:gui/modifiers/moon": true,
+                  "daisukes:gui/modifiers/slimey": true,
+                  "daisukes:gui/modifiers/sonic": true,
+                  "daisukes:gui/modifiers/tank": true,
+                  "daisukes:gui/modifiers/vertigo": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

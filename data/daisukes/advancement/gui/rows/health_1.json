@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/fire_shield",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

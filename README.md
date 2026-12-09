@@ -61,7 +61,7 @@ If the game is running, changes apply from the next modifier change.
 - The active modifiers are always shown in the action bar.
 - If any player dies (and **A death ends the challenge** is on), the challenge ends: **YOU DIED** with a defeat sound, and the modifiers stop.
 - When the dragon dies: victory, with title, music and fireworks.
-- The **Challenge Mode** advancement tab lists every modifier with its description; the ones that already came up show as completed.
+- The **Challenge Mode** advancement tab shows every modifier, with its description, in a grid by category (Mobs, Hazards, Blocks, Movement, Teleports, Health, Inventory, Senses, Minigames). The ones that already came up show as completed, and so does a category once all of its modifiers have come up.
 
 Leaving and rejoining the world (or `/reload`) mid-game carries on as it was, without the title: same modifiers and same time to the next change. With nobody online the challenge doesn't advance.
 
@@ -71,7 +71,7 @@ Leaving and rejoining the world (or `/reload`) mid-game carries on as it was, wi
 
 ## Server with Fahare
 
-The datapack also works on a Paper server with the [Fahare](https://modrinth.com/plugin/fahare) plugin, which makes a new world with another seed when someone dies (with Fahare this always happens, even if deaths don't end the challenge in the menu). When Fahare resets the world, the datapack's game resets too and waits for Start, with everyone frozen.
+The datapack also works on a Paper server with the [Fahare](https://modrinth.com/plugin/fahare) plugin, which makes a new world with another seed when someone dies (with Fahare this always happens, even if deaths don't end the challenge in the menu). When Fahare resets the world, the datapack's game resets too and waits for Start, with everyone frozen. Fahare makes the new worlds with the default game rules, so 2 s after each reset the datapack turns command feedback off again (see Advanced settings). The "Regenerated ..." lines during a reset are Fahare's own messages: no game rule hides them.
 
 ## Commands (operator)
 
@@ -94,6 +94,8 @@ Menu settings are saved in the world (scoreboard `daisukes.config` and storage `
 
 The milestone constants (the 40 minutes, how many in each phase) and how long the victory fireworks last are in `data/daisukes/function/core/load.mcfunction`. After changing them, `/reload`. Some modifiers have their own **SETTINGS** block at the top of their `activate.mcfunction`.
 
+Command feedback is off in every world: the game rules `send_command_feedback` and `command_block_output` are set to false on load and after each Fahare reset (`core/game_rules.mcfunction`), so menu clicks don't show up in chat. That also hides the result of the commands you type: `/gamerule send_command_feedback true` shows them again until the next `/reload` or reset.
+
 ## Removing the datapack
 
 If the datapack is removed before pressing Start, players stay frozen (the attribute modifiers are saved on the player). Better press Start before removing it; otherwise remove them by hand:
@@ -112,8 +114,27 @@ If the datapack is removed before pressing Start, players stay frozen (the attri
    - `register.mcfunction`: appends `"<id>"` to `daisukes:registry modifiers` and sets its name (`daisukes:texts map.<id>`) and description (`daisukes:texts desc.<id>`). Copy any existing one.
    - `activate.mcfunction`, `tick.mcfunction` (every tick while active) and `deactivate.mcfunction` (must leave nothing behind).
    - Optional `leftovers.mcfunction`: runs every second while the modifier is not active, to clean up what was in unloaded chunks or on offline players. Add it to `data/daisukes/tags/function/leftovers.json`.
-2. Add `"daisukes:modifiers/<id>/register"` to `data/daisukes/tags/function/register.json`, keeping the alphabetical order by name (the menu list follows it).
-3. Add its entry to the Challenge Mode tab: `data/daisukes/advancement/gui/modifiers/<id>.json` (copy any existing one).
-4. `/reload`. To try it: `/function daisukes:debug/set_active_modifier {active: "<id>"}`.
+2. Add `"daisukes:modifiers/<id>/register"` to `data/daisukes/tags/function/register.json`, anywhere: the build (step 4) sorts it by name, and the menu lists the modifiers in that order.
+3. Put it in a category of the Challenge Mode tab: one line in `tools/challenge_tab.json`, in the `modifiers` of its category, with the item for its icon and its motto (the white line under the name). For example:
+   ```json
+   "zombie_tsunami": {"icon": "minecraft:zombie_spawn_egg", "motto": "You kill or you die, or you die and you kill"}
+   ```
+   The name, color and description come from `register.mcfunction`, so they're not written again here.
+4. Run `python tools/build.py` (on Windows, `py tools\build.py`). It sorts `register.json` and rebuilds the tab. If step 2 or 3 is missing, it says exactly what to add and writes nothing.
+5. `/reload`. To try it: `/function daisukes:debug/set_active_modifier {active: "<id>"}`.
 
 Incompatibilities: [INCOMPATIBILITIES.md](INCOMPATIBILITIES.md).
+
+## The Challenge Mode tab
+
+The tab is generated: `tools/build.py` writes everything in `data/daisukes/advancement/gui/` from `tools/challenge_tab.json` and each modifier's `register.mcfunction`. Don't edit that folder by hand, because the next build overwrites it (and deletes files that no longer belong). Run the build after any change to `challenge_tab.json` or to a modifier's name, color or description. `python tools/build.py --check` only checks that everything is up to date and writes nothing (handy before a commit). It needs Python 3.8 or newer, nothing else.
+
+In the game, each category has a header on the left (rounded frame; hover for what it groups) followed by its modifiers in rows of up to 6, in alphabetical order from left to right. Six fit the advancement window without scrolling sideways, so you only drag up and down. A header shows as completed once you've faced every modifier in its category.
+
+In `challenge_tab.json`:
+
+- **Move a modifier** to another category: move its line.
+- **New category**: add an object to `categories` with `id` (a-z, 0-9 and `_`), `title`, `icon`, `description` (white line) and `modifiers`. The gray line comes from `category_note`.
+- `row_length`: modifiers per row. `{modifiers}` and `{categories}` in the texts become the counts.
+
+Minecraft places advancements on its own (the JSON has no coordinates): each one goes one column to the right of its parent, and the ones that share a parent are stacked in an order Minecraft picks. So which category (or which row of a category) comes first is up to Minecraft and can change after a `/reload`; only the order inside a row is fixed. To make a grid, every row is a chain: its first modifier hangs from the category header, and each of the rest from the one on its left. Minecraft only shows an advancement you haven't completed if its parent or grandparent is completed, so the end of a long row would stay hidden. That's why each row ends in an invisible advancement (`gui/rows/`) granted on the first tick: an advancement with something completed after it is always shown, so the whole row is there from the start.

@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/heavy_blocks",
   "display": {
     "icon": {
       "id": "minecraft:water_bucket"

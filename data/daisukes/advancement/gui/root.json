@@ -6,11 +6,11 @@
     "title": "Challenge Mode",
     "description": [
       {
-        "text": "Daisuke's modifiers",
+        "text": "Daisuke's modifiers, by category",
         "color": "white"
       },
       {
-        "text": "\nThe ones you've already faced show up as completed.",
+        "text": "\n67 modifiers in 9 categories. The ones you've already faced show up as completed, and so does a category once you've faced all of it.",
         "color": "gray"
       }
     ],

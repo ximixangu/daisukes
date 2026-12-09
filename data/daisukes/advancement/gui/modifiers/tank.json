@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/sonic",
   "display": {
     "icon": {
       "id": "minecraft:light_weighted_pressure_plate"

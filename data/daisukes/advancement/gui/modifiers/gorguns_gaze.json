@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/dunce",
   "display": {
     "icon": {
       "id": "minecraft:ender_eye"

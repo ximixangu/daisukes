@@ -1,0 +1,59 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:spawner"
+    },
+    "title": {
+      "text": "Mobs",
+      "color": "#E35D4F",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Mobs that come for you, or turn against you",
+        "color": "white"
+      },
+      {
+        "text": "\n12 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/bone_voyage": true,
+                  "daisukes:gui/modifiers/covid": true,
+                  "daisukes:gui/modifiers/heartbound": true,
+                  "daisukes:gui/modifiers/ender_mobs": true,
+                  "daisukes:gui/modifiers/jeb": true,
+                  "daisukes:gui/modifiers/explosive_mob": true,
+                  "daisukes:gui/modifiers/overcharge": true,
+                  "daisukes:gui/modifiers/power_plants": true,
+                  "daisukes:gui/modifiers/soul_escape": true,
+                  "daisukes:gui/modifiers/spooky": true,
+                  "daisukes:gui/modifiers/king": true,
+                  "daisukes:gui/modifiers/zombie_tsunami": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

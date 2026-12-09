@@ -1,0 +1,158 @@
+{
+  "//": [
+    "Layout of the Challenge Mode advancement tab. After changing this file, run: python tools/build.py",
+    "Each modifier goes in one category, with its icon and its motto (the white line). Its name, color and",
+    "description come from its register.mcfunction. Order doesn't matter: the build sorts them by name.",
+    "row_length: modifiers per row (6 fit the advancement window without scrolling sideways)."
+  ],
+  "row_length": 6,
+  "root": {
+    "icon": "minecraft:nether_star",
+    "title": "Challenge Mode",
+    "description": "Daisuke's modifiers, by category",
+    "note": "{modifiers} in {categories} categories. The ones you've already faced show up as completed, and so does a category once you've faced all of it.",
+    "background": "minecraft:block/black_concrete_powder"
+  },
+  "category_note": "{modifiers}. Completed once you've faced them all.",
+  "categories": [
+    {
+      "id": "mobs",
+      "title": {"text": "Mobs", "color": "#E35D4F", "bold": true},
+      "icon": "minecraft:spawner",
+      "description": "Mobs that come for you, or turn against you",
+      "modifiers": {
+        "bone_voyage":    {"icon": "minecraft:bow", "motto": "Skeletons will see you off"},
+        "covid":          {"icon": "minecraft:green_dye", "motto": "Keep your distance"},
+        "ender_mobs":     {"icon": "minecraft:enderman_spawn_egg", "motto": "Now you see them..."},
+        "explosive_mob":  {"icon": "minecraft:white_wool", "motto": "Mobs detonate"},
+        "heartbound":     {"icon": "minecraft:creaking_heart", "motto": "A creaking follows you while nobody watches it: find its buried heart and strike it"},
+        "jeb":            {"icon": "minecraft:tnt", "motto": "Stay with me"},
+        "king":           {"icon": "minecraft:golden_helmet", "motto": "The King is dead, long live the King!"},
+        "overcharge":     {"icon": "minecraft:lightning_rod", "motto": "High voltage"},
+        "power_plants":   {"icon": "minecraft:creeper_head", "motto": "The bigger they are, the harder they blow"},
+        "soul_escape":    {"icon": "minecraft:creeper_spawn_egg", "motto": "Lies within"},
+        "spooky":         {"icon": "minecraft:jack_o_lantern", "motto": "Trick or treat?"},
+        "zombie_tsunami": {"icon": "minecraft:zombie_spawn_egg", "motto": "You kill or you die, or you die and you kill"}
+      }
+    },
+    {
+      "id": "hazards",
+      "title": {"text": "Hazards", "color": "#FF9A3D", "bold": true},
+      "icon": "minecraft:target",
+      "description": "Things fall, strike and explode around you",
+      "modifiers": {
+        "anchor":        {"icon": "minecraft:iron_chain", "motto": "An anchor chains you in the air: drop the glowing item"},
+        "anvil_rain":    {"icon": "minecraft:anvil", "motto": "Heavy metal from the heavens"},
+        "blind_spot":    {"icon": "minecraft:tnt_minecart", "motto": "Invisible TNT everywhere: sneak to find it"},
+        "laser_limbo":   {"icon": "minecraft:end_rod", "motto": "Jump the red, duck the blue"},
+        "orbital":       {"icon": "minecraft:amethyst_block", "motto": "Pop them before they pop you"},
+        "shadow":        {"icon": "minecraft:note_block", "motto": "Dodge on the beat"},
+        "thunderstruck": {"icon": "minecraft:lightning_rod", "motto": "Lightning has your name on it"}
+      }
+    },
+    {
+      "id": "blocks",
+      "title": {"text": "Blocks", "color": "#8FBF5A", "bold": true},
+      "icon": "minecraft:grass_block",
+      "description": "The ground and the blocks around you misbehave",
+      "modifiers": {
+        "agua":          {"icon": "minecraft:water_bucket", "motto": "It's getting wet"},
+        "heavy":         {"icon": "minecraft:anvil", "motto": "Every fall makes the ground cave in under you"},
+        "heavy_blocks":  {"icon": "minecraft:gravel", "motto": "Everything you place falls like sand"},
+        "ice_run":       {"icon": "minecraft:packed_ice", "motto": "Slippery trail that shatters"},
+        "lava_roulette": {"icon": "minecraft:magma_block", "motto": "The floor is lava (some of it)"},
+        "living_earth":  {"icon": "minecraft:rooted_dirt", "motto": "What you break comes back black. What you place comes back to you"},
+        "roots":         {"icon": "minecraft:mangrove_roots", "motto": "Roots burst out at your feet: keep walking or they tie you down. Pull until they snap, or get a friend with an axe"},
+        "world_edit":    {"icon": "minecraft:wooden_axe", "motto": "//swap"}
+      }
+    },
+    {
+      "id": "movement",
+      "title": {"text": "Movement", "color": "#7FD4FF", "bold": true},
+      "icon": "minecraft:rabbit_foot",
+      "description": "Walking, jumping and falling work differently",
+      "modifiers": {
+        "backwards": {"icon": "minecraft:compass", "motto": "Progress brings pain"},
+        "clockwork": {"icon": "minecraft:trial_key", "motto": "Your spring runs down as you move: spin to the right to wind it up, and stop when it chimes"},
+        "icarus":    {"icon": "minecraft:feather", "motto": "Don't look up"},
+        "jump_king": {"icon": "minecraft:golden_boots", "motto": "Charge your leap"},
+        "moon":      {"icon": "minecraft:end_stone", "motto": "A giant leap for mankind"},
+        "no_jump":   {"icon": "minecraft:cooked_chicken", "motto": "Never skip leg day"},
+        "slimey":    {"icon": "minecraft:slime_block", "motto": "Boing!"},
+        "sonic":     {"icon": "minecraft:powered_rail", "motto": "Ludicrous speed"},
+        "tank":      {"icon": "minecraft:light_weighted_pressure_plate", "motto": "Roll out!"},
+        "vertigo":   {"icon": "minecraft:ladder", "motto": "One must stay grounded"}
+      }
+    },
+    {
+      "id": "teleports",
+      "title": {"text": "Teleports", "color": "#C77DFF", "bold": true},
+      "icon": "minecraft:end_portal_frame",
+      "description": "You keep ending up somewhere else",
+      "modifiers": {
+        "chorus_food": {"icon": "minecraft:chorus_fruit", "motto": "Enderman's diet"},
+        "ekko":        {"icon": "minecraft:clock", "motto": "Snap back in time"},
+        "ender_step":  {"icon": "minecraft:chorus_flower", "motto": "Never touch the next block"},
+        "enderman":    {"icon": "minecraft:ender_pearl", "motto": "Damage pops you elsewhere"},
+        "heisenberg":  {"icon": "minecraft:popped_chorus_fruit", "motto": "Zero speed, uncertain position"}
+      }
+    },
+    {
+      "id": "health",
+      "title": {"text": "Health", "color": "#FF6B8B", "bold": true},
+      "icon": "minecraft:totem_of_undying",
+      "description": "Getting hurt and healing play by new rules",
+      "modifiers": {
+        "alyra":       {"icon": "minecraft:spider_eye", "motto": "Waters become poisonous"},
+        "balloon":     {"icon": "minecraft:lead", "motto": "Damage pops you skywards"},
+        "dark":        {"icon": "minecraft:sculk_sensor", "motto": "Darkness is madness"},
+        "fire_shield": {"icon": "minecraft:fire_charge", "motto": "Burning defense"},
+        "high_stress": {"icon": "minecraft:blaze_powder", "motto": "You really should learn how to handle stress"},
+        "overheat":    {"icon": "minecraft:campfire", "motto": "Stay hydrated"},
+        "uhc":         {"icon": "minecraft:golden_apple", "motto": "Prepare to die"}
+      }
+    },
+    {
+      "id": "inventory",
+      "title": {"text": "Inventory", "color": "#D9A441", "bold": true},
+      "icon": "minecraft:chest",
+      "description": "Your hotbar, your items and your reach",
+      "modifiers": {
+        "curse_blind":   {"icon": "minecraft:structure_void", "motto": "What's in your pockets?"},
+        "cursed_potato": {"icon": "minecraft:magma_cream", "motto": "It burns"},
+        "hot_potato":    {"icon": "minecraft:baked_potato", "motto": "Pass it before it blows up"},
+        "hotbar_cycle":  {"icon": "minecraft:bundle", "motto": "Ever-changing slots"},
+        "hotbar_shift":  {"icon": "minecraft:amethyst_shard", "motto": "Your hand secretly holds the item a few slots away"},
+        "inv_weight":    {"icon": "minecraft:black_bundle", "motto": "You're gonna carry that weight"},
+        "item_drop":     {"icon": "minecraft:honeycomb", "motto": "Buttered fingertips"},
+        "junk":          {"icon": "minecraft:wheat_seeds", "motto": "One man's trash is... yours now"},
+        "no_arms":       {"icon": "minecraft:short_grass", "motto": "Low reach"}
+      }
+    },
+    {
+      "id": "senses",
+      "title": {"text": "Senses", "color": "#5EE0C8", "bold": true},
+      "icon": "minecraft:observer",
+      "description": "What you see, where you look, what you hear",
+      "modifiers": {
+        "drifting":     {"icon": "minecraft:spyglass", "motto": "Your camera has a mind of its own"},
+        "dunce":        {"icon": "minecraft:elder_guardian_spawn_egg", "motto": "Split vision"},
+        "gorguns_gaze": {"icon": "minecraft:ender_eye", "motto": "Don't look at the eyes"},
+        "hush":         {"icon": "minecraft:sculk_shrieker", "motto": "Shhh... the Deep is listening"},
+        "laser_eyes":   {"icon": "minecraft:spider_eye", "motto": "Don't stare"}
+      }
+    },
+    {
+      "id": "minigames",
+      "title": {"text": "Minigames", "color": "#FFD84D", "bold": true},
+      "icon": "minecraft:command_block",
+      "description": "A game inside the game",
+      "modifiers": {
+        "arrow_rush": {"icon": "minecraft:spectral_arrow", "motto": "Type the code before it shoots you"},
+        "katamari":   {"icon": "minecraft:slime_ball", "motto": "Roll it up!"},
+        "snake":      {"icon": "minecraft:lime_concrete", "motto": "Don't bite your own tail!"},
+        "trivia":     {"icon": "minecraft:knowledge_book", "motto": "Answer the question or pay for it"}
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/dark",
   "display": {
     "icon": {
       "id": "minecraft:fire_charge"

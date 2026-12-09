@@ -1,0 +1,52 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:observer"
+    },
+    "title": {
+      "text": "Senses",
+      "color": "#5EE0C8",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "What you see, where you look, what you hear",
+        "color": "white"
+      },
+      {
+        "text": "\n5 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/drifting": true,
+                  "daisukes:gui/modifiers/dunce": true,
+                  "daisukes:gui/modifiers/gorguns_gaze": true,
+                  "daisukes:gui/modifiers/hush": true,
+                  "daisukes:gui/modifiers/laser_eyes": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

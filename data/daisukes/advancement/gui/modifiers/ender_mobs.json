@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/heartbound",
   "display": {
     "icon": {
       "id": "minecraft:enderman_spawn_egg"

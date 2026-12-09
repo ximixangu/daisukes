@@ -1,0 +1,55 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:grass_block"
+    },
+    "title": {
+      "text": "Blocks",
+      "color": "#8FBF5A",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "The ground and the blocks around you misbehave",
+        "color": "white"
+      },
+      {
+        "text": "\n8 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/heavy": true,
+                  "daisukes:gui/modifiers/living_earth": true,
+                  "daisukes:gui/modifiers/heavy_blocks": true,
+                  "daisukes:gui/modifiers/agua": true,
+                  "daisukes:gui/modifiers/roots": true,
+                  "daisukes:gui/modifiers/ice_run": true,
+                  "daisukes:gui/modifiers/lava_roulette": true,
+                  "daisukes:gui/modifiers/world_edit": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

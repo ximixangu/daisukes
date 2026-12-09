@@ -1,0 +1,54 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:target"
+    },
+    "title": {
+      "text": "Hazards",
+      "color": "#FF9A3D",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Things fall, strike and explode around you",
+        "color": "white"
+      },
+      {
+        "text": "\n7 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/anchor": true,
+                  "daisukes:gui/modifiers/anvil_rain": true,
+                  "daisukes:gui/modifiers/blind_spot": true,
+                  "daisukes:gui/modifiers/laser_limbo": true,
+                  "daisukes:gui/modifiers/orbital": true,
+                  "daisukes:gui/modifiers/shadow": true,
+                  "daisukes:gui/modifiers/thunderstruck": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

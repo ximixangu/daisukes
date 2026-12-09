@@ -1,0 +1,52 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_portal_frame"
+    },
+    "title": {
+      "text": "Teleports",
+      "color": "#C77DFF",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "You keep ending up somewhere else",
+        "color": "white"
+      },
+      {
+        "text": "\n5 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/chorus_food": true,
+                  "daisukes:gui/modifiers/ekko": true,
+                  "daisukes:gui/modifiers/ender_step": true,
+                  "daisukes:gui/modifiers/enderman": true,
+                  "daisukes:gui/modifiers/heisenberg": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

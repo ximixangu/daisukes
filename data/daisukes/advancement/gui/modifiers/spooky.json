@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/soul_escape",
   "display": {
     "icon": {
       "id": "minecraft:jack_o_lantern"

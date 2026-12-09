@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/drifting",
   "display": {
     "icon": {
       "id": "minecraft:elder_guardian_spawn_egg"

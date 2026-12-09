@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/blind_spot",
   "display": {
     "icon": {
       "id": "minecraft:end_rod"

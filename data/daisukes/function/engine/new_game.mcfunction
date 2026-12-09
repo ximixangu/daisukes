@@ -4,7 +4,8 @@
 function daisukes:engine/stop
 scoreboard players set #initialized daisukes.engine 0
 
-# The Challenge Mode advancement tab has every modifier to discover again (the root comes back on the next tick)
+# The Challenge Mode advancement tab has every modifier and category to discover again (the root and the invisible
+# row ends come back on the next tick)
 advancement revoke @a from daisukes:gui/root
 
 function daisukes:core/load

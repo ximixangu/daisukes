@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/gorguns_gaze",
   "display": {
     "icon": {
       "id": "minecraft:sculk_shrieker"

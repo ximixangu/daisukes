@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/uhc",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

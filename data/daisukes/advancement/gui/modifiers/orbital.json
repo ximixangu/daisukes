@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/category/hazards",
   "display": {
     "icon": {
       "id": "minecraft:amethyst_block"

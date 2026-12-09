@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/inv_weight",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

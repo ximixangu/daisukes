@@ -1,0 +1,56 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": {
+      "text": "Inventory",
+      "color": "#D9A441",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Your hotbar, your items and your reach",
+        "color": "white"
+      },
+      {
+        "text": "\n9 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/curse_blind": true,
+                  "daisukes:gui/modifiers/cursed_potato": true,
+                  "daisukes:gui/modifiers/hot_potato": true,
+                  "daisukes:gui/modifiers/hotbar_cycle": true,
+                  "daisukes:gui/modifiers/inv_weight": true,
+                  "daisukes:gui/modifiers/junk": true,
+                  "daisukes:gui/modifiers/no_arms": true,
+                  "daisukes:gui/modifiers/hotbar_shift": true,
+                  "daisukes:gui/modifiers/item_drop": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/icarus",
   "display": {
     "icon": {
       "id": "minecraft:golden_boots"

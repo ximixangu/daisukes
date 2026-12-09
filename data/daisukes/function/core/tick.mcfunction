@@ -15,6 +15,8 @@ function daisukes:core/lobby
 
 # Not started: welcome message 2 s after loading, once someone is online (core/load, core/welcome)
 execute if score #welcome daisukes.timer matches 1 run function daisukes:core/welcome
+# Same moment after a Fahare reset: the new worlds are there now, with the default game rules (core/game_rules)
+execute if score #welcome daisukes.timer matches 1 run function daisukes:core/game_rules
 execute if score #welcome daisukes.timer matches 1.. run scoreboard players remove #welcome daisukes.timer 1
 
 execute if score #engine_active daisukes.engine matches 1 run function daisukes:engine/tick

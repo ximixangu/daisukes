@@ -1,0 +1,54 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "text": "Health",
+      "color": "#FF6B8B",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Getting hurt and healing play by new rules",
+        "color": "white"
+      },
+      {
+        "text": "\n7 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/alyra": true,
+                  "daisukes:gui/modifiers/balloon": true,
+                  "daisukes:gui/modifiers/dark": true,
+                  "daisukes:gui/modifiers/fire_shield": true,
+                  "daisukes:gui/modifiers/high_stress": true,
+                  "daisukes:gui/modifiers/overheat": true,
+                  "daisukes:gui/modifiers/uhc": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

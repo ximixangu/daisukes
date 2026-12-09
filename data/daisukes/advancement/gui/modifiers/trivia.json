@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/snake",
   "display": {
     "icon": {
       "id": "minecraft:knowledge_book"
@@ -9,10 +9,16 @@
       "color": "#6EC6FF",
       "bold": true
     },
-    "description": {
-      "text": "Answer the question or pay for it",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "Answer the question or pay for it",
+        "color": "white"
+      },
+      {
+        "text": "\nEvery so often a Minecraft question pops up and won't go away until you pick one of four answers. Get it wrong or run out of time and something bad happens, depending on the question.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

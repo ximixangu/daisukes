@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/chorus_food",
   "display": {
     "icon": {
       "id": "minecraft:clock"

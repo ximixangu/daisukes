@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/hotbar_shift",
   "display": {
     "icon": {
       "id": "minecraft:honeycomb"

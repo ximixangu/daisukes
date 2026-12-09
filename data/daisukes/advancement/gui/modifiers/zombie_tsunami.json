@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/king",
   "display": {
     "icon": {
       "id": "minecraft:zombie_spawn_egg"

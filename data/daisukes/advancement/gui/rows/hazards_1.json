@@ -1,0 +1,8 @@
+{
+  "parent": "daisukes:gui/modifiers/laser_limbo",
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

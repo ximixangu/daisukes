@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/category/health",
   "display": {
     "icon": {
       "id": "minecraft:spider_eye"

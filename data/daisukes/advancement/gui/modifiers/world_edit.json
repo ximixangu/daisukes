@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/lava_roulette",
   "display": {
     "icon": {
       "id": "minecraft:wooden_axe"

@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/category/senses",
   "display": {
     "icon": {
       "id": "minecraft:spyglass"
@@ -9,10 +9,16 @@
       "color": "#9FD8FF",
       "bold": true
     },
-    "description": {
-      "text": "Your camera has a mind of its own",
-      "color": "white"
-    },
+    "description": [
+      {
+        "text": "Your camera has a mind of its own",
+        "color": "white"
+      },
+      {
+        "text": "\nEvery so often your camera suddenly snaps to look straight up at the sky or straight down at the ground. Only the camera moves: you keep going the same way.",
+        "color": "gray"
+      }
+    ],
     "frame": "task",
     "hidden": false,
     "show_toast": false,

@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/junk",
   "display": {
     "icon": {
       "id": "minecraft:short_grass"

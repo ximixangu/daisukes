@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/moon",
   "display": {
     "icon": {
       "id": "minecraft:slime_block"

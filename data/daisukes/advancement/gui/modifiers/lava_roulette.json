@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/root",
+  "parent": "daisukes:gui/modifiers/ice_run",
   "display": {
     "icon": {
       "id": "minecraft:magma_block"

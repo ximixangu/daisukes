@@ -1,0 +1,51 @@
+{
+  "parent": "daisukes:gui/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:command_block"
+    },
+    "title": {
+      "text": "Minigames",
+      "color": "#FFD84D",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "A game inside the game",
+        "color": "white"
+      },
+      {
+        "text": "\n4 modifiers. Completed once you've faced them all.",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "faced_all": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "daisukes:gui/modifiers/arrow_rush": true,
+                  "daisukes:gui/modifiers/katamari": true,
+                  "daisukes:gui/modifiers/snake": true,
+                  "daisukes:gui/modifiers/trivia": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

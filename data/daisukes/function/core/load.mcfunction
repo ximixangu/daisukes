@@ -27,6 +27,8 @@ scoreboard players set #60 daisukes.math 60
 
 # Menu buttons (menu/): /trigger works for every player, no cheats or op needed
 scoreboard objectives add daisukes.menu trigger
+# ...and the clicks don't show up in chat: no command feedback in any world (core/game_rules)
+function daisukes:core/game_rules
 
 # =====================================================================
 #  SETTINGS
