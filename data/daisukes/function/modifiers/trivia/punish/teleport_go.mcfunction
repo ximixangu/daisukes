@@ -1,4 +1,2 @@
-# Macro {y}
-$spreadplayers ~ ~ 1 12 under $(y) false @s
-execute at @s run particle minecraft:portal ~ ~1 ~ 0.3 0.6 0.3 0.5 60
-execute at @s run playsound minecraft:entity.enderman.teleport player @a ~ ~ ~ 1 1
+# Macro {y}: somewhere within 24 blocks, no higher than y. It fails if there's nowhere safe
+$return run spreadplayers ~ ~ 1 24 under $(y) false @s

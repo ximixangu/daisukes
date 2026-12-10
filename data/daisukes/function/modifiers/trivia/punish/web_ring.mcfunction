@@ -1,0 +1,19 @@
+# At the center of the block at their feet: a marker in each spot with air, at feet and head height, in the 3x3
+execute if block ~-1 ~ ~-1 #minecraft:air run summon minecraft:marker ~-1 ~ ~-1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~-1 ~ ~ #minecraft:air run summon minecraft:marker ~-1 ~ ~ {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~-1 ~ ~1 #minecraft:air run summon minecraft:marker ~-1 ~ ~1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~ ~ ~-1 #minecraft:air run summon minecraft:marker ~ ~ ~-1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~ ~ ~ #minecraft:air run summon minecraft:marker ~ ~ ~ {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~ ~ ~1 #minecraft:air run summon minecraft:marker ~ ~ ~1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~1 ~ ~-1 #minecraft:air run summon minecraft:marker ~1 ~ ~-1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~1 ~ ~ #minecraft:air run summon minecraft:marker ~1 ~ ~ {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~1 ~ ~1 #minecraft:air run summon minecraft:marker ~1 ~ ~1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~-1 ~1 ~-1 #minecraft:air run summon minecraft:marker ~-1 ~1 ~-1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~-1 ~1 ~ #minecraft:air run summon minecraft:marker ~-1 ~1 ~ {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~-1 ~1 ~1 #minecraft:air run summon minecraft:marker ~-1 ~1 ~1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~ ~1 ~-1 #minecraft:air run summon minecraft:marker ~ ~1 ~-1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~ ~1 ~ #minecraft:air run summon minecraft:marker ~ ~1 ~ {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~ ~1 ~1 #minecraft:air run summon minecraft:marker ~ ~1 ~1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~1 ~1 ~-1 #minecraft:air run summon minecraft:marker ~1 ~1 ~-1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~1 ~1 ~ #minecraft:air run summon minecraft:marker ~1 ~1 ~ {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}
+execute if block ~1 ~1 ~1 #minecraft:air run summon minecraft:marker ~1 ~1 ~1 {Tags: ["daisukes.trivia_web", "daisukes.trivia_new"]}

@@ -1,5 +1,5 @@
-# Cada segon mentre Trivia no esta actiu: qui no hi era en desactivar-lo, carbasses del castig que tornen (un altre
-# modificador les havia guardades) i teranyines en chunks que no hi eren
+# Every second while Trivia isn't active: whoever wasn't around when it ended, punishment pumpkins that come back
+# (another modifier had stored them) and cobwebs in chunks that weren't loaded
 execute if data storage daisukes:state {active: ["trivia"]} run return 0
 execute as @a[tag=daisukes.trivia] run function daisukes:modifiers/trivia/clean
 execute as @a if items entity @s armor.head *[minecraft:custom_data~{daisukes_trivia: {}}] run item replace entity @s armor.head with minecraft:air

@@ -1,2 +1,2 @@
-# Macro {s}: el text del dialeg amb el temps per contestar
+# Macro {s}: the dialog's line with the time to answer
 $data modify storage daisukes:trivia time set value "You have $(s) seconds."

@@ -1,2 +1,2 @@
-# Macro {p}: el castig p, com al jugador i als seus peus
+# Macro {p}: punishment p, as the player and at their feet
 $function daisukes:modifiers/trivia/punish/$(p)

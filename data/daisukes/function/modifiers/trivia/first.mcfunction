@@ -1,5 +1,5 @@
-# Com al jugador que encara no te compte enrere (s'acaba d'activar, o entra per primer cop): la primera pregunta,
-# d'aqui a #first segons i fins a 5 s mes. Si li quedava res d'un altre cop (no hi era quan es va desactivar), fora
+# As a player who has no countdown yet (Trivia just started, or they just showed up): the first question, in #first
+# seconds plus up to 5 s more. Anything left from another time (they weren't around when it ended) goes
 execute if entity @s[tag=daisukes.trivia_ask] run dialog clear @s
 tag @s remove daisukes.trivia_ask
 function daisukes:modifiers/trivia/linger_stop

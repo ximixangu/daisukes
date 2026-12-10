@@ -1,3 +1,5 @@
+# Six endermites
+summon minecraft:endermite ~ ~ ~
 summon minecraft:endermite ~ ~ ~
 summon minecraft:endermite ~ ~ ~
 summon minecraft:endermite ~ ~ ~

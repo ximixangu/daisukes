@@ -1,4 +1,4 @@
-# Macro {n, type}: com al jugador, n de mal del tipus type, pero com a molt la vida que te menys 1: no el mata
+# Macro {n, type}: as a player, n damage of the given type, but at most their health minus 1: it never kills
 execute store result score #h daisukes.trivia run data get entity @s Health
 scoreboard players remove #h daisukes.trivia 1
 $scoreboard players set #n daisukes.trivia $(n)

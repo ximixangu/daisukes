@@ -1,6 +1,6 @@
-# Com al jugador amb una pregunta pendent. Si el dialeg se li pot haver tancat sense contestar (el tick d'abans no hi
-# era: fora del joc, als credits del final...; o ha canviat de dimensio: pantalla de carrega), se li torna a ensenyar al
-# cap de 2 s, i mentrestant el temps per contestar no corre
+# As a player with a question pending. If the dialog may have closed without an answer (they weren't around the tick
+# before: out of the game, in the end credits...; or they changed dimension: loading screen), it's shown again 2 s
+# later, and meanwhile the time to answer doesn't run
 function daisukes:modifiers/trivia/where
 scoreboard players operation #gap daisukes.trivia = #now daisukes.trivia
 scoreboard players operation #gap daisukes.trivia -= @s daisukes.trivia_g

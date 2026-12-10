@@ -1,5 +1,5 @@
-# Com al jugador: el dialeg de la seva pregunta (_q) amb les respostes en el seu ordre (_r). Es guarda on i quan l'ha
-# vist (wait)
+# As a player: the dialog of their question (_q) with the answers in their order (_r). Where and when they saw it is
+# kept (wait)
 execute store result storage daisukes:trivia m.q int 1 run scoreboard players get @s daisukes.trivia_q
 execute store result storage daisukes:trivia m.r int 1 run scoreboard players get @s daisukes.trivia_r
 function daisukes:modifiers/trivia/order with storage daisukes:trivia m

@@ -1,5 +1,5 @@
-# Com al jugador, on es: a #w, la dimensio (0 overworld o qualsevol altra, 1 nether, 2 end, 3 i 4 les de Fahare; sense
-# Fahare aquestes dues linies fallen i no fan res)
+# As a player, where they are: in #w, the dimension (0 the Overworld or any other, 1 the Nether, 2 the End, 3 and 4
+# Fahare's; without Fahare those two lines fail and do nothing)
 scoreboard players set #w daisukes.trivia 0
 execute if dimension minecraft:the_nether run scoreboard players set #w daisukes.trivia 1
 execute if dimension minecraft:the_end run scoreboard players set #w daisukes.trivia 2

@@ -1,5 +1,5 @@
-# Com al jugador: una pregunta nova, a l'atzar d'entre les que encara no han sortit (si no en queda cap, totes tornen
-# a la baralla), amb les respostes en un dels 24 ordres. Si no hi ha cap pregunta, res
+# As a player: a new question, at random from the ones that haven't come up yet (when none are left, they all go back
+# into the deck), with the answers in one of the 24 orders. Without any questions at all, nothing
 execute unless data storage daisukes:trivia all[0] run return run scoreboard players operation @s daisukes.trivia_t = #every_t daisukes.trivia
 execute unless data storage daisukes:trivia deck[0] run data modify storage daisukes:trivia deck set from storage daisukes:trivia all
 execute store result score #n daisukes.trivia run data get storage daisukes:trivia deck

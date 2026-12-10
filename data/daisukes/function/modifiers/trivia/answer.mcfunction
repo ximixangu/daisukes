@@ -1,5 +1,5 @@
-# Com al jugador que ha premut un boto (1-4: A, B, C, D) o ha fet /trigger. Sense pregunta pendent no compta; un numero
-# que no es cap boto tampoc, i pot tornar a contestar
+# As a player who pressed a button (1-4: A, B, C, D) or ran /trigger. Without a question pending it doesn't count;
+# neither does a number that isn't a button, and they can answer again
 scoreboard players operation #k daisukes.trivia = @s daisukes.trivia_a
 scoreboard players set @s daisukes.trivia_a 0
 execute unless entity @s[tag=daisukes.trivia_ask] run return 0
@@ -10,5 +10,4 @@ execute store result storage daisukes:trivia m.r int 1 run scoreboard players ge
 function daisukes:modifiers/trivia/pick with storage daisukes:trivia m
 execute if score #o daisukes.trivia matches 0 run return run function daisukes:modifiers/trivia/right
 playsound minecraft:entity.villager.no master @s ~ ~ ~ 0.8 1
-data modify storage daisukes:trivia m.head set value "✘ Wrong!"
 function daisukes:modifiers/trivia/fail
