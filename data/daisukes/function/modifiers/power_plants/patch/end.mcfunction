@@ -1,5 +1,5 @@
-# Com a jugador, on s'ha aturat el raig. Massa a prop (paret al davant): aquest no. Si no, busca terra baixant
-# (spot/down), com a molt 8 blocs per sota dels ulls
+# As a player, where the ray stopped. Too close (a wall in front): not this one. If not, it looks for ground going
+# down (spot/down), at most 8 blocks below the eyes
 execute if score #steps daisukes.plant < #dmin daisukes.plant run return 0
 scoreboard players set #down daisukes.plant 0
 scoreboard players set #down_max daisukes.plant 9

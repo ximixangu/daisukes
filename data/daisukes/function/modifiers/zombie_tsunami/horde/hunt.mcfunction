@@ -1,9 +1,10 @@
-# Com a zombi de l'horda sense gracia, on es (second): si ja persegueix algu (has_target), res. Si no, el jugador viu
-# mes proper, en supervivencia o aventura i a 48 blocs com a molt, li fa una esgarrapada de no res (0,01) i el zombi
-# ja sap on es, encara que no el vegi. Com quan pegues a un zombi, els del voltant que no perseguien ningu tambe ho
-# saben: per aixo es mira aqui dins, d'un en un, i no abans per a tots (amb un de tocat n'hi ha prou per a la colla).
-# Qui porta un cap de zombi no el troben aixi: nomes si el veuen, i de mes a prop, com sempre. Els monstres protegits
-# pel Rei (The King) tampoc: el cop sonaria contra la seva armadura
+# As a horde zombie with no grace left, where it is (second): if it's already chasing someone (has_target), nothing.
+# If not, the nearest living player, in survival or adventure and 48 blocks away at most, gives it a tiny scratch
+# (0.01) and the zombie knows where they are, even without seeing them. As when you hit a zombie, the ones around
+# that weren't chasing anyone know too: that's why it's checked in here, one by one, and not before for all of them
+# (one touched zombie is enough for the whole group). Whoever wears a zombie head isn't found this way: only if
+# they're seen, and from closer, as always. Nor monsters protected by the King (The King): the hit would sound
+# against their armor
 execute if function daisukes:modifiers/zombie_tsunami/horde/has_target run return 0
 execute if entity @s[scores={daisukes.king_sub=1..}] run return 0
 damage @s 0.01 minecraft:generic by @e[type=minecraft:player,gamemode=!creative,gamemode=!spectator,distance=..48,predicate=!daisukes:zombie_tsunami/disguised,sort=nearest,limit=1]

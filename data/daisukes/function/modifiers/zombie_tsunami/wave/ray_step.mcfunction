@@ -1,6 +1,6 @@
-# Com a jugador, en un punt del passadis (mirant en la seva direccio). Si ja es a 10 blocs o menys d'algun jugador,
-# prou: aqui no en pot sortir cap. Si no, hi ha lloc en aquella columna, poc amunt o avall de l'alcada del jugador?
-# (spot/scan, de 3 per sobre a 3 per sota). Si no, 2 blocs mes a prop, fins a #rs punts
+# As a player, at a point of the corridor (facing its direction). If it's already within 10 blocks of any player,
+# that's it: none can come out here. If not, is there room in that column, a little above or below the player's
+# height? (spot/scan, from 3 above to 3 below). If not, 2 blocks closer, up to #rs points
 execute if entity @e[type=minecraft:player,gamemode=!spectator,distance=..10] run return 0
 execute align xyz positioned ~0.5 ~3 ~0.5 run function daisukes:modifiers/zombie_tsunami/spot/scan_short
 execute if score #ok daisukes.zt matches 1 run return 1

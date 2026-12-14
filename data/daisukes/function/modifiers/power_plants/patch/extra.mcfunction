@@ -1,5 +1,5 @@
-# Al centre del bloc del primer brot de la mata: un altre brot a 2 blocs com a molt (patch/near), si hi ha terra (de 2
-# blocs amunt a 2 avall). Fins que no en faltin o 10 intents
+# At the block center of the patch's first sprout: another sprout 2 blocks away at most (patch/near), if there's
+# ground (from 2 blocks up to 2 down). Until none are missing, or 10 tries
 scoreboard players add #tries2 daisukes.plant 1
 execute store result storage daisukes:power_plants arg.dx int 1 run random value -2..2
 execute store result storage daisukes:power_plants arg.dz int 1 run random value -2..2

@@ -4,4 +4,4 @@ data modify storage daisukes:texts desc.ender_step set value "Whenever you step 
 
 # Broken Legs depends on jumping (here jumping is a TP), Supersonic would be too fast and Hush wouldn't hear the
 # skipped blocks or the jumps
-data modify storage daisukes:registry incompatible.ender_step set value ["no_jump", "sonic", "hush"]
+data modify storage daisukes:registry incompatible.ender_step set value ["broken_legs", "sonic", "hush"]

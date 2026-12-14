@@ -1,2 +1,2 @@
-# Macro {dx, dz}: busca terra a la columna desplacada, comencant 2 blocs mes amunt
+# Macro {dx, dz}: looks for ground in the shifted column, starting 2 blocks higher
 $execute positioned ~$(dx) ~2 ~$(dz) run function daisukes:modifiers/power_plants/spot/down

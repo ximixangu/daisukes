@@ -1,4 +1,4 @@
-# Random teleport nearby, like a chorus fruit (used by Heisenberg, Chorus Food and Ender Syndrome).
+# Random teleport nearby, like a chorus fruit (used by Heisenberg, Ender Syndrome and Orbital's ender orb).
 # As the entity that jumps (usually a player) and at its feet:
 #   execute at @s run function daisukes:util/teleport/random {near: 2, far: 8}
 #

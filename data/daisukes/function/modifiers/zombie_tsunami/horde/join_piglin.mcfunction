@@ -1,6 +1,6 @@
-# Com a porqui zombificat de l'onada (Nether) que acaba de sortir, on es: es de l'horda i ja ve enfadat amb el jugador
-# de l'onada (tag daisukes.zt_me) fins a #anger_end. Com sempre, quan el vegi cridara els del voltant. Surt mirant-lo,
-# en una bufada de fum, i els adults corren una mica mes (traits_piglin)
+# As a wave zombified piglin (Nether) that just came out, where it is: it joins the horde and comes already angry at
+# the wave's player (tag daisukes.zt_me) until #anger_end. As always, when it sees them it will call the ones around.
+# It comes out facing them, in a puff of smoke, and adults run a bit faster (traits_piglin)
 tag @s add daisukes.zt
 scoreboard players operation @s daisukes.zt_g = #grace daisukes.zt
 rotate @s facing entity @e[type=minecraft:player,tag=daisukes.zt_me,limit=1] eyes

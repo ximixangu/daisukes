@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/heisenberg",
+  "parent": "daisukes:gui/modifiers/swap",
   "criteria": {
     "auto": {
       "trigger": "minecraft:tick"

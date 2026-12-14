@@ -63,7 +63,7 @@ def rel(path: Path) -> str:
 
 
 def gui_id(path: str) -> str:
-    """Advancement id of a file of the tab: "modifiers/agua.json" -> "daisukes:gui/modifiers/agua"."""
+    """Advancement id of a file of the tab: "modifiers/flooded.json" -> "daisukes:gui/modifiers/flooded"."""
     return GUI_NAMESPACE + path[: -len(".json")]
 
 

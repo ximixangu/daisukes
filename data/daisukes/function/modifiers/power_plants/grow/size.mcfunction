@@ -1,2 +1,2 @@
-# Macro {s}: mida nova (1 = un creeper normal)
+# Macro {s}: new size (1 = a normal creeper)
 $attribute @s minecraft:scale base set $(s)

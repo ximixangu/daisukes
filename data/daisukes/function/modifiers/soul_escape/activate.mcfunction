@@ -11,8 +11,6 @@ scoreboard players set #2 daisukes.soul 2
 scoreboard players set #4 daisukes.soul 4
 scoreboard players set #12 daisukes.soul 12
 scoreboard players set #24 daisukes.soul 24
-# Already activated (tick checks it: if the pack is updated mid-game with the modifier active, this is missing)
-data modify storage daisukes:soul ready set value true
 
 # =====================================================================
 #  SETTINGS
@@ -28,9 +26,8 @@ scoreboard players set #chance3 daisukes.soul 10
 # and soul/strike (warning and attack)
 # =====================================================================
 
-# Leftovers from an earlier activation (and the scoreboard the old version used)
+# Leftovers from an earlier activation
 function daisukes:modifiers/soul_escape/clear
-scoreboard objectives remove daisukes.soul_escape
 
 # Intro: a murmur of souls around every player
 execute at @e[type=minecraft:player,gamemode=!spectator] run particle minecraft:soul ~ ~1 ~ 1.2 0.6 1.2 0.02 16 force

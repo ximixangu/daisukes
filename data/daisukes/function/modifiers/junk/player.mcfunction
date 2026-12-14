@@ -1,4 +1,4 @@
-# As a player, at their feet. Same system as cursed_potato or item_drop: every tick adds a random value (1..5, 3 on
+# As a player, at their feet. Same system as ghast_potato or slippery: every tick adds a random value (1..5, 3 on
 # average) and at the threshold junk comes. For more junk lower the thresholds (or raise them for less)
 
 # Inventory: at 60, about once a second

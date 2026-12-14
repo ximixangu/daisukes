@@ -1,4 +1,4 @@
-# Per player, two accumulators (same system as cursed_potato or item_drop): junk in the inventory and junk on the ground
+# Per player, two accumulators (same system as ghast_potato or slippery): junk in the inventory and junk on the ground
 scoreboard objectives add daisukes.junk dummy
 scoreboard objectives add daisukes.junk_drop dummy
 

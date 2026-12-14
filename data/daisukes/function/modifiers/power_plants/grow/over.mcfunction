@@ -1,8 +1,8 @@
-# Com a creeper del jardi arrencat, on es (cada #grow_step ticks): creix un 1 %, fins a #max_size, si li cap el cap a la
-# mida nova (grow/scale). En passar a gran (#stage2) o a gegant (#stage3), estirada (grow/spurt)
+# As an uprooted garden creeper, where it is (every #grow_step ticks): it grows 1 %, up to #max_size, if its head
+# fits at the new size (grow/scale). On becoming big (#stage2) or giant (#stage3), a growth spurt (grow/spurt)
 execute if score @s daisukes.plant_s >= #max_size daisukes.plant run return 0
 scoreboard players add @s daisukes.plant_s 1
-# Altura del cap a la mida nova (un creeper fa 1,7 blocs), i una mica mes: s * 1,7 + 0,1, en centesimes
+# Height of the head at the new size (a creeper is 1.7 blocks tall), plus a bit: s * 1.7 + 0.1, in hundredths
 scoreboard players operation #h daisukes.plant = @s daisukes.plant_s
 scoreboard players operation #h daisukes.plant *= #17 daisukes.plant
 scoreboard players operation #h daisukes.plant /= #10 daisukes.plant

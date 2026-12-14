@@ -1,6 +1,6 @@
-# Com al jugador de l'onada (tag daisukes.zt_me), on es: en surten #count, d'un en un (members). Els porquins
-# zombificats hi venen enfadats durant 1 minut (#anger_end, en temps de joc). Al capdavant, de tant en tant, un genet
-# (crest; nomes a l'Overworld, amb un front i a partir de l'onada #crest_from). I l'onada arriba esbotzant una porta
+# As the wave's player (tag daisukes.zt_me), where they are: #count come out, one by one (members). Zombified
+# piglins come angry for 1 minute (#anger_end, in game time). At the front, now and then, a rider (crest; Overworld
+# only, with a front and from wave #crest_from on). And the wave arrives bursting a door open
 execute store result score #anger_end daisukes.zt run time query gametime
 scoreboard players add #anger_end daisukes.zt 1200
 execute store result storage daisukes:zombie_tsunami arg.yaw int 1 run scoreboard players get @s daisukes.zt_dir

@@ -3,4 +3,3 @@ execute as @e[type=minecraft:interaction,tag=daisukes.soul] at @s run function d
 function daisukes:modifiers/soul_escape/clear
 scoreboard objectives remove daisukes.soul
 scoreboard objectives remove daisukes.soul_id
-data remove storage daisukes:soul ready

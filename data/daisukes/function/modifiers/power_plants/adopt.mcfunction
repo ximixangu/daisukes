@@ -1,6 +1,6 @@
-# Com a creeper normal a prop d'un jugador (cada segon): entra al jardi, arrencat i de la mida que tingui (com a minim la
-# d'un creeper normal, i com a molt #max_size), amb la fase que li toca. Els que tenen nom o no tenen IA (de decoracio,
-# d'un altre pack...) no s'hi toquen
+# As a normal creeper near a player (every second): it joins the garden, uprooted and at whatever size it has (at
+# least a normal creeper's, and #max_size at most), with the stage that goes with it. Those with a name or no AI
+# (decoration, another pack...) are left alone
 execute if data entity @s {NoAI: true} run return run tag @s add daisukes.plant_skip
 execute if data entity @s CustomName run return run tag @s add daisukes.plant_skip
 tag @s add daisukes.plant

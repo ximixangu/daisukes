@@ -1,6 +1,6 @@
-# Com a gra de polvora que fa #take_root ticks que es a terra, on es. Arrela si no es pacific, si hi cap (topalls a 48
-# blocs, com les mates) i si es sobre terra de veritat amb lloc al damunt (com les mates, pero sense mirar si hi ha
-# jugadors a prop). Si no, queda com a polvora normal
+# As a gunpowder grain that has been on the ground for #take_root ticks, where it is. It takes root if it's not
+# peaceful, if it fits (caps within 48 blocks, like patches) and if it's on real soil with room above (like patches,
+# but without checking for players nearby). If not, it stays as normal gunpowder
 execute if score #diff daisukes.plant matches 0 run return run function daisukes:modifiers/power_plants/seed/release
 execute store result score #n daisukes.plant if entity @e[type=minecraft:creeper,tag=daisukes.plant_root,distance=..48]
 execute if score #n daisukes.plant >= #roots_max daisukes.plant run return run function daisukes:modifiers/power_plants/seed/release

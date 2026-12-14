@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/explosive_mob",
+  "parent": "daisukes:gui/modifiers/kamikasheep",
   "criteria": {
     "auto": {
       "trigger": "minecraft:tick"

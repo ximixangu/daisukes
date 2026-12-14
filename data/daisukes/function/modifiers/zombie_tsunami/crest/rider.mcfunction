@@ -1,5 +1,5 @@
-# Com al genet nou, on es: adult (els genets ho son) i fora de la gallina si n'ha sortit amb una (genet de gallina),
-# puja a la muntura nova (zt_new) i es de l'horda (horde/join)
+# As the new rider, where it is: an adult (riders are) and off the chicken if it came with one (chicken jockey), it
+# gets on the new mount (zt_new) and joins the horde (horde/join)
 ride @s dismount
 data merge entity @s {IsBaby: 0b}
 ride @s mount @n[tag=daisukes.zt_new]

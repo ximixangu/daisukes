@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:player",
+    "#daisukes:non_mob",
+    "#minecraft:immune_to_oozing",
+    "minecraft:ender_dragon",
+    "minecraft:wither"
+  ]
+}

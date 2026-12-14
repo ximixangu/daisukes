@@ -5,4 +5,4 @@ data modify storage daisukes:texts map.soul_escape set value {text: "Soul Escape
 data modify storage daisukes:texts desc.soul_escape set value "Every mob you kill releases one to three souls. They circle you like a vex, then dive in and explode: punch them (left or right click) or block them with a shield."
 
 # Short Arms can't reach the souls to punch them
-data modify storage daisukes:registry incompatible.soul_escape set value ["no_arms"]
+data modify storage daisukes:registry incompatible.soul_escape set value ["short_arms"]

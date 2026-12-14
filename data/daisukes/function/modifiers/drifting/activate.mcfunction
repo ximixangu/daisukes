@@ -1,10 +1,10 @@
-# Drifting. Cada jugador, quan se li acaba el compte enrere (daisukes.drifting, en ticks), de cop mira just amunt o
-# just avall (drift), i en comenca un altre d'entre #min i #max segons a l'atzar (wait). Nomes es gira el cap: rotate
-# no mou el jugador ni li treu la velocitat, i amb ~ la direccio horitzontal es la que ja tenia
+# Drifting. Each player, when their countdown runs out (daisukes.drifting, in ticks), suddenly looks straight up or
+# straight down (drift), and a new one starts, between #min and #max seconds at random (wait). Only the head turns:
+# rotate doesn't move the player or take away their speed, and with ~ they keep the horizontal direction they had
 scoreboard objectives add daisukes.drifting dummy
 
-# ============================== CONFIGURACIO ==============================
-# Segons entre un cop i el seguent: a l'atzar, entre #min i #max (a cada jugador, el seu)
+# ================================ SETTINGS ================================
+# Seconds from one to the next: at random, between #min and #max (each player has their own)
 scoreboard players set #min daisukes.drifting 3
 scoreboard players set #max daisukes.drifting 10
 # ==========================================================================
@@ -14,7 +14,7 @@ execute if score #min daisukes.drifting matches 3601.. run scoreboard players se
 execute if score #max daisukes.drifting matches 3601.. run scoreboard players set #max daisukes.drifting 3600
 execute if score #max daisukes.drifting < #min daisukes.drifting run scoreboard players operation #max daisukes.drifting = #min daisukes.drifting
 
-# En ticks: el minim (#min_t) i quants valors hi ha fins al maxim (#span)
+# In ticks: the minimum (#min_t) and how many values there are up to the maximum (#span)
 scoreboard players set #20 daisukes.drifting 20
 scoreboard players operation #min_t daisukes.drifting = #min daisukes.drifting
 scoreboard players operation #min_t daisukes.drifting *= #20 daisukes.drifting

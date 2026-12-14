@@ -1,0 +1,32 @@
+{
+  "parent": "daisukes:gui/modifiers/contagion",
+  "display": {
+    "icon": {
+      "id": "minecraft:creaking_heart"
+    },
+    "title": {
+      "text": "Don't Blink",
+      "color": "#FC7812",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Blink and it's on you",
+        "color": "white"
+      },
+      {
+        "text": "\nA creaking is bound to each of you for the whole modifier: it only moves while nobody is looking at it, it can't die, and it's faster and hits harder than a normal one. If it falls behind, it comes back for you.",
+        "color": "gray"
+      }
+    ],
+    "frame": "task",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "never": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

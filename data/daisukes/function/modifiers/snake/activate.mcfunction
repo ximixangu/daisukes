@@ -33,7 +33,7 @@ scoreboard players set #damage daisukes.sn 6
 # Ticks before a tail can hurt you again
 scoreboard players set #cooldown daisukes.sn 1
 # Longest jump, in blocks from one tick to the next, that still fills the tail in between (sprinting on ice, Ender
-# Step...). A longer jump is a teleport (pearl, Chorus Food...): no segments and the tail stays where it was
+# Step...). A longer jump is a teleport (pearl, Ender Syndrome...): no segments and the tail stays where it was
 scoreboard players set #fill daisukes.sn 10
 # Glowing colored outline (visible through walls): 1 yes, 0 no
 scoreboard players set #glow daisukes.sn 0

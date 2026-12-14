@@ -1,4 +1,5 @@
-# Com a creeper del jardi que passa a la fase seguent (gran o gegant), on es: estirada, amb els valors nous (grow/stage)
+# As a garden creeper reaching the next stage (big or giant), where it is: a growth spurt, with the new values
+# (grow/stage)
 scoreboard players add @s daisukes.plant_g 1
 function daisukes:modifiers/power_plants/grow/stage
 particle minecraft:happy_villager ~ ~1.5 ~ 0.6 0.8 0.6 0 15

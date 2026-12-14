@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/item_drop",
+  "parent": "daisukes:gui/modifiers/slippery",
   "criteria": {
     "auto": {
       "trigger": "minecraft:tick"

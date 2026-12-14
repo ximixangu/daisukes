@@ -1,5 +1,6 @@
-# Com al jugador de l'onada, on surt el genet (aigua): un nautil zombi (mount) amb un ofegat a sobre amb un trident,
-# com els dels oceans (rider_trident). Si el nautil ja surt amb genet, aquest es el de l'horda
+# As the wave's player, where the rider comes out (water): a zombie nautilus (mount) with a drowned on top holding a
+# trident, like the ocean ones (rider_trident). If the nautilus already comes out with a rider, that rider is the
+# horde's
 execute summon minecraft:zombie_nautilus run function daisukes:modifiers/zombie_tsunami/crest/mount
 execute unless function daisukes:modifiers/zombie_tsunami/crest/new_ridden summon minecraft:drowned run function daisukes:modifiers/zombie_tsunami/crest/rider_trident
 function daisukes:modifiers/zombie_tsunami/crest/done

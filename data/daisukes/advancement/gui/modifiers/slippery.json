@@ -1,0 +1,32 @@
+{
+  "parent": "daisukes:gui/modifiers/sleight",
+  "display": {
+    "icon": {
+      "id": "minecraft:honeycomb"
+    },
+    "title": {
+      "text": "Slippery Hands",
+      "color": "yellow",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Buttered fingertips",
+        "color": "white"
+      },
+      {
+        "text": "\nHold the same item for 5 s and it slips and flies forward; switching items resets the count. Every time you get hurt, 5 to 10 random items fly out of your inventory.",
+        "color": "gray"
+      }
+    ],
+    "frame": "task",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "never": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

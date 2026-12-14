@@ -7,6 +7,3 @@ scoreboard objectives remove daisukes.hush_walk
 scoreboard objectives remove daisukes.hush_sprint
 scoreboard objectives remove daisukes.hush_jump
 scoreboard objectives remove daisukes.hush_hit
-
-# In case a mouth stayed in an unloaded chunk (world closed with the modifier active)
-schedule function daisukes:modifiers/hush/leftovers 30s

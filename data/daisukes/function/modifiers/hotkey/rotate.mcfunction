@@ -1,0 +1,23 @@
+# As a player, at their feet. Every hotbar item moves one slot right (slot 9 goes to 1).
+# The temporary slot is an invisible armor stand at the player's feet (always loaded; it used to be created at the
+# world spawn, and if that wasn't loaded the item in slot 9 was lost)
+summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b, Marker: 1b, NoGravity: 1b, Silent: 1b, Tags: ["daisukes.hotkey_holder"]}
+execute unless entity @n[type=minecraft:armor_stand,tag=daisukes.hotkey_holder,distance=..1] run return fail
+
+item replace entity @n[type=minecraft:armor_stand,tag=daisukes.hotkey_holder] weapon.mainhand from entity @s hotbar.8
+
+item replace entity @s hotbar.8 from entity @s hotbar.7
+item replace entity @s hotbar.7 from entity @s hotbar.6
+item replace entity @s hotbar.6 from entity @s hotbar.5
+item replace entity @s hotbar.5 from entity @s hotbar.4
+item replace entity @s hotbar.4 from entity @s hotbar.3
+item replace entity @s hotbar.3 from entity @s hotbar.2
+item replace entity @s hotbar.2 from entity @s hotbar.1
+item replace entity @s hotbar.1 from entity @s hotbar.0
+
+item replace entity @s hotbar.0 from entity @n[type=minecraft:armor_stand,tag=daisukes.hotkey_holder] weapon.mainhand
+
+# Emptied before removing it, just in case (so nothing drops)
+item replace entity @n[type=minecraft:armor_stand,tag=daisukes.hotkey_holder] weapon.mainhand with minecraft:air
+kill @e[type=minecraft:armor_stand,tag=daisukes.hotkey_holder]
+playsound minecraft:item.bundle.drop_contents player @s ~ ~ ~ 0.8 1.4

@@ -1,6 +1,6 @@
-# Long Live the King (Enter the Gungeon), in an open world: no rooms, courts instead. Near each player a random monster
-# is crowned King and, while it lives, every monster within 24 blocks of it is invincible. If the King falls, the court
-# is defenseless during the interregnum, and then the crown looks for another.
+# The King: Enter the Gungeon's Long Live the King, in an open world: no rooms, courts instead. Near each player a
+# random monster is crowned King and, while it lives, every monster within 24 blocks of it is invincible. If the King
+# falls, the court is defenseless during the interregnum, and then the crown looks for another.
 #
 # The crown (text_display tagged daisukes.king_crown) holds the state of each court:
 #   king_reign   on the King's head (it rides it)

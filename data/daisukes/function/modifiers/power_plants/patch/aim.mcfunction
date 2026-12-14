@@ -1,5 +1,5 @@
-# Com a jugador, on es: un raig horitzontal des dels ulls, de #dmin a #dmax blocs (patch/step). Els 4 primers, cap a
-# on sigui; els 4 seguents, pels quatre punts cardinals (en un passadis o una mina, nomes hi ha lloc al llarg)
+# As a player, where they are: a horizontal ray from the eyes, #dmin to #dmax blocks (patch/step). The first 4, any
+# which way; the next 4, along the four cardinal directions (in a corridor or a mine, there's only room lengthwise)
 scoreboard players add #tries daisukes.plant 1
 execute store result score #d daisukes.plant run random value 0..1000000
 scoreboard players operation #d daisukes.plant %= #d_span daisukes.plant

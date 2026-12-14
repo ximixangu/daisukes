@@ -1,6 +1,6 @@
-# Com a muntura del genet que acaba de sortir, on es: de l'horda (zt_mount; no corre mes, la porta el genet) i nova
-# (zt_new, fins a done). Surt mirant el jugador de l'onada, en una bufada de fum. Si ja surt amb genet (com els que
-# surten de nit), aquest genet es de l'horda (horde/join)
+# As the mount of the rider that just came out, where it is: part of the horde (zt_mount; it doesn't run faster, the
+# rider steers it) and new (zt_new, until done). It comes out facing the wave's player, in a puff of smoke. If it
+# already comes out with a rider (like the ones that spawn at night), that rider is the horde's (horde/join)
 tag @s add daisukes.zt_mount
 tag @s add daisukes.zt_new
 rotate @s facing entity @e[type=minecraft:player,tag=daisukes.zt_me,limit=1] eyes

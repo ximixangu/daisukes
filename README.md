@@ -83,7 +83,7 @@ Not needed to play; they're for whoever runs the world.
 | `/function daisukes:reset` | New game, started right away with the intro (like New game + Start) |
 | `/function daisukes:debug/status` | Time played, active modifiers, next change and phase |
 | `/function daisukes:debug/skip` | Starts the 5 s countdown to the next change now |
-| `/function daisukes:debug/set_active_modifier {active: "moon"}` | Forces one modifier for 2 minutes |
+| `/function daisukes:debug/set_active_modifier {active: "space"}` | Forces one modifier for 2 minutes |
 | `/function daisukes:debug/set2_active_modifier {a: "hush", b: "jeb"}` | Forces two modifiers together for 2 minutes |
 | `/function daisukes:debug/stop` | Stops the challenge (Start resumes it) |
 | `/function daisukes:debug/victory` | Plays the victory animation without ending the game |

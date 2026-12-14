@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/fire_shield",
+  "parent": "daisukes:gui/modifiers/fiery_shield",
   "criteria": {
     "auto": {
       "trigger": "minecraft:tick"

@@ -1,7 +1,7 @@
-# Com a nuvol d'efectes nou, on es (cada tick es miren els que no s'havien mirat). Quan un creeper esclata, deixa un
-# nuvol amb els efectes que tenia; els del jardi arrencats porten luck (grow/luck), de nivell 1, 2 o 3 segons la fase. Si
-# en porta, aqui ha esclatat un creeper del jardi: escampa grans de polvora (boom/burst) i el nuvol desapareix abans no
-# faci res (fins al tick 10 no dona cap efecte)
+# As a new effect cloud, where it is (every tick, the ones not checked yet are checked). When a creeper explodes, it
+# leaves a cloud with the effects it had; uprooted garden creepers carry luck (grow/luck), level 1, 2 or 3 by stage.
+# If it has it, a garden creeper exploded here: it scatters gunpowder grains (boom/burst) and the cloud vanishes
+# before it does anything (it gives no effect until tick 10)
 tag @s add daisukes.plant_cloud
 execute unless data entity @s potion_contents.custom_effects[{id: "minecraft:luck"}] run return 0
 scoreboard players set #st daisukes.plant 0

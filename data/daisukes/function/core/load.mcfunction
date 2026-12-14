@@ -8,7 +8,7 @@ scoreboard objectives add daisukes.timer dummy
 scoreboard objectives add daisukes.engine dummy
 scoreboard objectives add daisukes.math dummy
 scoreboard objectives add daisukes.config dummy
-# Shared random teleport (util/teleport: Heisenberg, Chorus Food, Ender Syndrome)
+# Shared random teleport (util/teleport: Heisenberg, Ender Syndrome, Orbital)
 scoreboard objectives add daisukes.tp dummy
 # Players joining, new or returning (core/player_join)
 scoreboard objectives add daisukes.left minecraft.custom:minecraft.leave_game
@@ -64,7 +64,7 @@ scoreboard players set #end_count daisukes.config 4
 # Seconds of fireworks after the dragon dies. 0 = no fireworks (title and music still play)
 scoreboard players set #victory_seconds daisukes.config 80
 
-# Menu settings: defaults the first time (or in a world from before the menu), then the engine values
+# Menu settings: defaults the first time, then the engine values
 execute unless score #configured daisukes.config matches 1 run function daisukes:settings/defaults
 function daisukes:settings/apply
 

@@ -36,15 +36,15 @@
               "type_specific": {
                 "type": "minecraft:player",
                 "advancements": {
-                  "daisukes:gui/modifiers/curse_blind": true,
-                  "daisukes:gui/modifiers/cursed_potato": true,
+                  "daisukes:gui/modifiers/blind": true,
+                  "daisukes:gui/modifiers/ghast_potato": true,
                   "daisukes:gui/modifiers/hot_potato": true,
-                  "daisukes:gui/modifiers/hotbar_cycle": true,
+                  "daisukes:gui/modifiers/hotkey": true,
                   "daisukes:gui/modifiers/inv_weight": true,
                   "daisukes:gui/modifiers/junk": true,
-                  "daisukes:gui/modifiers/no_arms": true,
-                  "daisukes:gui/modifiers/hotbar_shift": true,
-                  "daisukes:gui/modifiers/item_drop": true
+                  "daisukes:gui/modifiers/short_arms": true,
+                  "daisukes:gui/modifiers/sleight": true,
+                  "daisukes:gui/modifiers/slippery": true
                 }
               }
             }

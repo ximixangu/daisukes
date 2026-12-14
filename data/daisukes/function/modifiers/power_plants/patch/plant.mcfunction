@@ -1,4 +1,4 @@
-# Al centre del bloc on surt el primer brot de la mata (spot/found). La resta, al voltant (patch/extra)
+# At the block center where the patch's first sprout comes up (spot/found). The rest, around it (patch/extra)
 scoreboard players set #found daisukes.plant 1
 function daisukes:modifiers/power_plants/sprout/new
 scoreboard players remove #left daisukes.plant 1

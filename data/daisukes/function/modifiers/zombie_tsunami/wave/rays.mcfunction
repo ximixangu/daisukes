@@ -1,6 +1,6 @@
-# Com a jugador, on es: busca lloc al llarg dels 8 passadissos que surten d'ell, en les direccions de la rosa dels vents
-# (com les galeries i les mines, que es caven en linia recta), comencant per una a l'atzar (rays_loop), per si es en
-# una galeria o una mina on a l'atzar no es troba res. Es queda amb la primera direccio on n'hi ha (#ray)
+# As a player, where they are: it looks for room along the 8 corridors that start from them, in the compass
+# directions (like tunnels and mines, which are dug in straight lines), starting with a random one (rays_loop), in
+# case they're in a tunnel or a mine where nothing is found at random. It keeps the first direction with room (#ray)
 execute store result score #ray daisukes.zt run random value 0..7
 scoreboard players operation #ray daisukes.zt *= #45 daisukes.zt
 scoreboard players set #rays daisukes.zt 8

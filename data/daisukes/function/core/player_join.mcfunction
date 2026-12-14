@@ -1,7 +1,7 @@
 # As a player who just joined the server (first time or returning). Called by core/tick.
 # Whatever inactive modifiers left on them is cleaned up by core/leftovers (within 1 s)
 
-# First join with this version of the datapack (no daisukes.left score yet)
+# Back to 0 until they leave again (a new player has no score yet)
 scoreboard players set @s daisukes.left 0
 
 # Victory (victory/watch): if they join in the End, the dragon still has to load. Don't take it for dead

@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/agua",
+  "parent": "daisukes:gui/modifiers/roots",
   "criteria": {
     "auto": {
       "trigger": "minecraft:tick"

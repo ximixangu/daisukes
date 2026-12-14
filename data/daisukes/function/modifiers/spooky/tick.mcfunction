@@ -8,7 +8,7 @@ execute as @a if items entity @s container.* minecraft:carved_pumpkin[minecraft:
 execute as @a if items entity @s weapon.offhand minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] at @s run function daisukes:modifiers/spooky/strays
 execute as @e[type=minecraft:item] if items entity @s contents minecraft:carved_pumpkin[minecraft:custom_data~{daisukes_pumpkin: {}}] run function daisukes:modifiers/spooky/unwrap/ground
 
-# New mobs (just spawned or loaded): invisible. Every second, those that lost their invisibility get it back (second)
+# New mobs (just spawned or loaded): invisible. Every second it's renewed, also for those that lost it (second)
 execute as @e[type=!minecraft:player,type=!#daisukes:non_mob,tag=!daisukes.sp_hid,tag=!daisukes.sp_seen] run function daisukes:modifiers/spooky/hide
 scoreboard players add #t daisukes.sp 1
 execute if score #t daisukes.sp matches 20.. run function daisukes:modifiers/spooky/second

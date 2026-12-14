@@ -1,4 +1,4 @@
-# Com a brot que acaba de sortir: la seva mida i fase, i mira cap al jugador mes proper
+# As a sprout that just came up: its size and stage, and it faces the nearest player
 tag @s remove daisukes.plant_new
 scoreboard players operation @s daisukes.plant_s = #seed_size daisukes.plant
 scoreboard players set @s daisukes.plant_g 0

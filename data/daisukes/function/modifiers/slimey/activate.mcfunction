@@ -5,6 +5,11 @@
 # (enchantment/jump_king): the same saddle slot trick. Velocities in ten-thousandths of a block/tick. Per player:
 # slimey_v, the speed of their last bounce (hundred-thousandths), and slimey_t, how long until it's given up if they
 # don't leave the ground
+#
+# Every mob except slimes (#daisukes:slimey/no_ooze) has Oozing, without particles: it releases two slimes when it
+# dies. Those mobs are tagged daisukes.slimey_ooze. Not infinite: it lasts 3 s and is renewed every second (#sec,
+# second). An exploding creeper leaves its effects in its cloud, and an infinite Oozing would stick to whoever
+# walks in
 scoreboard objectives add daisukes.slimey dummy
 scoreboard objectives add daisukes.slimey_cm minecraft.custom:minecraft.fall_one_cm
 scoreboard objectives add daisukes.slimey_v dummy
@@ -22,6 +27,7 @@ execute if score #min daisukes.slimey matches 3001.. run scoreboard players set 
 execute if score #power daisukes.slimey matches ..0 run scoreboard players set #power daisukes.slimey 1
 execute if score #power daisukes.slimey matches 201.. run scoreboard players set #power daisukes.slimey 200
 
+scoreboard players set #sec daisukes.slimey 0
 scoreboard players set #-1 daisukes.slimey -1
 scoreboard players set #2 daisukes.slimey 2
 scoreboard players set #10 daisukes.slimey 10

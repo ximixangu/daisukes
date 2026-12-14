@@ -36,11 +36,11 @@
               "type_specific": {
                 "type": "minecraft:player",
                 "advancements": {
-                  "daisukes:gui/modifiers/heavy": true,
-                  "daisukes:gui/modifiers/living_earth": true,
-                  "daisukes:gui/modifiers/heavy_blocks": true,
-                  "daisukes:gui/modifiers/agua": true,
+                  "daisukes:gui/modifiers/ctrl_z": true,
+                  "daisukes:gui/modifiers/falling_blocks": true,
+                  "daisukes:gui/modifiers/flooded": true,
                   "daisukes:gui/modifiers/roots": true,
+                  "daisukes:gui/modifiers/heavy": true,
                   "daisukes:gui/modifiers/ice_run": true,
                   "daisukes:gui/modifiers/lava_roulette": true,
                   "daisukes:gui/modifiers/world_edit": true

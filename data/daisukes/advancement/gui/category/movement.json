@@ -37,11 +37,11 @@
                 "type": "minecraft:player",
                 "advancements": {
                   "daisukes:gui/modifiers/backwards": true,
-                  "daisukes:gui/modifiers/no_jump": true,
+                  "daisukes:gui/modifiers/broken_legs": true,
                   "daisukes:gui/modifiers/clockwork": true,
                   "daisukes:gui/modifiers/icarus": true,
                   "daisukes:gui/modifiers/jump_king": true,
-                  "daisukes:gui/modifiers/moon": true,
+                  "daisukes:gui/modifiers/space": true,
                   "daisukes:gui/modifiers/slimey": true,
                   "daisukes:gui/modifiers/sonic": true,
                   "daisukes:gui/modifiers/tank": true,

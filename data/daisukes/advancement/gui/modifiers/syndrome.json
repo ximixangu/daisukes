@@ -1,0 +1,32 @@
+{
+  "parent": "daisukes:gui/modifiers/ender_step",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "text": "Ender Syndrome",
+      "color": "dark_purple",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Damage and food pop you elsewhere",
+        "color": "white"
+      },
+      {
+        "text": "\nEvery time you take damage or eat, you teleport a few blocks away, like an enderman (or a chorus fruit).",
+        "color": "gray"
+      }
+    ],
+    "frame": "task",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "never": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

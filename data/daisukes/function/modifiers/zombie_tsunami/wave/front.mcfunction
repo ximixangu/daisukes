@@ -1,4 +1,4 @@
-# Com al jugador de l'onada: un lloc del front a l'atzar (front_at). Si no n'hi ha, un altre, fins a #tries
+# As the wave's player: a random spot on the front (front_at). If there's none, another, up to #tries
 execute store result storage daisukes:zombie_tsunami arg.x int 1 run random value -12..12
 execute store result storage daisukes:zombie_tsunami arg.z int 1 run random value 17..23
 function daisukes:modifiers/zombie_tsunami/wave/front_at with storage daisukes:zombie_tsunami arg

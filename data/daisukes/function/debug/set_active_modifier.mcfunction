@@ -1,5 +1,5 @@
 # Forces one modifier (for 2 minutes, then everything goes on as normal):
-# /function daisukes:debug/set_active_modifier {active: "moon"}
+# /function daisukes:debug/set_active_modifier {active: "space"}
 
 # Not a registered modifier: warning, nothing changes
 $execute unless data storage daisukes:registry {modifiers: ["$(active)"]} run return run tellraw @a ["", {text: "» ", color: "dark_red", bold: true}, {text: "Unknown modifier: ", color: "gray"}, {text: "$(active)", color: "yellow"}]

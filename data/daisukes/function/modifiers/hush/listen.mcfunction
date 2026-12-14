@@ -8,10 +8,7 @@ scoreboard players operation #noise daisukes.hush -= #players daisukes.hush
 execute if score #noise daisukes.hush matches ..-1 run scoreboard players set #noise daisukes.hush 0
 execute store result bossbar daisukes:hush value run scoreboard players get #noise daisukes.hush
 
-# Colors, heartbeat and scream by the per-mille of the bar (#max, activate). If the datapack was updated with Hush
-# active, activate didn't set it: 1000, as before
-execute unless score #max daisukes.hush matches 1.. run scoreboard players set #1000 daisukes.hush 1000
-execute unless score #max daisukes.hush matches 1.. run scoreboard players set #max daisukes.hush 1000
+# Colors, heartbeat and scream by the per-mille of the bar (#max, activate)
 scoreboard players operation #pct daisukes.hush = #noise daisukes.hush
 scoreboard players operation #pct daisukes.hush *= #1000 daisukes.hush
 scoreboard players operation #pct daisukes.hush /= #max daisukes.hush

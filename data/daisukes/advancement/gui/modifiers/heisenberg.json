@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/enderman",
+  "parent": "daisukes:gui/modifiers/syndrome",
   "display": {
     "icon": {
       "id": "minecraft:popped_chorus_fruit"

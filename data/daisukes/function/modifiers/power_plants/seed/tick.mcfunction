@@ -1,5 +1,5 @@
-# Com a gra de polvora, on es (cada tick). Si fa 10 s que corre (a l'aigua, enganxat...), queda com a polvora normal. A
-# terra, va germinant (espurnes verdes) i, al cap de #take_root ticks, arrela (seed/root)
+# As a gunpowder grain, where it is (every tick). If it has been moving for 10 s (in water, stuck...), it stays as
+# normal gunpowder. On the ground, it germinates (green sparks) and, after #take_root ticks, takes root (seed/root)
 scoreboard players add @s daisukes.plant_a 1
 execute if score @s daisukes.plant_a matches 200.. run return run function daisukes:modifiers/power_plants/seed/release
 execute unless predicate daisukes:power_plants/on_ground run return 0

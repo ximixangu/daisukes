@@ -36,11 +36,11 @@
               "type_specific": {
                 "type": "minecraft:player",
                 "advancements": {
-                  "daisukes:gui/modifiers/chorus_food": true,
                   "daisukes:gui/modifiers/ekko": true,
                   "daisukes:gui/modifiers/ender_step": true,
-                  "daisukes:gui/modifiers/enderman": true,
-                  "daisukes:gui/modifiers/heisenberg": true
+                  "daisukes:gui/modifiers/syndrome": true,
+                  "daisukes:gui/modifiers/heisenberg": true,
+                  "daisukes:gui/modifiers/swap": true
                 }
               }
             }

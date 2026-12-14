@@ -1,5 +1,5 @@
-# Com a jugador, on es, sense cap direccio amb lloc per a un front (aim): hi ha lloc a qualsevol banda, a 10-18 blocs?
-# (wave/around en mode prova, 3 intents). Si no, aquesta onada no vindra (-2)
+# As a player, where they are, with no direction with room for a front (aim): is there room on any side, 10-18
+# blocks away? (wave/around in probe mode, 3 tries). If not, this wave won't come (-2)
 scoreboard players set #ok daisukes.zt 0
 scoreboard players set #tries daisukes.zt 3
 function daisukes:modifiers/zombie_tsunami/wave/around

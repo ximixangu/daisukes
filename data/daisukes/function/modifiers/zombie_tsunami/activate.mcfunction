@@ -1,55 +1,55 @@
-# Zombie Tsunami. Tempesta tot el temps (de dia els zombis no es cremen) i l'horda arriba per onades a cada jugador
-# (wave/): primer se senten els gemecs de la banda d'on vindra i un cop de porta, i al cap de 3 s surt d'alla, a uns
-# 20 blocs (a les galeries i les mines, pel passadis), i va de dret cap a ell. Cada onada es mes gran que l'anterior,
-# fins a un maxim, i n'hi ha una cada 18-22 s. Son els zombis de cada lloc, tal com surten
-# de normal (amb el que portin): husks al desert, ofegats a l'aigua, porquins zombificats enfadats al Nether. A partir
-# de la tercera onada, de tant en tant, amb un genet al capdavant (crest/).
-# Els de l'horda (tag daisukes.zt) corren mes, et veuen de mes lluny i tomben portes de fusta (en dificil). Si no
-# saben on ets, el jugador mes proper els "toca" i ho saben ells i tots els del voltant (horde/hunt). En acabar, es
-# marceixen (clear)
+# Zombie Tsunami. A storm the whole time (so zombies don't burn by day) and the horde reaches each player in waves
+# (wave/): first the groans are heard from the side it will come from, then a door slam, and 3 s later it comes out of
+# there, some 20 blocks away (in tunnels and mines, along the corridor), and heads straight for them. Each wave is
+# bigger than the last, up to a maximum, and there's one every 18-22 s. They're the zombies of each place, as they
+# spawn normally (with whatever they carry): husks in the desert, drowned in water, angry zombified piglins in the
+# Nether. From the third wave on, now and then, with a rider at the front (crest/).
+# Horde members (tag daisukes.zt) run faster, see you from farther away and break wooden doors (on hard). If they
+# don't know where you are, the nearest player "touches" them and they know, and so does everyone around them
+# (horde/hunt). When it ends, they wither away (clear)
 #
-#  daisukes.zt: rellotge i valors globals (#...), i el compte enrere de l'onada de cada jugador
-#  daisukes.zt_n: onades que ha rebut cada jugador | daisukes.zt_dir: d'on li vindra la propera (graus; -1, de tot
-#  arreu; -2, no vindra)
-#  daisukes.zt_v: veu dels gemecs (1 zombi, 2 ofegat, 3 husk, 4 porqui zombificat) | daisukes.zt_g: gracia (segons)
+#  daisukes.zt: clock and global values (#...), and each player's countdown to their wave
+#  daisukes.zt_n: waves each player has had | daisukes.zt_dir: where their next one will come from (degrees; -1,
+#  from all around; -2, it won't come)
+#  daisukes.zt_v: voice of the groans (1 zombie, 2 drowned, 3 husk, 4 zombified piglin) | daisukes.zt_g: grace (s)
 scoreboard objectives add daisukes.zt dummy
 scoreboard objectives add daisukes.zt_n dummy
 scoreboard objectives add daisukes.zt_dir dummy
 scoreboard objectives add daisukes.zt_v dummy
 scoreboard objectives add daisukes.zt_g dummy
 
-# ============================== CONFIGURACIO ==============================
-# Primera onada: ticks des que s'activa fins que arriba (70 = 3,5 s)
+# ================================ SETTINGS ================================
+# First wave: ticks from activation until it arrives (70 = 3.5 s)
 scoreboard players set #first daisukes.zt 70
-# Entre onades: ticks a l'atzar entre #gap_min i #gap_max (360-440 = 18-22 s)
+# Between waves: ticks at random between #gap_min and #gap_max (360-440 = 18-22 s)
 scoreboard players set #gap_min daisukes.zt 360
 scoreboard players set #gap_max daisukes.zt 440
-# Avis: ticks abans de cada onada en que comencen els gemecs (60 = 3 s) i en que pica la porta (25)
+# Warning: ticks before each wave when the groans start (60 = 3 s) and when the door slams (25)
 scoreboard players set #warn daisukes.zt 60
 scoreboard players set #bang daisukes.zt 25
-# Onades a l'Overworld i a l'End: quants zombis porta la primera, quants mes cada onada i el maxim
+# Waves in the Overworld and the End: how many zombies the first one brings, how many more each wave, and the max
 scoreboard players set #size daisukes.zt 3
 scoreboard players set #grow daisukes.zt 1
 scoreboard players set #size_max daisukes.zt 8
-# Horda: zombis de les onades a 48 blocs d'un jugador, com a molt. Una onada nova nomes omple el que falta
+# Horde: wave zombies within 48 blocks of a player, at most. A new wave only fills up what's missing
 scoreboard players set #horde_max daisukes.zt 12
-# Al Nether, mes petites: els porquins zombificats enfadats ja criden els del voltant
+# Smaller in the Nether: angry zombified piglins already call the ones around them
 scoreboard players set #n_size daisukes.zt 2
 scoreboard players set #n_grow daisukes.zt 1
 scoreboard players set #n_size_max daisukes.zt 5
 scoreboard players set #n_horde_max daisukes.zt 8
-# Genet al capdavant (nomes a l'Overworld): a partir de quina onada i amb quina probabilitat (%). 0: mai
+# Rider at the front (Overworld only): from which wave, and with what chance (%). 0: never
 scoreboard players set #crest_from daisukes.zt 3
 scoreboard players set #crest_chance daisukes.zt 35
-# Segons que tenen els zombis nous per trobar-te sols, abans que el jugador mes proper els "toqui" (horde/hunt)
+# Seconds new zombies have to find you on their own, before the nearest player "touches" them (horde/hunt)
 scoreboard players set #grace daisukes.zt 3
-# Velocitat de mes dels adults (els petits ja corren prou): 0.4 = un 40 %, corren mes que tu caminant i menys que
-# esprintant. Els porquins zombificats, que enfadats ja van una mica mes de pressa: 0.15. Abast per veure't: +13
-# blocs (de 35 a 48; els porquins zombificats no, que criden els del voltant fins on veuen)
+# Extra speed for adults (babies already run fast enough): 0.4 = 40 %, they run faster than you walk and slower than
+# you sprint. Zombified piglins, which are already a bit faster when angry: 0.15. Range to see you: +13 blocks (from
+# 35 to 48; not zombified piglins, which call the ones around them as far as they can see)
 data modify storage daisukes:zombie_tsunami cfg set value {speed: 0.4, piglin_speed: 0.15, follow: 13}
 # ==========================================================================
 
-# Valors que no tenen sentit: els gemecs han de poder sonar abans de cada onada
+# Values that make no sense: the groans must be able to sound before each wave
 execute if score #warn daisukes.zt matches ..1 run scoreboard players set #warn daisukes.zt 2
 execute if score #bang daisukes.zt matches ..0 run scoreboard players set #bang daisukes.zt 1
 execute if score #bang daisukes.zt >= #warn daisukes.zt run scoreboard players operation #bang daisukes.zt = #warn daisukes.zt
@@ -66,7 +66,7 @@ execute if score #n_grow daisukes.zt matches ..-1 run scoreboard players set #n_
 execute if score #size_max daisukes.zt < #size daisukes.zt run scoreboard players operation #size_max daisukes.zt = #size daisukes.zt
 execute if score #n_size_max daisukes.zt < #n_size daisukes.zt run scoreboard players operation #n_size_max daisukes.zt = #n_size daisukes.zt
 
-# Derivats: amplada de l'atzar entre onades, onada (comptant des de 0) a partir de la qual pot venir un genet, 45 i 360
+# Derived: width of the random gap between waves, wave (counting from 0) from which a rider can come, 45 and 360
 scoreboard players operation #gap_span daisukes.zt = #gap_max daisukes.zt
 scoreboard players operation #gap_span daisukes.zt -= #gap_min daisukes.zt
 scoreboard players add #gap_span daisukes.zt 1
@@ -76,14 +76,12 @@ scoreboard players set #45 daisukes.zt 45
 scoreboard players set #360 daisukes.zt 360
 scoreboard players set #t daisukes.zt 0
 
-# Tempesta tot el temps: de dia, els zombis de l'Overworld no es cremen
+# A storm the whole time: by day, Overworld zombies don't burn
 function daisukes:util/in_worlds {cmd: "weather thunder"}
 function daisukes:util/in_worlds {cmd: "gamerule advance_weather false"}
 
-# La primera onada de cadascu (qui entri mes tard la tindra en entrar: player)
+# Everyone's first wave (whoever joins later gets it when they join: player)
 execute as @a run function daisukes:modifiers/zombie_tsunami/wave/start
 
-# Restes d'una activacio anterior que fossin en chunks carregats
+# Leftovers from a previous activation that were in loaded chunks
 function daisukes:modifiers/zombie_tsunami/clear
-
-data modify storage daisukes:zombie_tsunami ready set value 1b

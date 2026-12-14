@@ -1,4 +1,5 @@
-# Com a brot a punt d'arrencar-se: gira de cop cap a un costat o l'altre, treu alguna espurna i les fulles fan remor
+# As a sprout about to uproot itself: it jerks to one side or the other, gives off a spark or two and its leaves
+# rustle
 execute store result storage daisukes:power_plants arg.yaw int 1 run random value -35..35
 function daisukes:modifiers/power_plants/grow/jiggle with storage daisukes:power_plants arg
 particle minecraft:happy_villager ~ ~0.5 ~ 0.15 0.2 0.15 0 1

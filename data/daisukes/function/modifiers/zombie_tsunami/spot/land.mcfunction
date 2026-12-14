@@ -1,6 +1,6 @@
-# Com a jugador, en un lloc de terra on cap un zombi: #kind 1, o 3 si es al desert. A 10 blocs o menys d'algun jugador
-# (ni de cap altre) no en surt cap: no serveix. Si serveix, #ok. En mode prova (#probe, wave/aim) nomes es diu aixo;
-# si no, en surt un (horde/land) i compta per a l'onada (#spawned)
+# As a player, at a land spot where a zombie fits: #kind 1, or 3 if it's in the desert. Within 10 blocks of any
+# player (this one or another), none comes out: no good. If it's good, #ok. In probe mode (#probe, wave/aim) only
+# that is reported; if not, one comes out (horde/land) and counts for the wave (#spawned)
 scoreboard players set #kind daisukes.zt 1
 execute if biome ~ ~ ~ minecraft:desert run scoreboard players set #kind daisukes.zt 3
 execute if entity @e[type=minecraft:player,gamemode=!spectator,distance=..10] run return 0

@@ -1,5 +1,6 @@
-# Com a brot que acaba d'arribar a la mida d'un creeper, on es: s'arrenca de terra d'un salt i va a per tu. Ja te la vida,
-# la velocitat i l'esclat d'un creeper normal (fase 1), et veu de lluny (cfg.follow) i, si el mates, deixa polvora
+# As a sprout that just reached a creeper's size, where it is: it leaps out of the ground and comes for you. It
+# already has a normal creeper's health, speed and explosion (stage 1), sees you from afar (cfg.follow) and, if you
+# kill it, drops gunpowder
 tag @s remove daisukes.plant_root
 tag @s add daisukes.plant_grown
 scoreboard players set @s daisukes.plant_g 1

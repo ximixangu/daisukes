@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/no_jump",
+  "parent": "daisukes:gui/modifiers/broken_legs",
   "display": {
     "icon": {
       "id": "minecraft:trial_key"

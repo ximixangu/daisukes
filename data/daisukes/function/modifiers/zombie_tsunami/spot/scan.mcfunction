@@ -1,6 +1,6 @@
-# Com a jugador, a la posicio candidata (centre del bloc, a terra). Terra: dos blocs per on es pot passar i, a sota,
-# terra ferma (predicate land). Aigua, nomes a l'Overworld: dos blocs d'aigua (predicate water). El primer que es
-# troba baixant es el bo, sigui on sigui (land, water); si no, un bloc mes avall
+# As a player, at the candidate spot (block center, on the ground). Land: two blocks you can walk through and solid
+# ground below (predicate land). Water, Overworld only: two blocks of water (predicate water). The first one found
+# going down is the one, wherever it is (land, water); if not, one block lower
 execute if predicate daisukes:zombie_tsunami/land run return run function daisukes:modifiers/zombie_tsunami/spot/land
 execute if predicate daisukes:zombie_tsunami/water unless dimension minecraft:the_nether unless dimension minecraft:the_end run return run function daisukes:modifiers/zombie_tsunami/spot/water
 scoreboard players remove #s daisukes.zt 1

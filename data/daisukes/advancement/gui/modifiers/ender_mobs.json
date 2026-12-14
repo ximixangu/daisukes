@@ -1,5 +1,5 @@
 {
-  "parent": "daisukes:gui/modifiers/heartbound",
+  "parent": "daisukes:gui/modifiers/dont_blink",
   "display": {
     "icon": {
       "id": "minecraft:enderman_spawn_egg"

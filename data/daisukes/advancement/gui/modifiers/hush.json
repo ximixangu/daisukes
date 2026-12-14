@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nThe creature is triggered by noise. If the noise bar fills up, bad things will happen.",
+        "text": "\nWalking, sprinting, jumping and hitting make noise (sneaking doesn't) and fill a bar. When it's full, the Deep screams: stop and stay still for 4 s. Walk more than a block, jump or hit, and sculk mouths burst out of the ground and kill you.",
         "color": "gray"
       }
     ],

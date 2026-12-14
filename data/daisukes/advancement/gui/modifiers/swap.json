@@ -1,0 +1,32 @@
+{
+  "parent": "daisukes:gui/modifiers/heisenberg",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": {
+      "text": "Swap",
+      "color": "#3DDC97",
+      "bold": true
+    },
+    "description": [
+      {
+        "text": "Trade places, ready or not",
+        "color": "white"
+      },
+      {
+        "text": "\nEvery 20 s you trade places with another player, wherever they are, or with a nearby mob if there's nobody left to pair you with. 3 s before, your partner glows and their name shows up on screen: kill the mob in time and you stay put.",
+        "color": "gray"
+      }
+    ],
+    "frame": "task",
+    "hidden": false,
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "never": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

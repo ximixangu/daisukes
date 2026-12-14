@@ -1,5 +1,5 @@
-# Com al jugador de l'onada, on hi cap el genet, a terra. A 12 blocs o menys d'algun jugador, no. Al desert, un husk
-# sobre un camell husk (camel); a la resta, un zombi sobre un cavall zombi (horse)
+# As the wave's player, where the rider fits, on land. Not within 12 blocks of any player. In the desert, a husk on a
+# camel husk (camel); elsewhere, a zombie on a zombie horse (horse)
 execute if entity @e[type=minecraft:player,gamemode=!spectator,distance=..12] run return 0
 scoreboard players set #ok daisukes.zt 1
 scoreboard players add #spawned daisukes.zt 1

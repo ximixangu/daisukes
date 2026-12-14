@@ -6,4 +6,4 @@ data modify storage daisukes:texts map.jump_king set value {text: "Jump King", c
 data modify storage daisukes:texts desc.jump_king set value "Space doesn't jump anymore: hold it to crouch and charge, let go to leap. The longer you hold (just over a second at most), the higher and farther you fly, towards the WASD keys you're holding. Walls bounce you back, and long falls leave you splatted for a moment."
 # Broken Legs: no jumping at all. Ender Step also removes jumping (jumping is a TP). Tanks: every jump sets off the
 # mines, and with Jump King even a single block needs a jump
-data modify storage daisukes:registry incompatible.jump_king set value ["no_jump", "ender_step", "tank"]
+data modify storage daisukes:registry incompatible.jump_king set value ["broken_legs", "ender_step", "tank"]

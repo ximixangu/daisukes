@@ -1,7 +1,7 @@
-# Com al jugador de l'onada, on es: on surt un zombi. Si se sap d'on ve l'onada, al front: a 17-23 blocs en aquella
-# direccio i fins a 12 a banda i banda, 3 intents (front); si no hi ha lloc (una galeria), pel passadis d'aquella
-# direccio (wave/ray_at). Si no, a qualsevol banda a 10-18 blocs, 3 intents (around), i si tampoc, pel primer dels 8
-# passadissos que tingui lloc (rays). Si enlloc, aquest no surt
+# As the wave's player, where they are: where a zombie comes out. If it's known where the wave comes from, on the
+# front: 17-23 blocks away in that direction and up to 12 to either side, 3 tries (front); if there's no room (a
+# tunnel), along that direction's corridor (wave/ray_at). If not, on any side 10-18 blocks away, 3 tries (around),
+# and if not that either, along the first of the 8 corridors with room (rays). If nowhere, this one doesn't come out
 scoreboard players set #ok daisukes.zt 0
 scoreboard players set #tries daisukes.zt 3
 execute if score @s daisukes.zt_dir matches 0.. run function daisukes:modifiers/zombie_tsunami/wave/front

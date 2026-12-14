@@ -1,9 +1,9 @@
 # Reads the incompatibilities declared in each modifier's register.mcfunction:
-#   data modify storage daisukes:registry incompatible.icarus set value ["balloon", "moon"]
+#   data modify storage daisukes:registry incompatible.icarus set value ["balloon", "space"]
 # and builds the two-way table daisukes:registry conflicts used by the roll:
-#   conflicts.icarus  = [{id: "balloon"}, {id: "moon"}]
+#   conflicts.icarus  = [{id: "balloon"}, {id: "space"}]
 #   conflicts.balloon = [{id: "icarus"}]
-#   conflicts.moon    = [{id: "icarus"}]
+#   conflicts.space    = [{id: "icarus"}]
 data remove storage daisukes:registry conflicts
 
 data remove storage daisukes:temp build_queue

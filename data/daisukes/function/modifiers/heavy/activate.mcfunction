@@ -1,5 +1,5 @@
-# Too Much Chocoflakes (formerly Heavyweight): every fall of 2 blocks or more sinks the ground where you land, as many
-# blocks as you fell. You drop into the hole and it sinks again (at most 2 times in a row).
+# Heavy Weight: every fall of 2 blocks or more sinks the ground where you land, as many blocks as you fell. You drop
+# into the hole and it sinks again (at most 2 times in a row).
 #  daisukes.weight: values (#...) and, per player, the height they jumped from (hundredths of a block)
 #  daisukes.weight_fall: distance fallen so far   daisukes.weight_hits: hits in a row   daisukes.weight_last: tick of the last hit   daisukes.weight_dead: deaths
 scoreboard objectives add daisukes.weight dummy

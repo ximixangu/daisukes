@@ -1,6 +1,6 @@
-# Com a jugador, on es: queden #warn ticks per a la seva onada. Es tria d'on vindra (aim) i se senten els primers
-# gemecs, lluny, d'aquella banda (warn_at), o de tot arreu (warn_all). Si no hi ha on posar-se, aquesta onada no vindra
-# i no se sent res (-2). En pacific no hi ha zombis: tampoc
+# As a player, where they are: #warn ticks left for their wave. Where it will come from is picked (aim) and the
+# first groans are heard, far away, from that side (warn_at), or from all around (warn_all). If there's nowhere to
+# stand, this wave won't come and nothing is heard (-2). On peaceful there are no zombies: nothing either
 execute store result score #diff daisukes.zt run difficulty
 execute if score #diff daisukes.zt matches 0 run return run scoreboard players set @s daisukes.zt_dir -2
 function daisukes:modifiers/zombie_tsunami/wave/aim

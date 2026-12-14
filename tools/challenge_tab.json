@@ -22,11 +22,11 @@
       "description": "Mobs that come for you, or turn against you",
       "modifiers": {
         "bone_voyage":    {"icon": "minecraft:bow", "motto": "Skeletons will see you off"},
-        "covid":          {"icon": "minecraft:green_dye", "motto": "Keep your distance"},
+        "contagion":      {"icon": "minecraft:green_dye", "motto": "Keep your distance"},
+        "dont_blink":     {"icon": "minecraft:creaking_heart", "motto": "Blink and it's on you"},
         "ender_mobs":     {"icon": "minecraft:enderman_spawn_egg", "motto": "Now you see them..."},
-        "explosive_mob":  {"icon": "minecraft:white_wool", "motto": "Mobs detonate"},
-        "heartbound":     {"icon": "minecraft:creaking_heart", "motto": "A creaking follows you while nobody watches it: find its buried heart and strike it"},
         "jeb":            {"icon": "minecraft:tnt", "motto": "Stay with me"},
+        "kamikasheep":    {"icon": "minecraft:white_wool", "motto": "Mobs detonate"},
         "king":           {"icon": "minecraft:golden_helmet", "motto": "The King is dead, long live the King!"},
         "overcharge":     {"icon": "minecraft:lightning_rod", "motto": "High voltage"},
         "power_plants":   {"icon": "minecraft:creeper_head", "motto": "The bigger they are, the harder they blow"},
@@ -56,14 +56,14 @@
       "icon": "minecraft:grass_block",
       "description": "The ground and the blocks around you misbehave",
       "modifiers": {
-        "agua":          {"icon": "minecraft:water_bucket", "motto": "It's getting wet"},
-        "heavy":         {"icon": "minecraft:anvil", "motto": "Every fall makes the ground cave in under you"},
-        "heavy_blocks":  {"icon": "minecraft:gravel", "motto": "Everything you place falls like sand"},
-        "ice_run":       {"icon": "minecraft:packed_ice", "motto": "Slippery trail that shatters"},
-        "lava_roulette": {"icon": "minecraft:magma_block", "motto": "The floor is lava (some of it)"},
-        "living_earth":  {"icon": "minecraft:rooted_dirt", "motto": "What you break comes back black. What you place comes back to you"},
-        "roots":         {"icon": "minecraft:mangrove_roots", "motto": "Roots burst out at your feet: keep walking or they tie you down. Pull until they snap, or get a friend with an axe"},
-        "world_edit":    {"icon": "minecraft:wooden_axe", "motto": "//swap"}
+        "ctrl_z":         {"icon": "minecraft:rooted_dirt", "motto": "What you break comes back black. What you place comes back to you"},
+        "falling_blocks": {"icon": "minecraft:gravel", "motto": "Everything you place falls like sand"},
+        "flooded":        {"icon": "minecraft:water_bucket", "motto": "It's getting wet"},
+        "heavy":          {"icon": "minecraft:anvil", "motto": "Every fall makes the ground cave in under you"},
+        "ice_run":        {"icon": "minecraft:packed_ice", "motto": "Slippery trail that shatters"},
+        "lava_roulette":  {"icon": "minecraft:magma_block", "motto": "The floor is lava (some of it)"},
+        "roots":          {"icon": "minecraft:mangrove_roots", "motto": "Roots burst out at your feet: keep walking or they tie you down. Pull until they snap, or get a friend with an axe"},
+        "world_edit":     {"icon": "minecraft:wooden_axe", "motto": "//swap"}
       }
     },
     {
@@ -72,16 +72,16 @@
       "icon": "minecraft:rabbit_foot",
       "description": "Walking, jumping and falling work differently",
       "modifiers": {
-        "backwards": {"icon": "minecraft:compass", "motto": "Progress brings pain"},
-        "clockwork": {"icon": "minecraft:trial_key", "motto": "Your spring runs down as you move: spin to the right to wind it up, and stop when it chimes"},
-        "icarus":    {"icon": "minecraft:feather", "motto": "Don't look up"},
-        "jump_king": {"icon": "minecraft:golden_boots", "motto": "Charge your leap"},
-        "moon":      {"icon": "minecraft:end_stone", "motto": "A giant leap for mankind"},
-        "no_jump":   {"icon": "minecraft:cooked_chicken", "motto": "Never skip leg day"},
-        "slimey":    {"icon": "minecraft:slime_block", "motto": "Boing!"},
-        "sonic":     {"icon": "minecraft:powered_rail", "motto": "Ludicrous speed"},
-        "tank":      {"icon": "minecraft:light_weighted_pressure_plate", "motto": "Roll out!"},
-        "vertigo":   {"icon": "minecraft:ladder", "motto": "One must stay grounded"}
+        "backwards":   {"icon": "minecraft:compass", "motto": "Progress brings pain"},
+        "broken_legs": {"icon": "minecraft:cooked_chicken", "motto": "Never skip leg day"},
+        "clockwork":   {"icon": "minecraft:trial_key", "motto": "Your spring runs down as you move: spin to the right to wind it up, and stop when it chimes"},
+        "icarus":      {"icon": "minecraft:feather", "motto": "Don't look up"},
+        "jump_king":   {"icon": "minecraft:golden_boots", "motto": "Charge your leap"},
+        "slimey":      {"icon": "minecraft:slime_block", "motto": "Boing!"},
+        "sonic":       {"icon": "minecraft:powered_rail", "motto": "Ludicrous speed"},
+        "space":       {"icon": "minecraft:end_stone", "motto": "A giant leap for mankind"},
+        "tank":        {"icon": "minecraft:light_weighted_pressure_plate", "motto": "Roll out!"},
+        "vertigo":     {"icon": "minecraft:ladder", "motto": "One must stay grounded"}
       }
     },
     {
@@ -90,11 +90,11 @@
       "icon": "minecraft:end_portal_frame",
       "description": "You keep ending up somewhere else",
       "modifiers": {
-        "chorus_food": {"icon": "minecraft:chorus_fruit", "motto": "Enderman's diet"},
-        "ekko":        {"icon": "minecraft:clock", "motto": "Snap back in time"},
-        "ender_step":  {"icon": "minecraft:chorus_flower", "motto": "Never touch the next block"},
-        "enderman":    {"icon": "minecraft:ender_pearl", "motto": "Damage pops you elsewhere"},
-        "heisenberg":  {"icon": "minecraft:popped_chorus_fruit", "motto": "Zero speed, uncertain position"}
+        "ekko":       {"icon": "minecraft:clock", "motto": "Snap back in time"},
+        "ender_step": {"icon": "minecraft:chorus_flower", "motto": "Never touch the next block"},
+        "heisenberg": {"icon": "minecraft:popped_chorus_fruit", "motto": "Zero speed, uncertain position"},
+        "swap":       {"icon": "minecraft:emerald", "motto": "Trade places, ready or not"},
+        "syndrome":   {"icon": "minecraft:ender_pearl", "motto": "Damage and food pop you elsewhere"}
       }
     },
     {
@@ -103,13 +103,13 @@
       "icon": "minecraft:totem_of_undying",
       "description": "Getting hurt and healing play by new rules",
       "modifiers": {
-        "alyra":       {"icon": "minecraft:spider_eye", "motto": "Waters become poisonous"},
-        "balloon":     {"icon": "minecraft:lead", "motto": "Damage pops you skywards"},
-        "dark":        {"icon": "minecraft:sculk_sensor", "motto": "Darkness is madness"},
-        "fire_shield": {"icon": "minecraft:fire_charge", "motto": "Burning defense"},
-        "high_stress": {"icon": "minecraft:blaze_powder", "motto": "You really should learn how to handle stress"},
-        "overheat":    {"icon": "minecraft:campfire", "motto": "Stay hydrated"},
-        "uhc":         {"icon": "minecraft:golden_apple", "motto": "Prepare to die"}
+        "alyra":        {"icon": "minecraft:spider_eye", "motto": "Waters become poisonous"},
+        "balloon":      {"icon": "minecraft:lead", "motto": "Damage pops you skywards"},
+        "dark":         {"icon": "minecraft:sculk_sensor", "motto": "Darkness is madness"},
+        "fiery_shield": {"icon": "minecraft:fire_charge", "motto": "Burning defense"},
+        "high_stress":  {"icon": "minecraft:blaze_powder", "motto": "You really should learn how to handle stress"},
+        "overheat":     {"icon": "minecraft:campfire", "motto": "Stay hydrated"},
+        "uhc":          {"icon": "minecraft:golden_apple", "motto": "Prepare to die"}
       }
     },
     {
@@ -118,15 +118,15 @@
       "icon": "minecraft:chest",
       "description": "Your hotbar, your items and your reach",
       "modifiers": {
-        "curse_blind":   {"icon": "minecraft:structure_void", "motto": "What's in your pockets?"},
-        "cursed_potato": {"icon": "minecraft:magma_cream", "motto": "It burns"},
-        "hot_potato":    {"icon": "minecraft:baked_potato", "motto": "Pass it before it blows up"},
-        "hotbar_cycle":  {"icon": "minecraft:bundle", "motto": "Ever-changing slots"},
-        "hotbar_shift":  {"icon": "minecraft:amethyst_shard", "motto": "Your hand secretly holds the item a few slots away"},
-        "inv_weight":    {"icon": "minecraft:black_bundle", "motto": "You're gonna carry that weight"},
-        "item_drop":     {"icon": "minecraft:honeycomb", "motto": "Buttered fingertips"},
-        "junk":          {"icon": "minecraft:wheat_seeds", "motto": "One man's trash is... yours now"},
-        "no_arms":       {"icon": "minecraft:short_grass", "motto": "Low reach"}
+        "blind":        {"icon": "minecraft:structure_void", "motto": "What's in your pockets?"},
+        "ghast_potato": {"icon": "minecraft:magma_cream", "motto": "It burns"},
+        "hot_potato":   {"icon": "minecraft:baked_potato", "motto": "Pass it before it blows up"},
+        "hotkey":       {"icon": "minecraft:bundle", "motto": "Ever-changing slots"},
+        "inv_weight":   {"icon": "minecraft:black_bundle", "motto": "You're gonna carry that weight"},
+        "junk":         {"icon": "minecraft:wheat_seeds", "motto": "One man's trash is... yours now"},
+        "short_arms":   {"icon": "minecraft:short_grass", "motto": "Low reach"},
+        "sleight":      {"icon": "minecraft:amethyst_shard", "motto": "Your hand secretly holds the item a few slots away"},
+        "slippery":     {"icon": "minecraft:honeycomb", "motto": "Buttered fingertips"}
       }
     },
     {

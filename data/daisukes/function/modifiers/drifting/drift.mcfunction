@@ -1,5 +1,6 @@
-# Com al jugador, on es: de cop mira just al cel o just a terra, a l'atzar; si ja hi mira gairebe (a menys de 30
-# graus), a l'altre costat, perque sempre es noti. El ~ es el gir horitzontal que ja tenia: cap on camina no canvia
+# As the player, where they are: they suddenly look straight at the sky or straight at the ground, at random; if
+# they're almost looking there already (less than 30 degrees off), the other way, so it's always noticeable. The ~
+# is the horizontal turn they already had: the way they're walking doesn't change
 function daisukes:modifiers/drifting/wait
 execute if entity @s[x_rotation=-90..-60] run return run rotate @s ~ 90
 execute if entity @s[x_rotation=60..90] run return run rotate @s ~ -90

@@ -1,3 +1,3 @@
-# Com a zombi de l'horda: 1 si ja persegueix algu (un jugador, un vilata, un golem...), falla si no
+# As a horde zombie: 1 if it's already chasing someone (a player, a villager, a golem...), fails if not
 execute on target run return 1
 return fail

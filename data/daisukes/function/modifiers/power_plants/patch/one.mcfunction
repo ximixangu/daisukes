@@ -1,3 +1,3 @@
-# Al centre del bloc d'un altre brot de la mata (spot/found)
+# At the block center of another sprout of the patch (spot/found)
 function daisukes:modifiers/power_plants/sprout/new
 scoreboard players remove #left daisukes.plant 1

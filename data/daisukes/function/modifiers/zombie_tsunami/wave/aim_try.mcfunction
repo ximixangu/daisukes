@@ -1,5 +1,6 @@
-# Com a jugador, on es: prova la direccio #yaw. Hi ha lloc per a un zombi a uns 20 blocs en aquella direccio? (la
-# columna del mig, spot/scan en mode prova). Si n'hi ha, es la bona; si no, la seguent en creu (+90 graus)
+# As a player, where they are: it tries direction #yaw. Is there room for a zombie some 20 blocks away that way?
+# (the middle column, spot/scan in probe mode). If so, that's the one; if not, the next one in the cross (+90
+# degrees)
 execute store result storage daisukes:zombie_tsunami arg.yaw int 1 run scoreboard players get #yaw daisukes.zt
 scoreboard players set #ok daisukes.zt 0
 function daisukes:modifiers/zombie_tsunami/wave/aim_at with storage daisukes:zombie_tsunami arg

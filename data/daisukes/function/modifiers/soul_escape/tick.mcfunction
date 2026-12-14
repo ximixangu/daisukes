@@ -1,7 +1,3 @@
-# Pack updated mid-game with the modifier already active (for example, from the old version): activate never ran and
-# the scoreboards are missing
-execute unless data storage daisukes:soul {ready: true} run function daisukes:modifiers/soul_escape/activate
-
 # Every new mob near a player carries a marker on top. Mobs only: no items, arrows, vehicles, other modifiers'
 # displays... (#daisukes:non_mob), nor horses, pigs, camels... (#daisukes:rideable), which couldn't be ridden with the
 # marker on top
