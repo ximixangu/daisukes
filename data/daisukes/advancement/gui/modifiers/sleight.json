@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Your hand secretly holds the item a few slots away",
+        "text": "Is this your pickaxe?",
         "color": "white"
       },
       {
-        "text": "\nYour hotbar is shifted: the item you select is only for show, and what you really hold and use is the one a few slots to the side. The number and the direction come up at the top when it starts.",
+        "text": "\nThe item you select is only for show: you really use the one a few slots away.",
         "color": "gray"
       }
     ],

@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Keep your distance",
+        "text": "Patient zero goes moo",
         "color": "white"
       },
       {
-        "text": "\nMobs are contagious: stay within 10 blocks of one and you get nausea, then wither that grows stronger every few seconds. The closer you are, the faster it gets worse; keep away to recover. Infected mobs glow green.",
+        "text": "\nStaying near mobs infects you with nausea and wither. Keep away to recover.",
         "color": "gray"
       }
     ],

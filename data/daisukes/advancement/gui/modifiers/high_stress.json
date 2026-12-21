@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "You really should learn how to handle stress",
+        "text": "Keep calm and don't get hit",
         "color": "white"
       },
       {
-        "text": "\nAfter you take damage, your max health drops to half a heart for 5 s: any hit kills you. Survive it and you heal completely.",
+        "text": "\nAfter taking damage, the next hit kills you. Survive a few seconds and you heal fully.",
         "color": "gray"
       }
     ],

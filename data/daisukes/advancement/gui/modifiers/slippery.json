@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Buttered fingertips",
+        "text": "Easy come, easy go",
         "color": "white"
       },
       {
-        "text": "\nHold the same item for 5 s and it slips and flies forward; switching items resets the count. Every time you get hurt, 5 to 10 random items fly out of your inventory.",
+        "text": "\nHold an item too long and it slips away. Take damage and random items fly out too.",
         "color": "gray"
       }
     ],

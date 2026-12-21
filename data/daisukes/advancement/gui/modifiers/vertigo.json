@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nStay off the ground for more than 1.5 seconds (falling, swimming, riding...) and you go blind. Fall damage is 4x.",
+        "text": "\nStay off the ground too long and you go blind. Falls hurt much more.",
         "color": "gray"
       }
     ],

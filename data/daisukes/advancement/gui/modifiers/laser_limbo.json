@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Jump the red, duck the blue",
+        "text": "How low can you go?",
         "color": "white"
       },
       {
-        "text": "\nLasers sweep towards you: jump over the red ones (low hum), crouch under the blue ones (high hum). Each hit costs 2 hearts.",
+        "text": "\nLasers sweep towards you: jump over the red ones, sneak under the blue ones.",
         "color": "gray"
       }
     ],

@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "One man's trash is... yours now",
+        "text": "You've got junk mail",
         "color": "white"
       },
       {
-        "text": "\nJunk keeps stuffing your empty slots and popping up wherever you walk: seeds, string, spider eyes... and white glass panes you can't even see. Whatever you throw away is gone for good, and the rest vanishes when the modifier ends.",
+        "text": "\nJunk keeps filling your empty slots and popping up wherever you walk.",
         "color": "gray"
       }
     ],

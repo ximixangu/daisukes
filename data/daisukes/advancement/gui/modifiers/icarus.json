@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Don't look up",
+        "text": "Flew too close to the build limit",
         "color": "white"
       },
       {
-        "text": "\nLooking up makes you fly, the higher you look the faster. Look straight or down and you fall, and can't fly again until you land.",
+        "text": "\nLook up to fly. Stop looking up and you fall until you land.",
         "color": "gray"
       }
     ],

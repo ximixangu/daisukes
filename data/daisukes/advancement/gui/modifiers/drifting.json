@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Your camera has a mind of its own",
+        "text": "Stick drift, now on PC",
         "color": "white"
       },
       {
-        "text": "\nEvery so often your camera suddenly snaps to look straight up at the sky or straight down at the ground. Only the camera moves: you keep going the same way.",
+        "text": "\nYour camera keeps snapping to the sky or the ground.",
         "color": "gray"
       }
     ],

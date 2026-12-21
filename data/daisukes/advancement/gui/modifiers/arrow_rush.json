@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Type the code before it shoots you",
+        "text": "Up, up, down, down, dead",
         "color": "white"
       },
       {
-        "text": "\nEvery few seconds a sequence shows up at the top of your screen: press it (WASD, jump, sneak, click) before the bar runs out. Every step you miss shoots you. They get longer and faster over time.",
+        "text": "\nKey sequences pop up on screen. Press them in time or get shot.",
         "color": "gray"
       }
     ],

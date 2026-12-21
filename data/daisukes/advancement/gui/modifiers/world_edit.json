@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nPairs of glowing boxes, one blue and one red, keep popping up right next to you. A few seconds later they swap every block inside them. Don't be in one when it happens.",
+        "text": "\nPairs of boxes appear next to you and swap the blocks inside them. Don't be in one.",
         "color": "gray"
       }
     ],

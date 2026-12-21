@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Now you see them...",
+        "text": "It's not lag, it's a feature",
         "color": "white"
       },
       {
-        "text": "\nMobs teleport a few blocks away whenever they take damage, just like endermen, and hostile ones also blink around now and then. Wherever they land, they keep coming for you.",
+        "text": "\nMobs teleport when they get hurt, and hostile ones also do it at random.",
         "color": "gray"
       }
     ],

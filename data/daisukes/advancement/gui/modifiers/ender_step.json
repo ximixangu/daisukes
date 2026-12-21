@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Never touch the next block",
+        "text": "Mind the gap",
         "color": "white"
       },
       {
-        "text": "\nWhenever you step into the next block, you blink over it to the one after (two further when sprinting). Jumping blinks you straight up. You climb 1-block steps on your own, and you can't walk off drops of more than 3, or any drop while sneaking.",
+        "text": "\nEach step teleports you past the next block, and jumping teleports you up.",
         "color": "gray"
       }
     ],

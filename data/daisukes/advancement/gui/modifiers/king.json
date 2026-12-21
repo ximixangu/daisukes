@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "The King is dead, long live the King!",
+        "text": "Heavy is the head that wears the crown",
         "color": "white"
       },
       {
-        "text": "\nA monster near you is crowned King: while he lives, every monster within 24 blocks of him is invincible. Kill him to steal the crown and leave his court defenseless for 15 s, until the crown picks a new King.",
+        "text": "\nA monster is crowned King and makes those around him invincible. Kill him first.",
         "color": "gray"
       }
     ],

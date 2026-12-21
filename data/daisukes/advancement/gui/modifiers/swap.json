@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Trade places, ready or not",
+        "text": "Walk a block in my shoes",
         "color": "white"
       },
       {
-        "text": "\nEvery 20 s you trade places with another player, wherever they are, or with a nearby mob if there's nobody left to pair you with. 3 s before, your partner glows and their name shows up on screen: kill the mob in time and you stay put.",
+        "text": "\nYou keep swapping places with another player, or a nearby mob if nobody's free.",
         "color": "gray"
       }
     ],

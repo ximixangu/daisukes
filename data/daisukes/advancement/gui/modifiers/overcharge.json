@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nNearby mobs link up with electric beams that shock you and throw you back. When a mob dies, its charge strikes the ground around it a moment later: be in the air! A lightning rod nearby soaks it up.",
+        "text": "\nElectric beams link nearby mobs. When a mob dies, its charge hits the ground: jump!",
         "color": "gray"
       }
     ],

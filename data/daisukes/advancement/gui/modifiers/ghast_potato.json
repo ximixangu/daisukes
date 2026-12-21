@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nGhast Potatoes keep popping into empty inventory slots, and while you carry any you are wreathed in flames and screaming. They vanish when the modifier ends.",
+        "text": "\nGhast Potatoes keep popping into your inventory, burning and screaming until you toss them out.",
         "color": "gray"
       }
     ],

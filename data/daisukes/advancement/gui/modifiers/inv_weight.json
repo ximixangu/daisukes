@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nThe fuller your inventory, the slower you walk: Slowness I from 9 used slots, II from 18, III from 27 and IV when it's full.",
+        "text": "\nThe fuller your inventory, the slower you walk.",
         "color": "gray"
       }
     ],

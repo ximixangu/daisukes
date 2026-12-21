@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Snap back in time",
+        "text": "Chronobreak in 5... 4... 3...",
         "color": "white"
       },
       {
-        "text": "\nSneak and a glowing blue echo of you stays behind. 5 s later you snap back to it, with the health you had back then: any damage since is undone, and so is any healing.",
+        "text": "\nSneaking leaves an echo. Moments later you snap back to it, with the health you had then.",
         "color": "gray"
       }
     ],

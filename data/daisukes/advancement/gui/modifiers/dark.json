@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Darkness is madness",
+        "text": "Praise the torch!",
         "color": "white"
       },
       {
-        "text": "\nEndless night. Unlit places weaken you, and staying in the dark for 8 s withers you. Bring torches.",
+        "text": "\nEndless night. Dark places weaken you, then wither you: stay in the light.",
         "color": "gray"
       }
     ],

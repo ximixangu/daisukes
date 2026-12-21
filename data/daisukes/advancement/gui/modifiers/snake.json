@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Don't bite your own tail!",
+        "text": "Nokia 3310 edition",
         "color": "white"
       },
       {
-        "text": "\nYou leave a glowing tail behind you, like the snake in the old game: 10 blocks long, 5 more every time you eat, up to 100. It only moves when you do. Touching any tail, yours or a friend's, hurts.",
+        "text": "\nYou leave a tail behind that grows when you eat. Touching any tail hurts.",
         "color": "gray"
       }
     ],

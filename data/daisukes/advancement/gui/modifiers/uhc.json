@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nNatural regeneration is disabled: a full hunger bar won't heal you anymore. Golden apples and potions still do.",
+        "text": "\nNo natural regeneration. Golden apples and potions still heal.",
         "color": "gray"
       }
     ],

@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Answer the question or pay for it",
+        "text": "The wiki can't save you now",
         "color": "white"
       },
       {
-        "text": "\nEvery so often a Minecraft question pops up and won't go away until you pick one of four answers. Get it wrong or run out of time and something bad happens, depending on the question.",
+        "text": "\nMinecraft questions pop up against the clock. Get one wrong and you're punished.",
         "color": "gray"
       }
     ],

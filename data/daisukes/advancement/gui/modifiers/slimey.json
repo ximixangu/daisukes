@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nEvery block acts like a slime block: fall 2 blocks or more and you bounce right back up, and neither sneaking nor jumping stops it. Falls never hurt. Every mob except slimes has Oozing: it releases two slimes when it dies.",
+        "text": "\nEvery block is bouncy and falls don't hurt. Mobs release slimes when they die.",
         "color": "gray"
       }
     ],

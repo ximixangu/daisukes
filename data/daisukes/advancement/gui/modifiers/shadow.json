@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Dodge on the beat",
+        "text": "The rhythm is out to get you",
         "color": "white"
       },
       {
-        "text": "\nYour shadow dances to a song. On some beats it leaps to where you'll be and strikes 2 beats later (1.5 hearts): change direction!",
+        "text": "\nYour shadow strikes where you're heading, to the beat. Change direction to dodge it.",
         "color": "gray"
       }
     ],

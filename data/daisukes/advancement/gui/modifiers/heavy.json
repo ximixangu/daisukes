@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Every fall makes the ground cave in under you",
+        "text": "Ground pound",
         "color": "white"
       },
       {
-        "text": "\nFalls make the ground cave in under you: it sinks as many blocks as you fell, and once more when you drop into the hole. Small drops don't count.",
+        "text": "\nFalls cave in the ground: the higher the fall, the deeper the hole.",
         "color": "gray"
       }
     ],

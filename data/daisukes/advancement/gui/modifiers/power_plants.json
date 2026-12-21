@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "The bigger they are, the harder they blow",
+        "text": "Growing concerns",
         "color": "white"
       },
       {
-        "text": "\nCreepers keep sprouting from the ground around you. Sprouts are rooted and harmless, and one hit pulls them up, but after 14 s they uproot themselves and come for you. And they never stop growing: the bigger they get, the slower they walk and the bigger they blow. Every explosion scatters gunpowder, and any grain left lying on the ground takes root.",
+        "text": "\nCreepers sprout from the ground. Hit them early: the more they grow, the bigger they blow.",
         "color": "gray"
       }
     ],

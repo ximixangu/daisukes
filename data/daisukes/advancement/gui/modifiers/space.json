@@ -15,7 +15,7 @@
         "color": "white"
       },
       {
-        "text": "\nGravity drops to 1/8 for players and mobs alike. Huge jumps, slow falls, and fall damage scaled down to match.",
+        "text": "\nLow gravity for you and every mob: huge jumps, slow falls.",
         "color": "gray"
       }
     ],

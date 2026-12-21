@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Zero speed, uncertain position",
+        "text": "I am the one who blinks",
         "color": "white"
       },
       {
-        "text": "\nStand still for 1 s and you start blinking to random spots nearby, faster and faster, until you move again.",
+        "text": "\nStand still and you start teleporting around, faster and faster, until you move.",
         "color": "gray"
       }
     ],

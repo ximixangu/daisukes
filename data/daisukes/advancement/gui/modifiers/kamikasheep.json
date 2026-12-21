@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Mobs detonate",
+        "text": "The loudness of the lambs",
         "color": "white"
       },
       {
-        "text": "\nCows, pigs, sheep, chickens and horses that come within 15 blocks of you light up, smoke and explode almost 6 s later. Huge explosions: run!",
+        "text": "\nAnimals near you light up and explode. Run!",
         "color": "gray"
       }
     ],

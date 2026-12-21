@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Slippery trail that shatters",
+        "text": "We have Frost Walker at home",
         "color": "white"
       },
       {
-        "text": "\nEvery block you stand on turns into slippery packed ice and shatters 2.5 s later. Chests, beds, ores and portals are spared.",
+        "text": "\nThe ground turns to ice under your feet, then shatters.",
         "color": "gray"
       }
     ],

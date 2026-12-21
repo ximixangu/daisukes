@@ -11,11 +11,11 @@
     },
     "description": [
       {
-        "text": "Charge your leap",
+        "text": "There's a smoking hot dragon at the end",
         "color": "white"
       },
       {
-        "text": "\nSpace doesn't jump anymore: hold it to crouch and charge, let go to leap. The longer you hold (just over a second at most), the higher and farther you fly, towards the WASD keys you're holding. Walls bounce you back, and long falls leave you splatted for a moment.",
+        "text": "\nHold jump to charge, release to leap. You bounce off walls, and long falls stun you.",
         "color": "gray"
       }
     ],
