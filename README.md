@@ -117,7 +117,7 @@ If the datapack is removed before pressing Start, players stay frozen (the attri
 2. Add `"daisukes:modifiers/<id>/register"` to `data/daisukes/tags/function/register.json`, anywhere: the build (step 4) sorts it by name, and the menu lists the modifiers in that order.
 3. Put it in a category of the Challenge Mode tab: one line in `tools/challenge_tab.json`, in the `modifiers` of its category, with the item for its icon and its motto (the white line under the name). For example:
    ```json
-   "zombie_tsunami": {"icon": "minecraft:zombie_spawn_egg", "motto": "You kill or you die, or you die and you kill"}
+   "zombie_tsunami": {"icon": "minecraft:zombie_spawn_egg", "motto": "BRAAAAINS!!!"}
    ```
    The name, color and description come from `register.mcfunction`, so they're not written again here.
 4. Run `python tools/build.py` (on Windows, `py tools\build.py`). It sorts `register.json` and rebuilds the tab. If step 2 or 3 is missing, it says exactly what to add and writes nothing.
